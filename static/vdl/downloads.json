@@ -1014,6 +1014,32 @@
    "slug": "vbsf",
    "files": [
     {
+     "build": "3.2.1.4038",
+     "type": "Ubuntu (DEB)",
+     "ext": "deb",
+     "kind": "installer",
+     "released": "2026-07-29",
+     "sizeBytes": 960,
+     "sha256": "c8193bd070746be3e2f5ef300ed2e98d8b18cfc75d99c57f29c2ac7fbff24d1d",
+     "kb": "KB4372",
+     "url": "https://download2.veeam.com/VBSF/v2/veeam-repo_1.0.0-13_amd64.deb",
+     "filename": "veeam-repo_1.0.0-13_amd64.deb",
+     "current": true
+    },
+    {
+     "build": "3.2.1.4038",
+     "type": "RHEL/Oracle/AlmaLinux/RockyLinux (RPM)",
+     "ext": "rpm",
+     "kind": "installer",
+     "released": "2026-07-29",
+     "sizeBytes": 2676,
+     "sha256": "8d88f76e3b88a9969a6e689bd32d92f715206ad8ecbba30a6d1696c097254223",
+     "kb": "KB4372",
+     "url": "https://download2.veeam.com/VBSF/v1/veeam-repo-1.0.1-6.x86_64.rpm",
+     "filename": "veeam-repo-1.0.1-6.x86_64.rpm",
+     "current": true
+    },
+    {
      "build": "3.0.0.1769",
      "type": "ZIP",
      "ext": "zip",
