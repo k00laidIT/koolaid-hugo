@@ -4,6 +4,7 @@ description = "Direct download links for Veeam Agent for IBM AIX"
 date = 2026-11-30
 lastmod = 2026-11-30
 draft = false
+layout = "simple"
 noindex = true
 outputs = ["HTML"]
 showDate = false
@@ -22,15 +23,24 @@ sharingLinks = false
   disable = true
 +++
 
+<style>
+.vdl-wrap { overflow-x: auto; }
+.vdl-table { width: 100%; font-size: 0.9rem; border-collapse: collapse; margin: 0; }
+.vdl-table th, .vdl-table td { padding: 0.45rem 0.6rem; vertical-align: top; text-align: left; white-space: nowrap; }
+.vdl-table th { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.03em; opacity: 0.75; }
+.vdl-table td.vdl-file { white-space: normal; word-break: break-all; min-width: 18rem; }
+.vdl-note { display: block; font-size: 0.78rem; opacity: 0.8; word-break: normal; }
+.vdl-hash { font-size: 0.75rem; margin-top: 0.2rem; }
+.vdl-hash summary { cursor: pointer; opacity: 0.7; list-style: none; }
+.vdl-hash summary::-webkit-details-marker { display: none; }
+.vdl-hash code { display: block; word-break: break-all; white-space: normal; font-size: 0.72rem; }
+.vdl-hash code::before, .vdl-hash code::after { content: none; }
+</style>
+
 Updated 2026-11-30. [All products](/vdl/)
 
-| Type | Build | Released | KB | Size | SHA-256 | Download |
-|---|---|---|---|---|---|---|
-| TAR.GZ | 13.1.2.2270 | 2026-10-27 | [KB4355](https://www.veeam.com/kb4355) | 82.3 MB | `8308c7641e0ad2c7f927bb0a74a9ba374a672192afc2e2cb708e1a18e50b080e` | [VeeamAgentAix-13.1.2.2270-ppc64.tar.gz](https://download5.veeam.com/VAIX/v13/VeeamAgentAix-13.1.2.2270-ppc64.tar.gz) |
+<div class="vdl-wrap"><table class="vdl-table"><thead><tr><th>Build</th><th>Type</th><th>Released</th><th>Size</th><th>KB</th><th>Download</th></tr></thead><tbody><tr><td>13.1.2.2270</td><td>TAR.GZ</td><td>2026-10-27</td><td>82.3 MB</td><td><a href="https://www.veeam.com/kb4355">KB4355</a></td><td class="vdl-file"><a href="https://download5.veeam.com/VAIX/v13/VeeamAgentAix-13.1.2.2270-ppc64.tar.gz">VeeamAgentAix-13.1.2.2270-ppc64.tar.gz</a><details class="vdl-hash"><summary>SHA-256</summary><code>8308c7641e0ad2c7f927bb0a74a9ba374a672192afc2e2cb708e1a18e50b080e</code></details></td></tr><tr><td>13.0.3.2122</td><td>TAR.GZ</td><td>2026-08-25</td><td>83.3 MB</td><td><a href="https://www.veeam.com/kb4355">KB4355</a></td><td class="vdl-file"><a href="https://download5.veeam.com/VAIX/v13/VeeamAgentAix-13.0.3.2122-ppc64.tar.gz">VeeamAgentAix-13.0.3.2122-ppc64.tar.gz</a></td></tr></tbody></table></div>
 
-## Listed by Veeam, no direct link captured
+## Listed by Veeam, no direct link yet
 
-| Build | Released | KB | Index title | SHA-256 |
-|---|---|---|---|---|
-| 13.0.3.2122 | 2026-08-25 | [KB4355](https://www.veeam.com/kb4355) | Veeam Agent for IBM AIX 13.0.3 | `8a9bd8a24915b926e6e602e9c700f09760239c47d7e3c7480739ca6f85c2ef56` |
-| 4.6.1.1789 | 2025-03-19 | [KB4355](https://www.veeam.com/kb4355) | Veeam Agent for IBM AIX 4.6.1 | `f03f3e9f4af50c3ebd9bb4dc3efc67f86095728f0d9bdc06307281ca8d4feca3` |
+<div class="vdl-wrap"><table class="vdl-table"><thead><tr><th>Build</th><th>Released</th><th>KB</th><th>Veeam index entry</th></tr></thead><tbody><tr><td>4.6.1.1789</td><td>2025-03-19</td><td><a href="https://www.veeam.com/kb4355">KB4355</a></td><td class="vdl-file">Veeam Agent for IBM AIX 4.6.1<details class="vdl-hash"><summary>SHA-256</summary><code>f03f3e9f4af50c3ebd9bb4dc3efc67f86095728f0d9bdc06307281ca8d4feca3</code></details></td></tr></tbody></table></div>
