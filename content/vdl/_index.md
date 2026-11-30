@@ -39,6 +39,45 @@ sharingLinks = false
 
 Updated 2026-11-30.
 
+## Downloading from the command line
+
+Every product has short links that redirect straight to the file on Veeam's CDN. `<product>` is the acronym in lowercase (`vbr`, `vb365`, `vsa`, `via`, `v1`, `vspc`, `vro`, `vaw`, `val`, `vam`, `vmp`); other products use their page name.
+
+| Link | Downloads |
+|---|---|
+| `/vdl/<product>/latest` | Newest build, main file type (ISO where there is one) |
+| `/vdl/<product>/latest.<ext>` | Newest build of one type, e.g. `/vdl/vsa/latest.ova` |
+| `/vdl/<product>/<version>` | Newest build starting with that version (`13`, `13.1`, `12.3.2`) or an exact build |
+| `/vdl/<product>/<version>/<ext>` | The same, for one type, e.g. `/vdl/vsa/13.0/ova` |
+| `/vdl/<product>/<build>/patch` | The patch for that build, where there is one |
+
+**wget** - `--trust-server-names` saves the file under Veeam's name instead of `latest`; `-c` resumes an interrupted download:
+
+```bash
+wget -c --trust-server-names https://koolaid.info/vdl/vbr/latest
+wget -c --trust-server-names https://koolaid.info/vdl/vsa/13.0/ova
+```
+
+**curl** - `-L` follows the redirect and `-C -` resumes. curl names the file after the link you typed, so either pick a name or look up Veeam's URL first:
+
+```bash
+curl -L -C - -o vbr.iso https://koolaid.info/vdl/vbr/latest
+
+url=$(curl -s -o /dev/null -w '%{redirect_url}' https://koolaid.info/vdl/vbr/12.3.2)
+curl -L -C - -O "$url"
+```
+
+**Check the file** against the SHA-256 on the product page:
+
+```bash
+sha256sum VeeamBackup*.iso        # Linux
+shasum -a 256 VeeamBackup*.iso    # macOS
+```
+
+Scripts can read every file, URL and hash from [/vdl/downloads.json](/vdl/downloads.json).
+
+## Products
+
 <div class="vdl-wrap"><table class="vdl-table"><thead><tr><th>Product</th><th>Newest build</th><th>Files</th></tr></thead><tbody><tr><td><a href="/vdl/veeam-agent-for-ibm-aix/">Veeam Agent for IBM AIX</a></td><td>13.1.2.2270</td><td>2</td></tr><tr><td><a href="/vdl/val/">Veeam Agent for Linux (VAL)</a></td><td></td><td>0</td></tr><tr><td><a href="/vdl/vam/">Veeam Agent for Mac (VAM)</a></td><td>13.1.2.4</td><td>3</td></tr><tr><td><a href="/vdl/vaw/">Veeam Agent for Microsoft Windows (VAW)</a></td><td>13.1.2.812</td><td>2</td></tr><tr><td><a href="/vdl/veeam-agent-for-oracle-solaris/">Veeam Agent for Oracle Solaris</a></td><td>13.1.2.2270</td><td>2</td></tr><tr><td><a href="/vdl/vbr/">Veeam Backup &amp; Replication (VBR)</a></td><td>13.1.2.57</td><td>6</td></tr><tr><td><a href="/vdl/vbr-console/">Veeam Backup &amp; Replication Console (VBR Console)</a></td><td></td><td>0</td></tr><tr><td><a href="/vdl/vb365/">Veeam Backup for Microsoft 365 (VB365)</a></td><td>8.6.0.5021</td><td>21</td></tr><tr><td><a href="/vdl/vbsf/">Veeam Backup for Salesforce (VBSF)</a></td><td></td><td>0</td></tr><tr><td><a href="/vdl/via/">Veeam Infrastructure Appliance (VIA)</a></td><td>13.1.2.57</td><td>2</td></tr><tr><td><a href="/vdl/vmp/">Veeam Management Pack for Microsoft System Center (VMP)</a></td><td>13.1.0.334</td><td>1</td></tr><tr><td><a href="/vdl/v1/">Veeam ONE (V1)</a></td><td>13.1.0.7940</td><td>1</td></tr><tr><td><a href="/vdl/veeam-plug-in-for-hpe-morpheus-vm-essentials/">Veeam Plug-In for HPE Morpheus VM Essentials</a></td><td>13.2.1.5</td><td>2</td></tr><tr><td><a href="/vdl/veeam-plug-in-for-nutanix-ahv/">Veeam Plug-In for Nutanix AHV</a></td><td>13.10.1.4</td><td>2</td></tr><tr><td><a href="/vdl/veeam-plug-in-for-platform9/">Veeam Plug-In for Platform9</a></td><td>13.1.1.3</td><td>2</td></tr><tr><td><a href="/vdl/veeam-plug-in-for-proxmox-ve/">Veeam Plug-In for Proxmox VE</a></td><td>13.4.1.3</td><td>2</td></tr><tr><td><a href="/vdl/veeam-plug-in-for-red-hat-openshift-virtualization/">Veeam Plug-In for Red Hat OpenShift Virtualization</a></td><td>13.1.0.431</td><td>2</td></tr><tr><td><a href="/vdl/veeam-plug-in-for-sangfor-asv/">Veeam Plug-In for Sangfor aSV</a></td><td>13.1.1.3</td><td>2</td></tr><tr><td><a href="/vdl/veeam-plug-in-for-scale-computing-hypercore/">Veeam Plug-In for Scale Computing HyperCore</a></td><td>13.4.2.9</td><td>2</td></tr><tr><td><a href="/vdl/veeam-plug-in-for-xen/">Veeam Plug-In for Xen</a></td><td>13.1.1.7</td><td>2</td></tr><tr><td><a href="/vdl/veeam-plug-in-for-ovirt-kvm/">Veeam Plug-In for oVirt KVM</a></td><td>13.8.1.2</td><td>2</td></tr><tr><td><a href="/vdl/vro/">Veeam Recovery Orchestrator (VRO)</a></td><td>13.1.2.25</td><td>1</td></tr><tr><td><a href="/vdl/vspc/">Veeam Service Provider Console (VSPC)</a></td><td>9.3.0.35706</td><td>2</td></tr><tr><td><a href="/vdl/vsa/">Veeam Software Appliance (VSA)</a></td><td>13.1.2.57</td><td>5</td></tr></tbody></table></div>
 
 [Recent changes](/vdl/changes/)
