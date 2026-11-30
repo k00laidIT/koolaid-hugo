@@ -77,3 +77,13 @@ curl -L -C - -O "$url"
 sha256sum VeeamBackup*.iso        # Linux
 shasum -a 256 VeeamBackup*.iso    # macOS
 ```
+
+**PowerShell** - the `Veeam.Community.Vdl` module lists builds and downloads them with the hash check and resume built in:
+
+```powershell
+Install-Module Veeam.Community.Vdl
+Get-cVdlDownload VBR -ListVersions
+Get-cVdlDownload VBR -Version 12.3.2 -Path D:\ISO
+```
+
+Get it from the [PowerShell Gallery](https://www.powershellgallery.com/packages/Veeam.Community.Vdl); the source is on [GitHub](https://github.com/k00laidIT/Veeam/tree/master/Veeam.Community.Vdl).
