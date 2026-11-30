@@ -1,0 +1,5 @@
+{{- /* Per-page head tags. extend-head.html is cached site-wide by Blowfish, so
+       anything that depends on page front matter has to live here. */ -}}
+{{- if .Params.noindex }}
+<meta name="robots" content="noindex, nofollow, noarchive">
+{{- end }}

@@ -1,0 +1,1497 @@
+{
+  "events": [
+    {
+      "build": "12.3.2.4465",
+      "date": "2026-11-25",
+      "detail": "",
+      "kind": "new",
+      "product": "Veeam Backup & Replication",
+      "url": "https://download5.veeam.com/VBR/v12/VeeamBackup&Replication_12.3.2.4465_20260307.iso"
+    },
+    {
+      "build": "13.1.2.57",
+      "date": "2026-11-25",
+      "detail": "",
+      "kind": "new",
+      "product": "Veeam Software Appliance",
+      "url": "https://download2.veeam.com/VBR/v13/VeeamSoftwareAppliance_13.1.2.57_20261023.iso"
+    },
+    {
+      "build": "13.1.2.57",
+      "date": "2026-11-25",
+      "detail": "",
+      "kind": "new",
+      "product": "Veeam Software Appliance",
+      "url": "https://download2.veeam.com/VBR/v13/VeeamSoftwareAppliance_13.1.2.57_20261023.ova"
+    },
+    {
+      "build": "13.1.2.57",
+      "date": "2026-11-25",
+      "detail": "",
+      "kind": "new",
+      "product": "Veeam Software Appliance",
+      "url": "https://download2.veeam.com/VBR/v13/VeeamSoftwareAppliance_13.1.2.57_20261023.zip"
+    },
+    {
+      "build": "13.1.2.57",
+      "date": "2026-11-25",
+      "detail": "",
+      "kind": "new",
+      "product": "Veeam Backup & Replication",
+      "url": "https://download5.veeam.com/VBR/v13/VeeamBackup&Replication_13.1.2.57_20261105.iso"
+    },
+    {
+      "build": "13.1.0.7940",
+      "date": "2026-11-25",
+      "detail": "",
+      "kind": "new",
+      "product": "Veeam ONE",
+      "url": "https://download5.veeam.com/VONE/v13/VeeamONE_13.1.0.7940.iso"
+    },
+    {
+      "build": "13.1.2.812",
+      "date": "2026-11-25",
+      "detail": "",
+      "kind": "new",
+      "product": "Veeam Agent for Microsoft Windows",
+      "url": "https://download5.veeam.com/VAW/v13/VeeamAgentWindows_13.1.2.812.zip"
+    },
+    {
+      "build": "13.1.2.11",
+      "date": "2026-11-25",
+      "detail": "",
+      "kind": "new",
+      "product": "Veeam Agent for Linux",
+      "url": "https://download5.veeam.com/VDPP/v13/VeeamDataPlatformPremium_v13.1_20261106.iso"
+    },
+    {
+      "build": "13.10.1.4",
+      "date": "2026-11-25",
+      "detail": "",
+      "kind": "new",
+      "product": "Veeam Plug-In for Nutanix AHV",
+      "url": "https://download2.veeam.com/VAN/v13/veeam-platform-service-ahv-13.10.1.4-0.el9.x86_64.bndl"
+    },
+    {
+      "build": "13.10.1.4",
+      "date": "2026-11-25",
+      "detail": "",
+      "kind": "new",
+      "product": "Veeam Plug-In for Nutanix AHV",
+      "url": "https://download5.veeam.com/VAN/v13/VeeamPluginNutanixAHV_13.10.1.4.zip"
+    },
+    {
+      "build": "13.2.1.5",
+      "date": "2026-11-25",
+      "detail": "",
+      "kind": "new",
+      "product": "Veeam Plug-In for HPE Morpheus VM Essentials",
+      "url": "https://download2.veeam.com/VBR/v13/veeam-platform-service-hpemorpheusvme-13.2.1.5-0.el9.x86_64.bndl"
+    },
+    {
+      "build": "13.2.1.5",
+      "date": "2026-11-25",
+      "detail": "",
+      "kind": "new",
+      "product": "Veeam Plug-In for HPE Morpheus VM Essentials",
+      "url": "https://download2.veeam.com/VBR/v13/VeeamPluginHpeMorpheusVme_13.2.1.5.zip"
+    },
+    {
+      "build": "13.8.1.2",
+      "date": "2026-11-25",
+      "detail": "",
+      "kind": "new",
+      "product": "Veeam Plug-In for oVirt KVM",
+      "url": "https://download2.veeam.com/VBR/v13/veeam-platform-service-kvm-13.8.1.2-0.el9.x86_64.bndl"
+    },
+    {
+      "build": "13.8.1.2",
+      "date": "2026-11-25",
+      "detail": "",
+      "kind": "new",
+      "product": "Veeam Plug-In for oVirt KVM",
+      "url": "https://download5.veeam.com/VBR/v13/VeeamPluginKVM_13.8.1.2.zip"
+    },
+    {
+      "build": "13.1.1.3",
+      "date": "2026-11-25",
+      "detail": "",
+      "kind": "new",
+      "product": "Veeam Plug-In for Platform9",
+      "url": "https://download2.veeam.com/VBR/v13/veeam-platform-service-uhapi-13.1.1.3-0.el9.x86_64.bndl"
+    },
+    {
+      "build": "13.1.1.3",
+      "date": "2026-11-25",
+      "detail": "",
+      "kind": "new",
+      "product": "Veeam Plug-In for Platform9",
+      "url": "https://download2.veeam.com/VBR/v13/VeeamPluginUHAPI_13.1.1.3.zip"
+    },
+    {
+      "build": "13.4.1.3",
+      "date": "2026-11-25",
+      "detail": "",
+      "kind": "new",
+      "product": "Veeam Plug-In for Proxmox VE",
+      "url": "https://download2.veeam.com/VBR/v13/veeam-platform-service-pve-13.4.1.3-0.el9.x86_64.bndl"
+    },
+    {
+      "build": "13.4.1.3",
+      "date": "2026-11-25",
+      "detail": "",
+      "kind": "new",
+      "product": "Veeam Plug-In for Proxmox VE",
+      "url": "https://download2.veeam.com/VBR/v13/VeeamPluginPVE_13.4.1.3.zip"
+    },
+    {
+      "build": "13.1.0.431",
+      "date": "2026-11-25",
+      "detail": "",
+      "kind": "new",
+      "product": "Veeam Plug-In for Red Hat OpenShift Virtualization",
+      "url": "https://download2.veeam.com/VBR/v13/veeam-platform-service-kbv-13.1.0.431-0.el9.x86_64.bndl"
+    },
+    {
+      "build": "13.1.0.431",
+      "date": "2026-11-25",
+      "detail": "",
+      "kind": "new",
+      "product": "Veeam Plug-In for Red Hat OpenShift Virtualization",
+      "url": "https://download2.veeam.com/VBR/v13/VeeamPluginKubeVirt_13.1.0.431.zip"
+    },
+    {
+      "build": "13.1.1.3",
+      "date": "2026-11-25",
+      "detail": "",
+      "kind": "new",
+      "product": "Veeam Plug-In for Sangfor aSV",
+      "url": "https://download2.veeam.com/VBR/v13/veeam-platform-service-sfr-13.1.1.3-0.el9.x86_64.bndl"
+    },
+    {
+      "build": "13.1.1.3",
+      "date": "2026-11-25",
+      "detail": "",
+      "kind": "new",
+      "product": "Veeam Plug-In for Sangfor aSV",
+      "url": "https://download2.veeam.com/VBR/v13/VeeamPluginSFR_13.1.1.3.zip"
+    },
+    {
+      "build": "13.4.2.9",
+      "date": "2026-11-25",
+      "detail": "",
+      "kind": "new",
+      "product": "Veeam Plug-In for Scale Computing HyperCore",
+      "url": "https://download2.veeam.com/VBR/v13/veeam-platform-service-scp-13.4.2.9-0.el9.x86_64.bndl"
+    },
+    {
+      "build": "13.4.2.9",
+      "date": "2026-11-25",
+      "detail": "",
+      "kind": "new",
+      "product": "Veeam Plug-In for Scale Computing HyperCore",
+      "url": "https://download2.veeam.com/VBR/v13/VeeamPluginSCHyperCore_13.4.2.9.zip"
+    },
+    {
+      "build": "13.1.1.7",
+      "date": "2026-11-25",
+      "detail": "",
+      "kind": "new",
+      "product": "Veeam Plug-In for Xen",
+      "url": "https://download2.veeam.com/VBR/v13/veeam-platform-service-xen-13.1.1.7-0.el9.x86_64.bndl"
+    },
+    {
+      "build": "13.1.1.7",
+      "date": "2026-11-25",
+      "detail": "",
+      "kind": "new",
+      "product": "Veeam Plug-In for Xen",
+      "url": "https://download2.veeam.com/VBR/v13/VeeamPluginXen_13.1.1.7.zip"
+    },
+    {
+      "build": "8.6.0.5021",
+      "date": "2026-11-25",
+      "detail": "",
+      "kind": "new",
+      "product": "Veeam Backup for Microsoft 365",
+      "url": "https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.6.0.5021.iso"
+    },
+    {
+      "build": "13.1.2.4",
+      "date": "2026-11-25",
+      "detail": "",
+      "kind": "new",
+      "product": "Veeam Agent for Mac",
+      "url": "https://download5.veeam.com/VAM/v13/VeeamAgentMac_13.1.2.4.zip"
+    },
+    {
+      "build": "13.1.2.2270",
+      "date": "2026-11-25",
+      "detail": "",
+      "kind": "new",
+      "product": "Veeam Agent for Oracle Solaris",
+      "url": "https://download5.veeam.com/VAOS/v13/VeeamAgentSolaris-13.1.2.2270.zip"
+    },
+    {
+      "build": "13.1.2.2270",
+      "date": "2026-11-25",
+      "detail": "",
+      "kind": "new",
+      "product": "Veeam Agent for IBM AIX",
+      "url": "https://download5.veeam.com/VAIX/v13/VeeamAgentAix-13.1.2.2270-ppc64.tar.gz"
+    },
+    {
+      "build": "13.1.0.334",
+      "date": "2026-11-25",
+      "detail": "",
+      "kind": "new",
+      "product": "Veeam Management Pack for Microsoft System Center",
+      "url": "https://download5.veeam.com/VeeamMP/v13/VeeamManagementPack_13.1.0.334_20261021.iso"
+    },
+    {
+      "build": "9.3.0.35706",
+      "date": "2026-11-25",
+      "detail": "",
+      "kind": "new",
+      "product": "Veeam Service Provider Console",
+      "url": "https://download5.veeam.com/VSPC/v9/VeeamServiceProviderConsole_9.3.0.35706_20261026.iso"
+    },
+    {
+      "build": "12.3.2.4934",
+      "date": "2026-11-25",
+      "detail": "",
+      "kind": "new",
+      "product": "Veeam Backup & Replication",
+      "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.3.2.4934_20260918_patch.iso"
+    },
+    {
+      "build": "12.3.2.4934",
+      "date": "2026-11-25",
+      "detail": "",
+      "kind": "new",
+      "product": "Veeam Backup & Replication",
+      "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.3.2.4934_20260918_patch.exe"
+    },
+    {
+      "build": "13.1.2.57",
+      "date": "2026-11-25",
+      "detail": "",
+      "kind": "new",
+      "product": "Veeam Backup & Replication",
+      "url": "https://download5.veeam.com/VBR/v13/VeeamBackup&Replication_13.1.2.57_20261023.iso"
+    },
+    {
+      "build": "13.1.2.57",
+      "date": "2026-11-25",
+      "detail": "replaces VeeamBackup&Replication_13.1.2.57_20261023.iso",
+      "kind": "refresh",
+      "product": "Veeam Backup & Replication",
+      "url": "https://download5.veeam.com/VBR/v13/VeeamBackup&Replication_13.1.2.57_20261105.iso"
+    }
+  ],
+  "files": {
+    "https://download2.veeam.com/VAN/v13/veeam-platform-service-ahv-13.10.1.4-0.el9.x86_64.bndl": {
+      "build": "13.10.1.4",
+      "fail_count": 0,
+      "filename": "veeam-platform-service-ahv-13.10.1.4-0.el9.x86_64.bndl",
+      "first_seen": "2026-11-25",
+      "kind": "installer",
+      "last_modified": "2026-10-29",
+      "last_ok": "2026-11-30",
+      "product": "Veeam Plug-In for Nutanix AHV",
+      "released": "2026-10-27",
+      "size_bytes": 121125121,
+      "source": "current",
+      "type": "Linux BNDL"
+    },
+    "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.3.2.4934_20260918_patch.exe": {
+      "build": "12.3.2.4934",
+      "fail_count": 0,
+      "filename": "VeeamBackup&Replication_12.3.2.4934_20260918_patch.exe",
+      "first_seen": "2026-11-25",
+      "kind": "patch",
+      "last_modified": "2026-10-06",
+      "last_ok": "2026-11-30",
+      "product": "Veeam Backup & Replication",
+      "released": "2026-10-06",
+      "size_bytes": 1876064480,
+      "source": "previous",
+      "type": "Patch (EXE)"
+    },
+    "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.3.2.4934_20260918_patch.iso": {
+      "build": "12.3.2.4934",
+      "fail_count": 0,
+      "filename": "VeeamBackup&Replication_12.3.2.4934_20260918_patch.iso",
+      "first_seen": "2026-11-25",
+      "kind": "patch",
+      "last_modified": "2026-10-06",
+      "last_ok": "2026-11-30",
+      "product": "Veeam Backup & Replication",
+      "released": "2026-10-06",
+      "size_bytes": 4099072000,
+      "source": "previous",
+      "type": "Patch (ISO)"
+    },
+    "https://download2.veeam.com/VBR/v13/VeeamPluginHpeMorpheusVme_13.2.1.5.zip": {
+      "build": "13.2.1.5",
+      "fail_count": 0,
+      "filename": "VeeamPluginHpeMorpheusVme_13.2.1.5.zip",
+      "first_seen": "2026-11-25",
+      "kind": "installer",
+      "last_modified": "2026-10-29",
+      "last_ok": "2026-11-30",
+      "product": "Veeam Plug-In for HPE Morpheus VM Essentials",
+      "released": "2026-10-27",
+      "sha256": "760ca498b9ef083d532945e1a20a1435274cd4015b45167f99cf6ba78243a479",
+      "size_bytes": 138760663,
+      "source": "current",
+      "type": "Windows ZIP"
+    },
+    "https://download2.veeam.com/VBR/v13/VeeamPluginKubeVirt_13.1.0.431.zip": {
+      "build": "13.1.0.431",
+      "fail_count": 0,
+      "filename": "VeeamPluginKubeVirt_13.1.0.431.zip",
+      "first_seen": "2026-11-25",
+      "kind": "installer",
+      "last_modified": "2026-10-27",
+      "last_ok": "2026-11-30",
+      "product": "Veeam Plug-In for Red Hat OpenShift Virtualization",
+      "released": "2026-10-27",
+      "sha256": "cfc842a4e3a9387c8ceb49c403ddc939a0e74a04708aee0e2e8ac5962c7964b3",
+      "size_bytes": 61073601,
+      "source": "current",
+      "type": "Windows ZIP"
+    },
+    "https://download2.veeam.com/VBR/v13/VeeamPluginPVE_13.4.1.3.zip": {
+      "build": "13.4.1.3",
+      "fail_count": 0,
+      "filename": "VeeamPluginPVE_13.4.1.3.zip",
+      "first_seen": "2026-11-25",
+      "kind": "installer",
+      "last_modified": "2026-10-29",
+      "last_ok": "2026-11-30",
+      "product": "Veeam Plug-In for Proxmox VE",
+      "released": "2026-10-27",
+      "sha256": "81154b9509c4c8483bb551359aa75bcebb58061808321bc12831a56d6d87bad8",
+      "size_bytes": 139679111,
+      "source": "current",
+      "type": "Windows ZIP"
+    },
+    "https://download2.veeam.com/VBR/v13/VeeamPluginSCHyperCore_13.4.2.9.zip": {
+      "build": "13.4.2.9",
+      "fail_count": 0,
+      "filename": "VeeamPluginSCHyperCore_13.4.2.9.zip",
+      "first_seen": "2026-11-25",
+      "kind": "installer",
+      "last_modified": "2026-10-29",
+      "last_ok": "2026-11-30",
+      "product": "Veeam Plug-In for Scale Computing HyperCore",
+      "released": "2026-10-27",
+      "size_bytes": 139101284,
+      "source": "current",
+      "type": "Windows ZIP"
+    },
+    "https://download2.veeam.com/VBR/v13/VeeamPluginSFR_13.1.1.3.zip": {
+      "build": "13.1.1.3",
+      "fail_count": 0,
+      "filename": "VeeamPluginSFR_13.1.1.3.zip",
+      "first_seen": "2026-11-25",
+      "kind": "installer",
+      "last_modified": "2026-10-29",
+      "last_ok": "2026-11-30",
+      "product": "Veeam Plug-In for Sangfor aSV",
+      "released": "2026-10-27",
+      "sha256": "549a2f61dfcaa8343a3cce80b4662d254785805c9c8d5ea83f186ca2b6d0b99a",
+      "size_bytes": 170685621,
+      "source": "current",
+      "type": "Windows ZIP"
+    },
+    "https://download2.veeam.com/VBR/v13/VeeamPluginUHAPI_13.1.1.3.zip": {
+      "build": "13.1.1.3",
+      "fail_count": 0,
+      "filename": "VeeamPluginUHAPI_13.1.1.3.zip",
+      "first_seen": "2026-11-25",
+      "kind": "installer",
+      "last_modified": "2026-10-29",
+      "last_ok": "2026-11-30",
+      "product": "Veeam Plug-In for Platform9",
+      "released": "2026-10-27",
+      "sha256": "42d14383f0b73829ee1fd5f0fc5805ac98927f93eff693132c65bab2233de561",
+      "size_bytes": 141386394,
+      "source": "current",
+      "type": "Windows ZIP"
+    },
+    "https://download2.veeam.com/VBR/v13/VeeamPluginXen_13.1.1.7.zip": {
+      "build": "13.1.1.7",
+      "fail_count": 0,
+      "filename": "VeeamPluginXen_13.1.1.7.zip",
+      "first_seen": "2026-11-25",
+      "kind": "installer",
+      "last_modified": "2026-10-29",
+      "last_ok": "2026-11-30",
+      "product": "Veeam Plug-In for Xen",
+      "released": "2026-10-27",
+      "sha256": "5893beeba46824391672d52602488b64d59ca6751b107c1200abcf37e82d81f7",
+      "size_bytes": 139058930,
+      "source": "current",
+      "type": "Windows ZIP"
+    },
+    "https://download2.veeam.com/VBR/v13/VeeamSoftwareAppliance_13.1.2.57_20261023.iso": {
+      "build": "13.1.2.57",
+      "fail_count": 0,
+      "filename": "VeeamSoftwareAppliance_13.1.2.57_20261023.iso",
+      "first_seen": "2026-11-25",
+      "kind": "installer",
+      "last_modified": "2026-10-27",
+      "last_ok": "2026-11-30",
+      "probed_through": "2026-11-30",
+      "product": "Veeam Software Appliance",
+      "released": "2026-10-27",
+      "sha256": "c5a41b4e6ef2ac8282b43b3968009eef88140c7664d40866945bdf95a425b369",
+      "size_bytes": 16707616768,
+      "source": "current",
+      "type": "Bootable ISO (ISO)"
+    },
+    "https://download2.veeam.com/VBR/v13/VeeamSoftwareAppliance_13.1.2.57_20261023.ova": {
+      "build": "13.1.2.57",
+      "fail_count": 0,
+      "filename": "VeeamSoftwareAppliance_13.1.2.57_20261023.ova",
+      "first_seen": "2026-11-25",
+      "kind": "installer",
+      "last_modified": "2026-10-27",
+      "last_ok": "2026-11-30",
+      "probed_through": "2026-11-30",
+      "product": "Veeam Software Appliance",
+      "released": "2026-10-27",
+      "sha256": "942f03c5d767f27fbd1f286c35325bb1e9faaa7a110789c3754762a5f039f19d",
+      "size_bytes": 17282170880,
+      "source": "current",
+      "type": "VMware OVA (OVA)"
+    },
+    "https://download2.veeam.com/VBR/v13/VeeamSoftwareAppliance_13.1.2.57_20261023.zip": {
+      "build": "13.1.2.57",
+      "fail_count": 0,
+      "filename": "VeeamSoftwareAppliance_13.1.2.57_20261023.zip",
+      "first_seen": "2026-11-25",
+      "kind": "installer",
+      "last_modified": "2026-10-27",
+      "last_ok": "2026-11-30",
+      "probed_through": "2026-11-30",
+      "product": "Veeam Software Appliance",
+      "released": "2026-10-27",
+      "sha256": "c46dd123f31421a01568d41f1a90222e7b104da15a9ed507184156aa85f456fe",
+      "size_bytes": 16659400946,
+      "source": "current",
+      "type": "Hyper\u2011V VHDX (ZIP)"
+    },
+    "https://download2.veeam.com/VBR/v13/veeam-platform-service-hpemorpheusvme-13.2.1.5-0.el9.x86_64.bndl": {
+      "build": "13.2.1.5",
+      "fail_count": 0,
+      "filename": "veeam-platform-service-hpemorpheusvme-13.2.1.5-0.el9.x86_64.bndl",
+      "first_seen": "2026-11-25",
+      "kind": "installer",
+      "last_modified": "2026-10-29",
+      "last_ok": "2026-11-30",
+      "product": "Veeam Plug-In for HPE Morpheus VM Essentials",
+      "released": "2026-10-27",
+      "sha256": "0d00fc1173e6c8ff995176795aeb3e26546baa3b62090363449f787351cb429e",
+      "size_bytes": 120554299,
+      "source": "current",
+      "type": "Linux BNDL"
+    },
+    "https://download2.veeam.com/VBR/v13/veeam-platform-service-kbv-13.1.0.431-0.el9.x86_64.bndl": {
+      "build": "13.1.0.431",
+      "fail_count": 0,
+      "filename": "veeam-platform-service-kbv-13.1.0.431-0.el9.x86_64.bndl",
+      "first_seen": "2026-11-25",
+      "kind": "installer",
+      "last_modified": "2026-10-27",
+      "last_ok": "2026-11-30",
+      "product": "Veeam Plug-In for Red Hat OpenShift Virtualization",
+      "released": "2026-10-27",
+      "sha256": "dd20fbb46d97f4c015f2ced8ef3225b614e524986d096a34d1a0999db0fb7edc",
+      "size_bytes": 44451693,
+      "source": "current",
+      "type": "Linux BNDL"
+    },
+    "https://download2.veeam.com/VBR/v13/veeam-platform-service-kvm-13.8.1.2-0.el9.x86_64.bndl": {
+      "build": "13.8.1.2",
+      "fail_count": 0,
+      "filename": "veeam-platform-service-kvm-13.8.1.2-0.el9.x86_64.bndl",
+      "first_seen": "2026-11-25",
+      "kind": "installer",
+      "last_modified": "2026-10-29",
+      "last_ok": "2026-11-30",
+      "product": "Veeam Plug-In for oVirt KVM",
+      "released": "2026-10-27",
+      "sha256": "100eedf111c52c231bd199d48c9901e8d600a556d8e0bdd0964bde11871a9018",
+      "size_bytes": 120609788,
+      "source": "current",
+      "type": "Linux BNDL"
+    },
+    "https://download2.veeam.com/VBR/v13/veeam-platform-service-pve-13.4.1.3-0.el9.x86_64.bndl": {
+      "build": "13.4.1.3",
+      "fail_count": 0,
+      "filename": "veeam-platform-service-pve-13.4.1.3-0.el9.x86_64.bndl",
+      "first_seen": "2026-11-25",
+      "kind": "installer",
+      "last_modified": "2026-10-29",
+      "last_ok": "2026-11-30",
+      "product": "Veeam Plug-In for Proxmox VE",
+      "released": "2026-10-27",
+      "sha256": "343c74858997d2e87d740123e72ec79d2e2b6e62d73e9eb283d9cfb8eb8209b7",
+      "size_bytes": 121104703,
+      "source": "current",
+      "type": "Linux BNDL"
+    },
+    "https://download2.veeam.com/VBR/v13/veeam-platform-service-scp-13.4.2.9-0.el9.x86_64.bndl": {
+      "build": "13.4.2.9",
+      "fail_count": 0,
+      "filename": "veeam-platform-service-scp-13.4.2.9-0.el9.x86_64.bndl",
+      "first_seen": "2026-11-25",
+      "kind": "installer",
+      "last_modified": "2026-10-29",
+      "last_ok": "2026-11-30",
+      "product": "Veeam Plug-In for Scale Computing HyperCore",
+      "released": "2026-10-27",
+      "sha256": "c4d48e013a637e5d3d9217d98116faa968c2f4be5966a60ba802ce03d802eb1c",
+      "size_bytes": 120586518,
+      "source": "current",
+      "type": "Linux BNDL"
+    },
+    "https://download2.veeam.com/VBR/v13/veeam-platform-service-sfr-13.1.1.3-0.el9.x86_64.bndl": {
+      "build": "13.1.1.3",
+      "fail_count": 0,
+      "filename": "veeam-platform-service-sfr-13.1.1.3-0.el9.x86_64.bndl",
+      "first_seen": "2026-11-25",
+      "kind": "installer",
+      "last_modified": "2026-10-29",
+      "last_ok": "2026-11-30",
+      "product": "Veeam Plug-In for Sangfor aSV",
+      "released": "2026-10-27",
+      "sha256": "13fa7515a98a33585cde3849999730164b241cfed733db8e504d0340a3e24670",
+      "size_bytes": 149156408,
+      "source": "current",
+      "type": "Linux BNDL"
+    },
+    "https://download2.veeam.com/VBR/v13/veeam-platform-service-uhapi-13.1.1.3-0.el9.x86_64.bndl": {
+      "build": "13.1.1.3",
+      "fail_count": 0,
+      "filename": "veeam-platform-service-uhapi-13.1.1.3-0.el9.x86_64.bndl",
+      "first_seen": "2026-11-25",
+      "kind": "installer",
+      "last_modified": "2026-10-29",
+      "last_ok": "2026-11-30",
+      "product": "Veeam Plug-In for Platform9",
+      "released": "2026-10-27",
+      "sha256": "6229c620be91f65f658e8c966aec336ce323a4c2c081f7b13372dd7da2b40048",
+      "size_bytes": 121468552,
+      "source": "current",
+      "type": "Linux BNDL"
+    },
+    "https://download2.veeam.com/VBR/v13/veeam-platform-service-xen-13.1.1.7-0.el9.x86_64.bndl": {
+      "build": "13.1.1.7",
+      "fail_count": 0,
+      "filename": "veeam-platform-service-xen-13.1.1.7-0.el9.x86_64.bndl",
+      "first_seen": "2026-11-25",
+      "kind": "installer",
+      "last_modified": "2026-10-29",
+      "last_ok": "2026-11-30",
+      "product": "Veeam Plug-In for Xen",
+      "released": "2026-10-27",
+      "sha256": "c9345ca86c724dd7d9bc8dae0566044bfb4817390a5a9b752547fb7f29e8d01a",
+      "size_bytes": 120581964,
+      "source": "current",
+      "type": "Linux BNDL"
+    },
+    "https://download5.veeam.com/VAIX/v13/VeeamAgentAix-13.1.2.2270-ppc64.tar.gz": {
+      "build": "13.1.2.2270",
+      "fail_count": 0,
+      "filename": "VeeamAgentAix-13.1.2.2270-ppc64.tar.gz",
+      "first_seen": "2026-11-25",
+      "kind": "installer",
+      "last_modified": "2026-10-27",
+      "last_ok": "2026-11-30",
+      "product": "Veeam Agent for IBM AIX",
+      "released": "2026-10-27",
+      "sha256": "8308c7641e0ad2c7f927bb0a74a9ba374a672192afc2e2cb708e1a18e50b080e",
+      "size_bytes": 86255326,
+      "source": "current",
+      "type": "TAR.GZ"
+    },
+    "https://download5.veeam.com/VAM/v13/VeeamAgentMac_13.1.2.4.zip": {
+      "build": "13.1.2.4",
+      "fail_count": 0,
+      "filename": "VeeamAgentMac_13.1.2.4.zip",
+      "first_seen": "2026-11-25",
+      "kind": "installer",
+      "last_modified": "2026-10-27",
+      "last_ok": "2026-11-30",
+      "product": "Veeam Agent for Mac",
+      "released": "2026-10-27",
+      "sha256": "3499220059283072f2b96c9f096ff0e6cc785f0eec231b4837e27d15aa42e03a",
+      "size_bytes": 205608722,
+      "source": "current",
+      "type": "ZIP"
+    },
+    "https://download5.veeam.com/VAN/v13/VeeamPluginNutanixAHV_13.10.1.4.zip": {
+      "build": "13.10.1.4",
+      "fail_count": 0,
+      "filename": "VeeamPluginNutanixAHV_13.10.1.4.zip",
+      "first_seen": "2026-11-25",
+      "kind": "installer",
+      "last_modified": "2026-10-29",
+      "last_ok": "2026-11-30",
+      "product": "Veeam Plug-In for Nutanix AHV",
+      "released": "2026-10-27",
+      "sha256": "7f180ce318dc38d033835e82b0fcaa90397d4f2d216beb73707820e0d0d4d49f",
+      "size_bytes": 139800406,
+      "source": "current",
+      "type": "Windows ZIP"
+    },
+    "https://download5.veeam.com/VAOS/v13/VeeamAgentSolaris-13.1.2.2270.zip": {
+      "build": "13.1.2.2270",
+      "fail_count": 0,
+      "filename": "VeeamAgentSolaris-13.1.2.2270.zip",
+      "first_seen": "2026-11-25",
+      "kind": "installer",
+      "last_modified": "2026-10-27",
+      "last_ok": "2026-11-30",
+      "product": "Veeam Agent for Oracle Solaris",
+      "released": "2026-10-27",
+      "sha256": "bab3d4b1eea616aed897a427a4da25a6a8f34384002bae08a5a71f26e60e0967",
+      "size_bytes": 145301897,
+      "source": "current",
+      "type": "ZIP"
+    },
+    "https://download5.veeam.com/VAW/v13/VeeamAgentWindows_13.1.2.812.zip": {
+      "build": "13.1.2.812",
+      "fail_count": 0,
+      "filename": "VeeamAgentWindows_13.1.2.812.zip",
+      "first_seen": "2026-11-25",
+      "kind": "installer",
+      "last_modified": "2026-10-27",
+      "last_ok": "2026-11-30",
+      "product": "Veeam Agent for Microsoft Windows",
+      "released": "2026-10-27",
+      "sha256": "2be5e2a45a8dd85dd4664d1dd82389a129ac30e4a107f55f9d1dff6b1e0f8d45",
+      "size_bytes": 183469804,
+      "source": "current",
+      "type": "ZIP"
+    },
+    "https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.6.0.5021.iso": {
+      "build": "8.6.0.5021",
+      "fail_count": 0,
+      "filename": "VeeamBackupMicrosoft365_8.6.0.5021.iso",
+      "first_seen": "2026-11-25",
+      "kind": "installer",
+      "last_modified": "2026-11-17",
+      "last_ok": "2026-11-30",
+      "product": "Veeam Backup for Microsoft 365",
+      "released": "2026-11-18",
+      "sha256": "ce51af45cb4d27e733dd4a044afa841df8de6cea24c3d0f9806e1466e7dfaf99",
+      "size_bytes": 1766348800,
+      "source": "current",
+      "type": "ISO"
+    },
+    "https://download5.veeam.com/VBR/v12/VeeamBackup&Replication_12.3.2.4465_20260307.iso": {
+      "build": "12.3.2.4465",
+      "fail_count": 0,
+      "filename": "VeeamBackup&Replication_12.3.2.4465_20260307.iso",
+      "first_seen": "2026-11-25",
+      "kind": "installer",
+      "last_modified": "2026-03-12",
+      "last_ok": "2026-11-30",
+      "product": "Veeam Backup & Replication",
+      "released": "2026-03-12",
+      "size_bytes": 15835750400,
+      "source": "seed",
+      "type": "ISO"
+    },
+    "https://download5.veeam.com/VBR/v13/VeeamBackup&Replication_13.1.2.57_20261023.iso": {
+      "build": "13.1.2.57",
+      "fail_count": 0,
+      "filename": "VeeamBackup&Replication_13.1.2.57_20261023.iso",
+      "first_seen": "2026-11-25",
+      "kind": "installer",
+      "last_modified": "2026-10-27",
+      "last_ok": "2026-11-30",
+      "product": "Veeam Backup & Replication",
+      "released": "2026-10-27",
+      "size_bytes": 20331894784,
+      "source": "seed",
+      "superseded_by": "https://download5.veeam.com/VBR/v13/VeeamBackup&Replication_13.1.2.57_20261105.iso",
+      "superseded_on": "2026-11-25",
+      "type": "ISO"
+    },
+    "https://download5.veeam.com/VBR/v13/VeeamBackup&Replication_13.1.2.57_20261105.iso": {
+      "build": "13.1.2.57",
+      "fail_count": 0,
+      "filename": "VeeamBackup&Replication_13.1.2.57_20261105.iso",
+      "first_seen": "2026-11-25",
+      "kind": "installer",
+      "last_modified": "2026-11-06",
+      "last_ok": "2026-11-30",
+      "probed_through": "2026-11-30",
+      "product": "Veeam Backup & Replication",
+      "released": "2026-10-27",
+      "sha256": "659b737bf373f23e91d5afb5defc386f5160bd6bc28dc06df4f28fbca5663eae",
+      "size_bytes": 20331913216,
+      "source": "current",
+      "type": "ISO"
+    },
+    "https://download5.veeam.com/VBR/v13/VeeamPluginKVM_13.8.1.2.zip": {
+      "build": "13.8.1.2",
+      "fail_count": 0,
+      "filename": "VeeamPluginKVM_13.8.1.2.zip",
+      "first_seen": "2026-11-25",
+      "kind": "installer",
+      "last_modified": "2026-10-29",
+      "last_ok": "2026-11-30",
+      "product": "Veeam Plug-In for oVirt KVM",
+      "released": "2026-10-27",
+      "sha256": "b90eb79aedb8436deb835c5cee064017fc74125f644ad198dd8827a66c803990",
+      "size_bytes": 138967214,
+      "source": "current",
+      "type": "Windows ZIP"
+    },
+    "https://download5.veeam.com/VDPP/v13/VeeamDataPlatformPremium_v13.1_20261106.iso": {
+      "build": "13.1.2.25",
+      "fail_count": 0,
+      "filename": "VeeamDataPlatformPremium_v13.1_20261106.iso",
+      "first_seen": "2026-11-25",
+      "kind": "installer",
+      "last_modified": "2026-11-09",
+      "last_ok": "2026-11-30",
+      "probed_through": "2026-11-30",
+      "product": "Veeam Recovery Orchestrator",
+      "released": "2026-10-27",
+      "sha256": "ebb388472631bbee1a079134a6732effcf99131391868d04dbe8578f33b147a0",
+      "size_bytes": 25298364416,
+      "source": "current",
+      "type": "ISO"
+    },
+    "https://download5.veeam.com/VONE/v13/VeeamONE_13.1.0.7940.iso": {
+      "build": "13.1.0.7940",
+      "fail_count": 0,
+      "filename": "VeeamONE_13.1.0.7940.iso",
+      "first_seen": "2026-11-25",
+      "kind": "installer",
+      "last_modified": "2026-10-27",
+      "last_ok": "2026-11-30",
+      "product": "Veeam ONE",
+      "released": "2026-10-27",
+      "sha256": "1c97a15ea413378a852b8de2b5c4a5e0256c622d5a7c6315119a8f1698b53d74",
+      "size_bytes": 5122048000,
+      "source": "current",
+      "type": "ISO"
+    },
+    "https://download5.veeam.com/VSPC/v9/VeeamServiceProviderConsole_9.3.0.35706_20261026.iso": {
+      "build": "9.3.0.35706",
+      "fail_count": 0,
+      "filename": "VeeamServiceProviderConsole_9.3.0.35706_20261026.iso",
+      "first_seen": "2026-11-25",
+      "kind": "installer",
+      "last_modified": "2026-10-27",
+      "last_ok": "2026-11-30",
+      "probed_through": "2026-11-30",
+      "product": "Veeam Service Provider Console",
+      "released": "2026-10-27",
+      "sha256": "a8b68f363e448bb60b54edca829705bf691f40e685d0e3dbf945d46837e7c380",
+      "size_bytes": 5312591872,
+      "source": "current",
+      "type": "ISO"
+    },
+    "https://download5.veeam.com/VeeamMP/v13/VeeamManagementPack_13.1.0.334_20261021.iso": {
+      "build": "13.1.0.334",
+      "fail_count": 0,
+      "filename": "VeeamManagementPack_13.1.0.334_20261021.iso",
+      "first_seen": "2026-11-25",
+      "kind": "installer",
+      "last_modified": "2026-10-29",
+      "last_ok": "2026-11-30",
+      "probed_through": "2026-11-30",
+      "product": "Veeam Management Pack for Microsoft System Center",
+      "released": "2026-10-29",
+      "sha256": "844c5127655f15b6c7bcbcec76d789f7dc137c335d77dc2c4ef968219959dab6",
+      "size_bytes": 1276762112,
+      "source": "current",
+      "type": "ISO"
+    }
+  },
+  "first_run": "2026-11-25",
+  "kbs": {
+    "2681": {
+      "builds": [
+        "1.0.0.944",
+        "1.0.1.364",
+        "12.3.2.4465",
+        "12.3.2.4854",
+        "12.3.2.4934",
+        "13.0.0.772",
+        "13.0.1.203",
+        "13.0.1.404",
+        "13.0.1.94",
+        "13.0.3.213",
+        "13.1.0.252",
+        "13.1.2.11",
+        "2.0.0.400",
+        "2.0.1.665",
+        "3.0.0.865",
+        "3.0.1.1046",
+        "3.0.2.1185",
+        "4.0.0.1961",
+        "4.0.1.2365",
+        "5.0.0.4318",
+        "5.0.1.4493",
+        "5.0.2.4567",
+        "5.0.2.4707",
+        "6.0.0.1058",
+        "6.0.0.1060",
+        "6.0.2.1168",
+        "6.0.3.1221",
+        "6.1.0.1498",
+        "6.1.2.1781",
+        "6.2.0.101",
+        "6.3.0.73",
+        "6.3.1.1016",
+        "6.3.2.1207",
+        "6.3.2.1307",
+        "6.3.2.1405",
+        "6.3.2.1501"
+      ],
+      "title": "KB2681: Build Numbers and Versions of Veeam Agent for Linux"
+    },
+    "3219": {
+      "builds": [],
+      "title": "SCOM management pack for VMware and Hyper-V | Veeam"
+    },
+    "4299": {
+      "builds": [
+        "11.0.3.819",
+        "11.1.3.33",
+        "12.0.4.1020",
+        "12.5.0.465",
+        "12.6.0.632",
+        "12.6.1.15",
+        "12.7.0.172",
+        "12.7.1.12",
+        "13.10.0.605",
+        "13.8.0.582",
+        "13.9.0.212",
+        "13.9.1.11",
+        "13.9.2.17",
+        "13.9.3.43",
+        "4.0.0.1899",
+        "4.0.1.18",
+        "5.0.0.1080",
+        "6.0.0.1228",
+        "6.1.0.14",
+        "7.0.0.241",
+        "7.0.1.12"
+      ],
+      "title": "KB4299: Build Numbers and Versions of Veeam Plug-In for Nutanix AHV"
+    },
+    "4354": {
+      "builds": [
+        "1.0.0.713",
+        "1.0.1.822",
+        "12.3.2.4465",
+        "12.3.2.4934",
+        "13.0.0.608",
+        "13.0.1.202",
+        "13.0.1.402",
+        "13.0.1.84",
+        "13.0.3.609",
+        "13.1.0.228",
+        "2.0.0.747",
+        "2.0.0.750",
+        "2.0.2.854",
+        "2.0.3.904",
+        "2.1.0.244",
+        "2.1.2.464",
+        "2.2.0.81",
+        "2.3.0.65",
+        "2.3.1.1009",
+        "2.3.2.1302",
+        "2.3.2.1501"
+      ],
+      "title": "KB4354: Build Numbers and Versions of Veeam Agent for Mac"
+    },
+    "4355": {
+      "builds": [
+        "1.0.0.39",
+        "13.0.0.1973",
+        "13.0.1.2030",
+        "13.0.1.2106",
+        "13.0.2.2108",
+        "13.0.3.2122",
+        "13.1.0.2260",
+        "13.1.2.2270",
+        "2.0.0.256",
+        "3.0.0.561",
+        "4.0.0.891",
+        "4.0.1.1173",
+        "4.1.0.1401",
+        "4.1.1.1423",
+        "4.5.0.1616",
+        "4.6.0.1772",
+        "4.6.1.1789"
+      ],
+      "title": "KB4355: Build Numbers and Versions of Veeam Agent for IBM AIX"
+    },
+    "4356": {
+      "builds": [
+        "1.0.0.41",
+        "13.0.0.1973",
+        "13.0.1.2030",
+        "13.0.1.2106",
+        "13.0.2.2108",
+        "13.0.3.2122",
+        "13.1.0.2260",
+        "13.1.2.2270",
+        "2.0.0.126",
+        "2.1.0.276",
+        "3.0.0.561",
+        "4.0.0.1029",
+        "4.0.1.1173",
+        "4.1.0.1401",
+        "4.1.1.1423",
+        "4.5.0.1616",
+        "4.6.0.1772",
+        "4.6.1.1789"
+      ],
+      "title": "KB4356: Build Numbers and Versions of Veeam Agent for Oracle Solaris"
+    },
+    "4358": {
+      "builds": [
+        "1.0.0.895",
+        "13.0.0.1005",
+        "13.0.0.1167",
+        "13.0.2.27",
+        "13.0.3.26",
+        "13.1.0.483",
+        "13.1.2.25",
+        "2.0.1.1403",
+        "2.0.1.1463",
+        "3.0.0.1770",
+        "4.0.0.2088",
+        "5.0.0.2768",
+        "6.0.0.3516",
+        "7.0.0.337",
+        "7.0.0.379",
+        "7.1.0.205",
+        "7.1.0.230",
+        "7.1.0.278",
+        "7.1.0.286",
+        "7.2.0.203",
+        "7.2.1.286",
+        "7.2.1.290"
+      ],
+      "title": "KB4358: Build Numbers and Versions of Veeam Recovery Orchestrator"
+    },
+    "4362": {
+      "builds": [
+        "11.0.2.253",
+        "11.1.2.253",
+        "12.0.3.412",
+        "12.1.3.431",
+        "12.2.3.19",
+        "12.4.0.385",
+        "12.4.1.45",
+        "12.5.0.299",
+        "12.6.0.166",
+        "13.7.0.473",
+        "13.7.1.10",
+        "13.7.3.26",
+        "13.8.0.359",
+        "2.0.0.280",
+        "2.0.1.27",
+        "3.0.0.833",
+        "3.0.1.855",
+        "3.0.2.11",
+        "4.0.0.883",
+        "4.0.1.108",
+        "5.0.0.515",
+        "6.0.0.99",
+        "6.0.2.11"
+      ],
+      "title": "KB4362: Build Numbers and Versions of Veeam Plug-In for oVirt KVM"
+    },
+    "4372": {
+      "builds": [
+        "1.0.0.1429",
+        "1.0.2.1992",
+        "2.0.0.3955",
+        "2.1.0.4675",
+        "2.1.1.4793",
+        "3.0.0.1769",
+        "3.1.0.2298",
+        "3.1.0.2378",
+        "3.1.1.2714",
+        "3.1.2.3133",
+        "3.2.0.3957",
+        "3.2.1.4038"
+      ],
+      "title": "KB4372: Build Numbers and Versions of Veeam Backup for Salesforce"
+    },
+    "4696": {
+      "builds": [
+        "12.3.0.310",
+        "12.3.1.1139",
+        "12.3.2.3617",
+        "12.3.2.4165",
+        "12.3.2.4465",
+        "12.3.2.4854",
+        "12.3.2.4934",
+        "2.3.2.1302",
+        "6.3.2.1302",
+        "6.3.2.1307",
+        "6.3.2.1405",
+        "6.3.3.38"
+      ],
+      "title": "KB4696: Release Information for Veeam Backup & Replication 12.3"
+    },
+    "4705": {
+      "builds": [
+        "12.0.0.2498",
+        "12.0.1.2591",
+        "12.1.0.3208",
+        "12.2.0.4093",
+        "12.3.0.4670",
+        "12.3.0.7165"
+      ],
+      "title": "KB4705: Release Information for Veeam ONE 12 and Updates"
+    },
+    "4706": {
+      "builds": [
+        "1.0.0.439",
+        "1.0.1.1031",
+        "1.3.0.177",
+        "1.3.0.189",
+        "1.5.0.60",
+        "12.1.0.313",
+        "12.1.1.1024",
+        "12.1.3.197",
+        "12.1.3.217",
+        "12.1.5.17",
+        "13.3.0.237",
+        "13.3.3.23",
+        "13.4.0.300"
+      ],
+      "title": "KB4706: Build Numbers and Versions of Veeam Plug-In for Proxmox VE"
+    },
+    "4738": {
+      "builds": [
+        "13.0.0.4967",
+        "13.0.1.1009",
+        "13.0.1.1071",
+        "13.0.1.180",
+        "13.0.1.203",
+        "13.0.1.2067",
+        "13.0.1.402",
+        "13.0.1.404",
+        "13.0.2.1102",
+        "13.0.2.2108",
+        "13.0.2.29",
+        "13.0.3.1220",
+        "13.0.3.63",
+        "13.1.0.411",
+        "13.1.1.18",
+        "13.1.1.700",
+        "13.1.2.11",
+        "13.1.2.2270",
+        "13.1.2.57",
+        "13.1.2.812"
+      ],
+      "title": "KB4738: Release Information for Veeam Backup & Replication 13 and Updates"
+    },
+    "4762": {
+      "builds": [
+        "13.0.0.5630",
+        "13.0.0.5729",
+        "13.0.0.5761",
+        "13.0.1.5924",
+        "13.0.1.6168",
+        "13.0.2.6723",
+        "13.0.2.7159",
+        "13.1.0.7034",
+        "13.1.0.7233",
+        "13.1.0.7940"
+      ],
+      "title": "KB4762: Release Information for Veeam ONE 13 and Updates"
+    },
+    "4788": {
+      "builds": [
+        "9.0.0.29555",
+        "9.0.0.29860",
+        "9.1.0.30345",
+        "9.1.0.30636",
+        "9.1.0.30713",
+        "9.2.0.33215",
+        "9.2.1.33875",
+        "9.3.0.35057",
+        "9.3.0.35706"
+      ],
+      "title": "KB4788: Release Information for Veeam Service Provider Console 9 and Updates"
+    },
+    "4897": {
+      "builds": [
+        "13.0.0.1005",
+        "13.0.0.1167",
+        "13.0.1.1071",
+        "13.0.1.180",
+        "13.0.1.5860",
+        "13.0.1.6168",
+        "13.0.2.27",
+        "13.0.2.29",
+        "13.0.2.6723",
+        "13.0.2.7159",
+        "13.0.3.26",
+        "13.0.3.63",
+        "13.1.0.411",
+        "13.1.0.483",
+        "13.1.0.7034",
+        "13.1.0.7940",
+        "13.1.2.25",
+        "13.1.2.57"
+      ],
+      "title": "KB4897: Release Information for Veeam Recovery Orchestrator 13 and Updates"
+    }
+  },
+  "resolved": {
+    "Veeam Agent for IBM AIX|13.0.3.2122|https://www.veeam.com/kb4738": {
+      "checked": "2026-11-30",
+      "sig": "8a9bd8a24915b926e6e602e9c700f09760239c47d7e3c7480739ca6f85c2ef56|83.3 MB|2026-08-25",
+      "urls": []
+    },
+    "Veeam Agent for IBM AIX|13.1.2.2270|https://www.veeam.com/send_license/ibm-aix-agent/": {
+      "checked": "2026-11-25",
+      "sig": "8308c7641e0ad2c7f927bb0a74a9ba374a672192afc2e2cb708e1a18e50b080e|82.3 MB|2026-10-27",
+      "urls": [
+        "https://download5.veeam.com/VAIX/v13/VeeamAgentAix-13.1.2.2270-ppc64.tar.gz"
+      ]
+    },
+    "Veeam Agent for IBM AIX|4.6.1.1789|https://www.veeam.com/KB4355": {
+      "checked": "2026-11-30",
+      "sig": "f03f3e9f4af50c3ebd9bb4dc3efc67f86095728f0d9bdc06307281ca8d4feca3|107 MB|2025-03-19",
+      "urls": []
+    },
+    "Veeam Agent for Linux|13.0.3.213|https://www.veeam.com/kb4738": {
+      "checked": "2026-11-30",
+      "sig": "ce994d539660439797a50748aab387784515754c2ff30fa903e7a36a2097d7ba|1.4 GB|2026-08-25",
+      "urls": []
+    },
+    "Veeam Agent for Linux|13.1.2.11|https://www.veeam.com/products/physical/linux-backup-recovery-download.html": {
+      "checked": "2026-11-30",
+      "sig": "None|None|2026-10-27",
+      "urls": []
+    },
+    "Veeam Agent for Linux|6.3.2.1501|https://www.veeam.com/KB2681": {
+      "checked": "2026-11-30",
+      "sig": "17b7bef9448345dae7cf40ebc508199ab3cbb5f729e92967b2050ad5fc0da90e|2 GB|2026-10-06",
+      "urls": []
+    },
+    "Veeam Agent for Mac|13.0.3.609|https://www.veeam.com/kb4738": {
+      "checked": "2026-11-30",
+      "sig": "770a8f9c0c789aa56e271e481ba6672fdac224af734ed29219fbf1acd68d4537|192.5 MB|2026-08-25",
+      "urls": []
+    },
+    "Veeam Agent for Mac|13.1.2.4|https://www.veeam.com/send_license/mac-agent/": {
+      "checked": "2026-11-25",
+      "sig": "3499220059283072f2b96c9f096ff0e6cc785f0eec231b4837e27d15aa42e03a|196.1 MB|2026-10-27",
+      "urls": [
+        "https://download5.veeam.com/VAM/v13/VeeamAgentMac_13.1.2.4.zip"
+      ]
+    },
+    "Veeam Agent for Mac|2.3.2.1501|https://www.veeam.com/KB4354": {
+      "checked": "2026-11-30",
+      "sig": "abece4619d8e45da17bee8b6c5ee9626b60be50433c9c74f836a4a70022e4677|133.9 MB|2026-10-06",
+      "urls": []
+    },
+    "Veeam Agent for Microsoft Windows|13.0.4.1341|https://www.veeam.com/kb4738": {
+      "checked": "2026-11-30",
+      "sig": "05b6ee159ac2cf78ce49d1867ae4b502a368065dfd217da810b9c52bfc07b0d5|178.6 MB|2026-08-25",
+      "urls": []
+    },
+    "Veeam Agent for Microsoft Windows|13.1.2.812|https://www.veeam.com/send_license/backup-agent-windows/": {
+      "checked": "2026-11-25",
+      "sig": "2be5e2a45a8dd85dd4664d1dd82389a129ac30e4a107f55f9d1dff6b1e0f8d45|175 MB|2026-10-27",
+      "urls": [
+        "https://download5.veeam.com/VAW/v13/VeeamAgentWindows_13.1.2.812.zip"
+      ]
+    },
+    "Veeam Agent for Oracle Solaris|13.0.3.2122|https://www.veeam.com/kb4738": {
+      "checked": "2026-11-30",
+      "sig": "8da9be20a96d667f8370601076a0cdecb335f97276589031c7a7a0af31867c0f|137.4 MB|2026-08-25",
+      "urls": []
+    },
+    "Veeam Agent for Oracle Solaris|13.1.2.2270|https://www.veeam.com/send_license/oracle-solaris-agent/": {
+      "checked": "2026-11-25",
+      "sig": "bab3d4b1eea616aed897a427a4da25a6a8f34384002bae08a5a71f26e60e0967|138.6 MB|2026-10-27",
+      "urls": [
+        "https://download5.veeam.com/VAOS/v13/VeeamAgentSolaris-13.1.2.2270.zip"
+      ]
+    },
+    "Veeam Agent for Oracle Solaris|4.6.1.1789|https://www.veeam.com/KB4356": {
+      "checked": "2026-11-30",
+      "sig": "6174b683b8a9f3f88538f142b77625661be3d24025c1ed07fddbc438b8c57409|114 MB|2025-03-19",
+      "urls": []
+    },
+    "Veeam Backup & Replication Console|13.0.3.63|https://www.veeam.com/kb4738": {
+      "checked": "2026-11-30",
+      "sig": "82656d2afa4c9f59ffd79cd620ce0bb0173a2cd1e2673f67df592ceb28dfac74|1.5 GB|2026-08-25",
+      "urls": []
+    },
+    "Veeam Backup & Replication|12.3.2.4934|https://www.veeam.com/KB4696": {
+      "checked": "2026-11-25",
+      "sig": "0d1e33b29ba3f301733c8d9ca82d346ef7df776874e6a436b4663f440760f9e1|14.8 GB|2026-10-06",
+      "urls": [
+        "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.3.2.4934_20260918_patch.exe",
+        "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.3.2.4934_20260918_patch.iso"
+      ]
+    },
+    "Veeam Backup & Replication|13.0.3.63|https://www.veeam.com/kb4738": {
+      "checked": "2026-11-30",
+      "sig": "26e99e1ce7d3c428b7392f341e8e4869385788289dc6fe077de03ce3559fe330|18.2 GB|2026-08-25",
+      "urls": []
+    },
+    "Veeam Backup & Replication|13.1.2.57|https://www.veeam.com/send_license/vmware-esx-backup/": {
+      "checked": "2026-11-25",
+      "sig": "659b737bf373f23e91d5afb5defc386f5160bd6bc28dc06df4f28fbca5663eae|18.9 GB|2026-10-27",
+      "urls": [
+        "https://download5.veeam.com/VBR/v13/VeeamBackup&Replication_13.1.2.57_20261105.iso"
+      ]
+    },
+    "Veeam Backup for Microsoft 365|8.6.0.5021|https://www.veeam.com/send_license/backup-microsoft-office-365/": {
+      "checked": "2026-11-25",
+      "sig": "ce51af45cb4d27e733dd4a044afa841df8de6cea24c3d0f9806e1466e7dfaf99|1.6 GB|2026-11-18",
+      "urls": [
+        "https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.6.0.5021.iso"
+      ]
+    },
+    "Veeam Backup for Salesforce|3.0.0.1769|https://www.veeam.com/KB4372": {
+      "checked": "2026-11-30",
+      "sig": "f54a82e08e7e76b8f5c49ede980c926789ee2d8eb7c8cc0df5676286c574e7bc|750 MB|2024-09-18",
+      "urls": []
+    },
+    "Veeam Backup for Salesforce|3.2.1.4038|https://www.veeam.com/backup-salesforce-download.html": {
+      "checked": "2026-11-30",
+      "sig": "None|None|2026-07-29",
+      "urls": []
+    },
+    "Veeam Infrastructure Appliance|13.0.3.63|https://www.veeam.com/kb4738": {
+      "checked": "2026-11-30",
+      "sig": "f6c6aae653ea427eb1a0ebaf5647a6b3d09cd00ae21a094e722426dd83a0bd39|1.8 GB|2026-08-25",
+      "urls": []
+    },
+    "Veeam Management Pack for Microsoft System Center|13.1.0.334|https://www.veeam.com/send_license/vmware-microsoft-esx-monitoring/": {
+      "checked": "2026-11-25",
+      "sig": "844c5127655f15b6c7bcbcec76d789f7dc137c335d77dc2c4ef968219959dab6|1.2 GB|2026-10-29",
+      "urls": [
+        "https://download5.veeam.com/VeeamMP/v13/VeeamManagementPack_13.1.0.334_20261021.iso"
+      ]
+    },
+    "Veeam ONE|12.3.0.4670|https://www.veeam.com/KB4705": {
+      "checked": "2026-11-30",
+      "sig": "c1f346e081b7f7567a3e66f5d6ddf45c85fbae7cfd594505404c2228d8d4f4fb|2.4 GB|2026-08-25",
+      "urls": []
+    },
+    "Veeam ONE|13.0.2.7159|https://www.veeam.com/kb4762": {
+      "checked": "2026-11-30",
+      "sig": "1dd00fc9cdf2dde30183036d6121803b0b6836529a4cb256bb4a329777bb0151|3.3 GB|2026-08-25",
+      "urls": []
+    },
+    "Veeam ONE|13.1.0.7940|https://www.veeam.com/send_license/virtualization-management-one-solution/": {
+      "checked": "2026-11-25",
+      "sig": "1c97a15ea413378a852b8de2b5c4a5e0256c622d5a7c6315119a8f1698b53d74|4.8 GB|2026-10-27",
+      "urls": [
+        "https://download5.veeam.com/VONE/v13/VeeamONE_13.1.0.7940.iso"
+      ]
+    },
+    "Veeam Plug-In for HPE Morpheus VM Essentials|13.2.1.5|https://www.veeam.com/download_add_packs/vmware-esx-backup/hpemorpheusvme/": {
+      "checked": "2026-11-25",
+      "sig": "760ca498b9ef083d532945e1a20a1435274cd4015b45167f99cf6ba78243a479|132.3 MB|2026-10-27",
+      "urls": [
+        "https://download2.veeam.com/VBR/v13/VeeamPluginHpeMorpheusVme_13.2.1.5.zip"
+      ]
+    },
+    "Veeam Plug-In for HPE Morpheus VM Essentials|13.2.1.5|https://www.veeam.com/download_add_packs/vmware-esx-backup/hpemorpheusvme_linux/": {
+      "checked": "2026-11-25",
+      "sig": "0d00fc1173e6c8ff995176795aeb3e26546baa3b62090363449f787351cb429e|115 MB|2026-10-27",
+      "urls": [
+        "https://download2.veeam.com/VBR/v13/veeam-platform-service-hpemorpheusvme-13.2.1.5-0.el9.x86_64.bndl"
+      ]
+    },
+    "Veeam Plug-In for Nutanix AHV|13.10.1.4|https://www.veeam.com/download_add_packs/availability-nutanix-ahv/ahvplugin_linux": {
+      "checked": "2026-11-25",
+      "sig": "None|115.5 MB|2026-10-27",
+      "urls": [
+        "https://download2.veeam.com/VAN/v13/veeam-platform-service-ahv-13.10.1.4-0.el9.x86_64.bndl"
+      ]
+    },
+    "Veeam Plug-In for Nutanix AHV|13.10.1.4|https://www.veeam.com/send_license/availability-nutanix-ahv/": {
+      "checked": "2026-11-25",
+      "sig": "7f180ce318dc38d033835e82b0fcaa90397d4f2d216beb73707820e0d0d4d49f|133.3 MB|2026-10-27",
+      "urls": [
+        "https://download5.veeam.com/VAN/v13/VeeamPluginNutanixAHV_13.10.1.4.zip"
+      ]
+    },
+    "Veeam Plug-In for Platform9|13.1.1.3|https://www.veeam.com/download_add_packs/vmware-esx-backup/platform9/": {
+      "checked": "2026-11-25",
+      "sig": "42d14383f0b73829ee1fd5f0fc5805ac98927f93eff693132c65bab2233de561|134.8 MB|2026-10-27",
+      "urls": [
+        "https://download2.veeam.com/VBR/v13/VeeamPluginUHAPI_13.1.1.3.zip"
+      ]
+    },
+    "Veeam Plug-In for Platform9|13.1.1.3|https://www.veeam.com/download_add_packs/vmware-esx-backup/platform9_linux/": {
+      "checked": "2026-11-25",
+      "sig": "6229c620be91f65f658e8c966aec336ce323a4c2c081f7b13372dd7da2b40048|115.8 MB|2026-10-27",
+      "urls": [
+        "https://download2.veeam.com/VBR/v13/veeam-platform-service-uhapi-13.1.1.3-0.el9.x86_64.bndl"
+      ]
+    },
+    "Veeam Plug-In for Proxmox VE|13.4.1.3|https://www.veeam.com/download_add_packs/vmware-esx-backup/proxmoxplugin/": {
+      "checked": "2026-11-25",
+      "sig": "81154b9509c4c8483bb551359aa75bcebb58061808321bc12831a56d6d87bad8|133.2 MB|2026-10-27",
+      "urls": [
+        "https://download2.veeam.com/VBR/v13/VeeamPluginPVE_13.4.1.3.zip"
+      ]
+    },
+    "Veeam Plug-In for Proxmox VE|13.4.1.3|https://www.veeam.com/download_add_packs/vmware-esx-backup/proxmoxplugin_linux/": {
+      "checked": "2026-11-25",
+      "sig": "343c74858997d2e87d740123e72ec79d2e2b6e62d73e9eb283d9cfb8eb8209b7|115.5 MB|2026-10-27",
+      "urls": [
+        "https://download2.veeam.com/VBR/v13/veeam-platform-service-pve-13.4.1.3-0.el9.x86_64.bndl"
+      ]
+    },
+    "Veeam Plug-In for Red Hat OpenShift Virtualization|13.1.0.431|https://www.veeam.com/download_add_packs/vmware-esx-backup/kubevirt/": {
+      "checked": "2026-11-25",
+      "sig": "cfc842a4e3a9387c8ceb49c403ddc939a0e74a04708aee0e2e8ac5962c7964b3|58.2 MB|2026-10-27",
+      "urls": [
+        "https://download2.veeam.com/VBR/v13/VeeamPluginKubeVirt_13.1.0.431.zip"
+      ]
+    },
+    "Veeam Plug-In for Red Hat OpenShift Virtualization|13.1.0.431|https://www.veeam.com/download_add_packs/vmware-esx-backup/kubevirt_linux/": {
+      "checked": "2026-11-25",
+      "sig": "dd20fbb46d97f4c015f2ced8ef3225b614e524986d096a34d1a0999db0fb7edc|42.4 MB|2026-10-27",
+      "urls": [
+        "https://download2.veeam.com/VBR/v13/veeam-platform-service-kbv-13.1.0.431-0.el9.x86_64.bndl"
+      ]
+    },
+    "Veeam Plug-In for Sangfor aSV|13.1.1.3|https://www.veeam.com/download_add_packs/vmware-esx-backup/sasv/": {
+      "checked": "2026-11-25",
+      "sig": "549a2f61dfcaa8343a3cce80b4662d254785805c9c8d5ea83f186ca2b6d0b99a|162.8 MB|2026-10-27",
+      "urls": [
+        "https://download2.veeam.com/VBR/v13/VeeamPluginSFR_13.1.1.3.zip"
+      ]
+    },
+    "Veeam Plug-In for Sangfor aSV|13.1.1.3|https://www.veeam.com/download_add_packs/vmware-esx-backup/sasv_linux/": {
+      "checked": "2026-11-25",
+      "sig": "13fa7515a98a33585cde3849999730164b241cfed733db8e504d0340a3e24670|142.2 MB|2026-10-27",
+      "urls": [
+        "https://download2.veeam.com/VBR/v13/veeam-platform-service-sfr-13.1.1.3-0.el9.x86_64.bndl"
+      ]
+    },
+    "Veeam Plug-In for Scale Computing HyperCore|13.4.2.9|https://www.veeam.com/download_add_packs/vmware-esx-backup/scphc/": {
+      "checked": "2026-11-25",
+      "sig": "None|132.7 MB|2026-10-27",
+      "urls": [
+        "https://download2.veeam.com/VBR/v13/VeeamPluginSCHyperCore_13.4.2.9.zip"
+      ]
+    },
+    "Veeam Plug-In for Scale Computing HyperCore|13.4.2.9|https://www.veeam.com/download_add_packs/vmware-esx-backup/scphc_linux/": {
+      "checked": "2026-11-25",
+      "sig": "c4d48e013a637e5d3d9217d98116faa968c2f4be5966a60ba802ce03d802eb1c|115 MB|2026-10-27",
+      "urls": [
+        "https://download2.veeam.com/VBR/v13/veeam-platform-service-scp-13.4.2.9-0.el9.x86_64.bndl"
+      ]
+    },
+    "Veeam Plug-In for VergeOS|13.1.1.3|https://www.veeam.com/download_add_packs/vmware-esx-backup/verge/": {
+      "checked": "2026-11-25",
+      "sig": "42d14383f0b73829ee1fd5f0fc5805ac98927f93eff693132c65bab2233de561|134.8 MB|2026-10-27",
+      "urls": [
+        "https://download2.veeam.com/VBR/v13/VeeamPluginUHAPI_13.1.1.3.zip"
+      ]
+    },
+    "Veeam Plug-In for VergeOS|13.1.1.3|https://www.veeam.com/download_add_packs/vmware-esx-backup/verge_linux/": {
+      "checked": "2026-11-25",
+      "sig": "6229c620be91f65f658e8c966aec336ce323a4c2c081f7b13372dd7da2b40048|115.8 MB|2026-10-27",
+      "urls": [
+        "https://download2.veeam.com/VBR/v13/veeam-platform-service-uhapi-13.1.1.3-0.el9.x86_64.bndl"
+      ]
+    },
+    "Veeam Plug-In for Xen|13.1.1.7|https://www.veeam.com/download_add_packs/vmware-esx-backup/xen/": {
+      "checked": "2026-11-25",
+      "sig": "5893beeba46824391672d52602488b64d59ca6751b107c1200abcf37e82d81f7|132.6 MB|2026-10-27",
+      "urls": [
+        "https://download2.veeam.com/VBR/v13/VeeamPluginXen_13.1.1.7.zip"
+      ]
+    },
+    "Veeam Plug-In for Xen|13.1.1.7|https://www.veeam.com/download_add_packs/vmware-esx-backup/xen_linux/": {
+      "checked": "2026-11-25",
+      "sig": "c9345ca86c724dd7d9bc8dae0566044bfb4817390a5a9b752547fb7f29e8d01a|115 MB|2026-10-27",
+      "urls": [
+        "https://download2.veeam.com/VBR/v13/veeam-platform-service-xen-13.1.1.7-0.el9.x86_64.bndl"
+      ]
+    },
+    "Veeam Plug-In for oVirt KVM|13.8.1.2|https://www.veeam.com/download_add_packs/vmware-esx-backup/kvmplugin_linux/": {
+      "checked": "2026-11-25",
+      "sig": "100eedf111c52c231bd199d48c9901e8d600a556d8e0bdd0964bde11871a9018|115 MB|2026-10-27",
+      "urls": [
+        "https://download2.veeam.com/VBR/v13/veeam-platform-service-kvm-13.8.1.2-0.el9.x86_64.bndl"
+      ]
+    },
+    "Veeam Plug-In for oVirt KVM|13.8.1.2|https://www.veeam.com/send_license/kvm-backup-recovery/": {
+      "checked": "2026-11-25",
+      "sig": "b90eb79aedb8436deb835c5cee064017fc74125f644ad198dd8827a66c803990|132.5 MB|2026-10-27",
+      "urls": [
+        "https://download5.veeam.com/VBR/v13/VeeamPluginKVM_13.8.1.2.zip"
+      ]
+    },
+    "Veeam Recovery Orchestrator|13.0.3.26|https://www.veeam.com/kb4897": {
+      "checked": "2026-11-30",
+      "sig": "fb5fa235cce7a92b71d9d348111f83b865495801f928d9a00db3c810b66fdb08|20.5 GB|2026-08-28",
+      "urls": []
+    },
+    "Veeam Recovery Orchestrator|13.1.2.25|https://www.veeam.com/send_license/availability-orchestrator/": {
+      "checked": "2026-11-25",
+      "sig": "ebb388472631bbee1a079134a6732effcf99131391868d04dbe8578f33b147a0|23.6 GB|2026-10-27",
+      "urls": [
+        "https://download5.veeam.com/VDPP/v13/VeeamDataPlatformPremium_v13.1_20261106.iso"
+      ]
+    },
+    "Veeam Recovery Orchestrator|7.2.1.290|https://www.veeam.com/KB4358": {
+      "checked": "2026-11-30",
+      "sig": "6f5b0d46447e2979f33ec953839a518562205c2ef2c7931b63fea54bdf44fd2d|15.6 GB|2025-07-17",
+      "urls": []
+    },
+    "Veeam Service Provider Console|9.1.0.30713|https://www.veeam.com/KB4788": {
+      "checked": "2026-11-30",
+      "sig": "1bad128899f1dd62e6751f0f9a27f248c5380a1bc571961f096b33417eb2d14a|5 GB|2025-11-19",
+      "urls": []
+    },
+    "Veeam Service Provider Console|9.3.0.35706|https://www.veeam.com/send_license/availability-console/": {
+      "checked": "2026-11-25",
+      "sig": "a8b68f363e448bb60b54edca829705bf691f40e685d0e3dbf945d46837e7c380|4.9 GB|2026-10-27",
+      "urls": [
+        "https://download5.veeam.com/VSPC/v9/VeeamServiceProviderConsole_9.3.0.35706_20261026.iso"
+      ]
+    },
+    "Veeam Software Appliance|13.0.3.63|https://www.veeam.com/kb4738": {
+      "checked": "2026-11-30",
+      "sig": "582d71cc96f484106d2db45b29ae85e457b6aa83c2a86d6002b9de515ace9f92|13.4 GB|2026-08-25",
+      "urls": []
+    },
+    "Veeam Software Appliance|13.1.2.57|https://www.veeam.com/products/data-platform-trial-download.html?tab=vsa-download": {
+      "checked": "2026-11-25",
+      "sig": "None|None|2026-10-27",
+      "urls": [
+        "https://download2.veeam.com/VBR/v13/VeeamSoftwareAppliance_13.1.2.57_20261023.iso",
+        "https://download2.veeam.com/VBR/v13/VeeamSoftwareAppliance_13.1.2.57_20261023.ova",
+        "https://download2.veeam.com/VBR/v13/VeeamSoftwareAppliance_13.1.2.57_20261023.zip"
+      ]
+    }
+  },
+  "retired": {}
+}
