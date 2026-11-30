@@ -52,14 +52,7 @@
 
   </div>
 
-  {{ if not .Site.Params.disableImageZoom | default true }}
-    <script>
-      mediumZoom(document.querySelectorAll("img:not(.nozoom)"), {
-        margin: 24,
-        background: "rgba(0,0,0,0.5)",
-        scrollOffset: 0,
-      });
-    </script>
-  {{ end }}
+  {{/* Image zoom: Blowfish v3 initialises medium-zoom itself (deferred js/medium-zoom.js).
+       The inline mediumZoom() call that lived here would now run before the library loads. */}}
 
 </footer>
