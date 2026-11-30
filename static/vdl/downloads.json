@@ -22,6 +22,19 @@
      "current": true
     },
     {
+     "build": "13.1.0.2260",
+     "type": "TAR.GZ",
+     "ext": "tar.gz",
+     "kind": "installer",
+     "released": "2026-07-29",
+     "sizeBytes": 86238684,
+     "sha256": null,
+     "kb": "KB4355",
+     "url": "https://download5.veeam.com/VAIX/v13/VeeamAgentAix-13.1.0.2260-ppc64.tar.gz",
+     "filename": "VeeamAgentAix-13.1.0.2260-ppc64.tar.gz",
+     "current": true
+    },
+    {
      "build": "13.0.3.2122",
      "type": "TAR.GZ",
      "ext": "tar.gz",
@@ -32,6 +45,169 @@
      "kb": "KB4355",
      "url": "https://download5.veeam.com/VAIX/v13/VeeamAgentAix-13.0.3.2122-ppc64.tar.gz",
      "filename": "VeeamAgentAix-13.0.3.2122-ppc64.tar.gz",
+     "current": true
+    }
+   ]
+  },
+  {
+   "product": "Veeam Agent for Linux",
+   "acronym": "VAL",
+   "slug": "val",
+   "files": [
+    {
+     "build": "13.1.2.11",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2026-10-27",
+     "sizeBytes": 1609747722,
+     "sha256": null,
+     "kb": "KB2681",
+     "url": "https://download2.veeam.com/VAL/v13/VeeamAgentLinux_13.1.2.11.zip",
+     "filename": "VeeamAgentLinux_13.1.2.11.zip",
+     "current": true
+    },
+    {
+     "build": "13.0.3.213",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2026-08-25",
+     "sizeBytes": 1465165086,
+     "sha256": null,
+     "kb": "KB2681",
+     "url": "https://download2.veeam.com/VAL/v13/VeeamAgentLinux_13.0.3.213.zip",
+     "filename": "VeeamAgentLinux_13.0.3.213.zip",
+     "current": true
+    },
+    {
+     "build": "6.3.2.1501",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2026-10-06",
+     "sizeBytes": 2093848458,
+     "sha256": null,
+     "kb": "KB2681",
+     "url": "https://download2.veeam.com/VAL/v6/VeeamAgentLinux_6.3.2.1501.zip",
+     "filename": "VeeamAgentLinux_6.3.2.1501.zip",
+     "current": true
+    },
+    {
+     "build": "6.3.2.1405",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2026-06-09",
+     "sizeBytes": 2091479470,
+     "sha256": null,
+     "kb": "KB2681",
+     "url": "https://download2.veeam.com/VAL/v6/VeeamAgentLinux_6.3.2.1405.zip",
+     "filename": "VeeamAgentLinux_6.3.2.1405.zip",
+     "current": true
+    },
+    {
+     "build": "6.3.2.1307",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2026-03-12",
+     "sizeBytes": 2088615890,
+     "sha256": null,
+     "kb": "KB2681",
+     "url": "https://download2.veeam.com/VAL/v6/VeeamAgentLinux_6.3.2.1307.zip",
+     "filename": "VeeamAgentLinux_6.3.2.1307.zip",
+     "current": true
+    },
+    {
+     "build": "6.0.3.1221",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2023-11-21",
+     "sizeBytes": 2672248641,
+     "sha256": null,
+     "kb": "KB2681",
+     "url": "https://download2.veeam.com/VAL/v6/VeeamAgentLinux_6.0.3.1221.zip",
+     "filename": "VeeamAgentLinux_6.0.3.1221.zip",
+     "current": true
+    },
+    {
+     "build": "5.0.2.4567",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2023-02-08",
+     "sizeBytes": 2508516980,
+     "sha256": null,
+     "kb": "KB2681",
+     "url": "https://download2.veeam.com/VAL/v5/VeeamAgentLinux_5.0.2.4567.zip",
+     "filename": "VeeamAgentLinux_5.0.2.4567.zip",
+     "current": true
+    },
+    {
+     "build": "5.0.1.4493",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2021-12-21",
+     "sizeBytes": 2550679080,
+     "sha256": null,
+     "kb": "KB2681",
+     "url": "https://download2.veeam.com/VAL/v5/VeeamAgentLinux_5.0.1.4493.zip",
+     "filename": "VeeamAgentLinux_5.0.1.4493.zip",
+     "current": true
+    },
+    {
+     "build": "4.0.0.1961",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2021-04-27",
+     "sizeBytes": 921334907,
+     "sha256": null,
+     "kb": "KB2681",
+     "url": "https://download2.veeam.com/VAL/v4/VeeamAgentLinux_4.0.0.1961.zip",
+     "filename": "VeeamAgentLinux_4.0.0.1961.zip",
+     "current": true
+    },
+    {
+     "build": "3.0.2.1185",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2021-04-27",
+     "sizeBytes": 979028265,
+     "sha256": null,
+     "kb": "KB2681",
+     "url": "https://download2.veeam.com/VAL/v3/VeeamAgentLinux_3.0.2.1185.zip",
+     "filename": "VeeamAgentLinux_3.0.2.1185.zip",
+     "current": true
+    },
+    {
+     "build": "2.0.1.665",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2021-04-27",
+     "sizeBytes": 680543016,
+     "sha256": null,
+     "kb": "KB2681",
+     "url": "https://download2.veeam.com/VAL/v2/VeeamAgentLinux_2.0.1.665.zip",
+     "filename": "VeeamAgentLinux_2.0.1.665.zip",
+     "current": true
+    },
+    {
+     "build": "2.0.0.400",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2021-04-27",
+     "sizeBytes": 650820460,
+     "sha256": null,
+     "kb": "KB2681",
+     "url": "https://download2.veeam.com/VAL/v2/VeeamAgentLinux_2.0.0.400.zip",
+     "filename": "VeeamAgentLinux_2.0.0.400.zip",
      "current": true
     }
    ]
@@ -55,6 +231,32 @@
      "current": true
     },
     {
+     "build": "13.1.1.3",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2026-08-13",
+     "sizeBytes": 205487790,
+     "sha256": null,
+     "kb": null,
+     "url": "https://download5.veeam.com/VAM/v13/VeeamAgentMac_13.1.1.3.zip",
+     "filename": "VeeamAgentMac_13.1.1.3.zip",
+     "current": true
+    },
+    {
+     "build": "13.1.0.228",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2026-07-29",
+     "sizeBytes": 205491347,
+     "sha256": null,
+     "kb": "KB4354",
+     "url": "https://download5.veeam.com/VAM/v13/VeeamAgentMac_13.1.0.228.zip",
+     "filename": "VeeamAgentMac_13.1.0.228.zip",
+     "current": true
+    },
+    {
      "build": "13.0.3.609",
      "type": "ZIP",
      "ext": "zip",
@@ -68,6 +270,45 @@
      "current": true
     },
     {
+     "build": "13.0.1.402",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2026-03-12",
+     "sizeBytes": 189448712,
+     "sha256": null,
+     "kb": "KB4354",
+     "url": "https://download5.veeam.com/VAM/v13/VeeamAgentMac_13.0.1.402.zip",
+     "filename": "VeeamAgentMac_13.0.1.402.zip",
+     "current": true
+    },
+    {
+     "build": "13.0.1.202",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2026-01-06",
+     "sizeBytes": 189406400,
+     "sha256": null,
+     "kb": "KB4354",
+     "url": "https://download5.veeam.com/VAM/v13/VeeamAgentMac_13.0.1.202.zip",
+     "filename": "VeeamAgentMac_13.0.1.202.zip",
+     "current": true
+    },
+    {
+     "build": "13.0.1.84",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2025-11-19",
+     "sizeBytes": 189022168,
+     "sha256": null,
+     "kb": "KB4354",
+     "url": "https://download5.veeam.com/VAM/v13/VeeamAgentMac_13.0.1.84.zip",
+     "filename": "VeeamAgentMac_13.0.1.84.zip",
+     "current": true
+    },
+    {
      "build": "2.3.2.1501",
      "type": "ZIP",
      "ext": "zip",
@@ -78,6 +319,149 @@
      "kb": "KB4354",
      "url": "https://download5.veeam.com/VAM/v2/VeeamAgentMac_2.3.2.1501.zip",
      "filename": "VeeamAgentMac_2.3.2.1501.zip",
+     "current": true
+    },
+    {
+     "build": "2.3.2.1302",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2026-03-12",
+     "sizeBytes": 140460287,
+     "sha256": null,
+     "kb": "KB4354",
+     "url": "https://download5.veeam.com/VAM/v2/VeeamAgentMac_2.3.2.1302.zip",
+     "filename": "VeeamAgentMac_2.3.2.1302.zip",
+     "current": true
+    },
+    {
+     "build": "2.3.1.1009",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2025-03-12",
+     "sizeBytes": 140428539,
+     "sha256": null,
+     "kb": "KB4354",
+     "url": "https://download5.veeam.com/VAM/v2/VeeamAgentMac_2.3.1.1009.zip",
+     "filename": "VeeamAgentMac_2.3.1.1009.zip",
+     "current": true
+    },
+    {
+     "build": "2.3.0.65",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2024-11-26",
+     "sizeBytes": 140407170,
+     "sha256": null,
+     "kb": "KB4354",
+     "url": "https://download5.veeam.com/VAM/v2/VeeamAgentMac_2.3.0.65.zip",
+     "filename": "VeeamAgentMac_2.3.0.65.zip",
+     "current": true
+    },
+    {
+     "build": "2.2.0.81",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2024-08-26",
+     "sizeBytes": 137802174,
+     "sha256": null,
+     "kb": "KB4354",
+     "url": "https://download5.veeam.com/VAM/v2/VeeamAgentMac_2.2.0.81.zip",
+     "filename": "VeeamAgentMac_2.2.0.81.zip",
+     "current": true
+    },
+    {
+     "build": "2.1.2.464",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2024-05-17",
+     "sizeBytes": 136716079,
+     "sha256": null,
+     "kb": "KB4354",
+     "url": "https://download5.veeam.com/VAM/v2/VeeamAgentMac_2.1.2.464.zip",
+     "filename": "VeeamAgentMac_2.1.2.464.zip",
+     "current": true
+    },
+    {
+     "build": "2.1.0.244",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2023-12-01",
+     "sizeBytes": 136361583,
+     "sha256": null,
+     "kb": "KB4354",
+     "url": "https://download5.veeam.com/VAM/v2/VeeamAgentMac_2.1.0.244.zip",
+     "filename": "VeeamAgentMac_2.1.0.244.zip",
+     "current": true
+    },
+    {
+     "build": "2.0.3.904",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2023-07-20",
+     "sizeBytes": 139334850,
+     "sha256": null,
+     "kb": "KB4354",
+     "url": "https://download5.veeam.com/VAM/v2/VeeamAgentMac_2.0.3.904.zip",
+     "filename": "VeeamAgentMac_2.0.3.904.zip",
+     "current": true
+    },
+    {
+     "build": "2.0.2.854",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2023-04-13",
+     "sizeBytes": 139240377,
+     "sha256": null,
+     "kb": "KB4354",
+     "url": "https://download5.veeam.com/VAM/v2/VeeamAgentMac_2.0.2.854.zip",
+     "filename": "VeeamAgentMac_2.0.2.854.zip",
+     "current": true
+    },
+    {
+     "build": "2.0.0.750",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2023-02-10",
+     "sizeBytes": 138850340,
+     "sha256": null,
+     "kb": "KB4354",
+     "url": "https://download5.veeam.com/VAM/v2/VeeamAgentMac_2.0.0.750.zip",
+     "filename": "VeeamAgentMac_2.0.0.750.zip",
+     "current": true
+    },
+    {
+     "build": "1.0.1.822",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2021-09-23",
+     "sizeBytes": 112321841,
+     "sha256": null,
+     "kb": "KB4354",
+     "url": "https://download5.veeam.com/VAM/v1/VeeamAgentMac_1.0.1.822.zip",
+     "filename": "VeeamAgentMac_1.0.1.822.zip",
+     "current": true
+    },
+    {
+     "build": "1.0.0.713",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2021-02-23",
+     "sizeBytes": 112049262,
+     "sha256": null,
+     "kb": "KB4354",
+     "url": "https://download5.veeam.com/VAM/v1/VeeamAgentMac_1.0.0.713.zip",
+     "filename": "VeeamAgentMac_1.0.0.713.zip",
      "current": true
     }
    ]
@@ -134,6 +518,19 @@
      "current": true
     },
     {
+     "build": "13.1.0.2260",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2026-07-29",
+     "sizeBytes": 145254881,
+     "sha256": null,
+     "kb": "KB4356",
+     "url": "https://download5.veeam.com/VAOS/v13/VeeamAgentSolaris-13.1.0.2260.zip",
+     "filename": "VeeamAgentSolaris-13.1.0.2260.zip",
+     "current": true
+    },
+    {
      "build": "13.0.3.2122",
      "type": "ZIP",
      "ext": "zip",
@@ -144,6 +541,45 @@
      "kb": "KB4356",
      "url": "https://download5.veeam.com/VAOS/v13/VeeamAgentSolaris-13.0.3.2122.zip",
      "filename": "VeeamAgentSolaris-13.0.3.2122.zip",
+     "current": true
+    },
+    {
+     "build": "13.0.2.2108",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2026-05-27",
+     "sizeBytes": 130695112,
+     "sha256": null,
+     "kb": "KB4356",
+     "url": "https://download5.veeam.com/VAOS/v13/VeeamAgentSolaris-13.0.2.2108.zip",
+     "filename": "VeeamAgentSolaris-13.0.2.2108.zip",
+     "current": true
+    },
+    {
+     "build": "13.0.1.2106",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2026-03-12",
+     "sizeBytes": 130680700,
+     "sha256": null,
+     "kb": "KB4356",
+     "url": "https://download5.veeam.com/VAOS/v13/VeeamAgentSolaris-13.0.1.2106.zip",
+     "filename": "VeeamAgentSolaris-13.0.1.2106.zip",
+     "current": true
+    },
+    {
+     "build": "4.0.0.1029",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2022-12-02",
+     "sizeBytes": 144659037,
+     "sha256": null,
+     "kb": "KB4356",
+     "url": "https://download5.veeam.com/VAOS/v4/VeeamAgentSolaris-4.0.0.1029.zip",
+     "filename": "VeeamAgentSolaris-4.0.0.1029.zip",
      "current": true
     }
    ]
@@ -242,6 +678,52 @@
      "kb": "KB4696",
      "url": "https://download5.veeam.com/VBR/v12/VeeamBackup&Replication_12.3.2.4465_20260307.iso",
      "filename": "VeeamBackup&Replication_12.3.2.4465_20260307.iso",
+     "current": true
+    }
+   ]
+  },
+  {
+   "product": "Veeam Backup & Replication Console",
+   "acronym": "VBR Console",
+   "slug": "vbr-console",
+   "files": [
+    {
+     "build": "13.1.2.57",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2026-10-27",
+     "sizeBytes": 1995450873,
+     "sha256": null,
+     "kb": "KB4738",
+     "url": "https://download2.veeam.com/VBR/v13/VeeamBackup&ReplicationConsole_13.1.2.57.zip",
+     "filename": "VeeamBackup&ReplicationConsole_13.1.2.57.zip",
+     "current": true
+    },
+    {
+     "build": "13.1.2.57",
+     "type": "EXE",
+     "ext": "exe",
+     "kind": "installer",
+     "released": "2026-10-27",
+     "sizeBytes": 1995797032,
+     "sha256": null,
+     "kb": "KB4738",
+     "url": "https://download2.veeam.com/VBR/v13/VeeamBackup&ReplicationConsole_13.1.2.57.exe",
+     "filename": "VeeamBackup&ReplicationConsole_13.1.2.57.exe",
+     "current": true
+    },
+    {
+     "build": "13.0.3.63",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2026-08-25",
+     "sizeBytes": 1605661251,
+     "sha256": null,
+     "kb": "KB4738",
+     "url": "https://download2.veeam.com/VBR/v13/VeeamBackup&ReplicationConsole_13.0.3.63.zip",
+     "filename": "VeeamBackup&ReplicationConsole_13.0.3.63.zip",
      "current": true
     }
    ]
@@ -527,6 +1009,65 @@
    ]
   },
   {
+   "product": "Veeam Backup for Salesforce",
+   "acronym": "VBSF",
+   "slug": "vbsf",
+   "files": [
+    {
+     "build": "3.0.0.1769",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2024-11-22",
+     "sizeBytes": 786627815,
+     "sha256": null,
+     "kb": "KB4372",
+     "url": "https://download2.veeam.com/VBSF/v3/VeeamBackupSalesforce_3.0.0.1769.zip",
+     "filename": "VeeamBackupSalesforce_3.0.0.1769.zip",
+     "current": true
+    },
+    {
+     "build": "2.1.1.4793",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2025-02-11",
+     "sizeBytes": 686883199,
+     "sha256": null,
+     "kb": "KB4372",
+     "url": "https://download2.veeam.com/VBSF/v2/VeeamBackupSalesforce_2.1.1.4793.zip",
+     "filename": "VeeamBackupSalesforce_2.1.1.4793.zip",
+     "current": true
+    },
+    {
+     "build": "2.1.0.4675",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2024-08-19",
+     "sizeBytes": 684308911,
+     "sha256": null,
+     "kb": "KB4372",
+     "url": "https://download2.veeam.com/VBSF/v2/VeeamBackupSalesforce_2.1.0.4675.zip",
+     "filename": "VeeamBackupSalesforce_2.1.0.4675.zip",
+     "current": true
+    },
+    {
+     "build": "2.0.0.3955",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2024-08-19",
+     "sizeBytes": 683468947,
+     "sha256": null,
+     "kb": "KB4372",
+     "url": "https://download2.veeam.com/VBSF/v2/VeeamBackupSalesforce_2.0.0.3955.zip",
+     "filename": "VeeamBackupSalesforce_2.0.0.3955.zip",
+     "current": true
+    }
+   ]
+  },
+  {
    "product": "Veeam Infrastructure Appliance",
    "acronym": "VIA",
    "slug": "via",
@@ -675,6 +1216,58 @@
      "url": "https://download5.veeam.com/VAN/v13/VeeamPluginNutanixAHV_13.10.1.4.zip",
      "filename": "VeeamPluginNutanixAHV_13.10.1.4.zip",
      "current": true
+    },
+    {
+     "build": "13.10.0.605",
+     "type": "Windows ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2026-07-29",
+     "sizeBytes": 137107060,
+     "sha256": null,
+     "kb": "KB4299",
+     "url": "https://download5.veeam.com/VAN/v13/VeeamPluginNutanixAHV_13.10.0.605.zip",
+     "filename": "VeeamPluginNutanixAHV_13.10.0.605.zip",
+     "current": true
+    },
+    {
+     "build": "13.9.2.17",
+     "type": "Windows ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2026-05-27",
+     "sizeBytes": 1440267095,
+     "sha256": null,
+     "kb": "KB4299",
+     "url": "https://download5.veeam.com/VAN/v13/VeeamPluginNutanixAHV_13.9.2.17.zip",
+     "filename": "VeeamPluginNutanixAHV_13.9.2.17.zip",
+     "current": true
+    },
+    {
+     "build": "13.9.1.11",
+     "type": "Windows ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2026-03-13",
+     "sizeBytes": 1118646736,
+     "sha256": null,
+     "kb": "KB4299",
+     "url": "https://download5.veeam.com/VAN/v13/VeeamPluginNutanixAHV_13.9.1.11.zip",
+     "filename": "VeeamPluginNutanixAHV_13.9.1.11.zip",
+     "current": true
+    },
+    {
+     "build": "13.9.0.212",
+     "type": "Windows ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2025-11-19",
+     "sizeBytes": 1102110483,
+     "sha256": null,
+     "kb": "KB4299",
+     "url": "https://download5.veeam.com/VAN/v13/VeeamPluginNutanixAHV_13.9.0.212.zip",
+     "filename": "VeeamPluginNutanixAHV_13.9.0.212.zip",
+     "current": true
     }
    ]
   },
@@ -740,6 +1333,58 @@
      "kb": null,
      "url": "https://download2.veeam.com/VBR/v13/VeeamPluginPVE_13.4.1.3.zip",
      "filename": "VeeamPluginPVE_13.4.1.3.zip",
+     "current": true
+    },
+    {
+     "build": "13.4.0.300",
+     "type": "Windows ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2026-07-29",
+     "sizeBytes": 136883621,
+     "sha256": null,
+     "kb": "KB4706",
+     "url": "https://download2.veeam.com/VBR/v13/VeeamPluginPVE_13.4.0.300.zip",
+     "filename": "VeeamPluginPVE_13.4.0.300.zip",
+     "current": true
+    },
+    {
+     "build": "13.3.2.9",
+     "type": "Windows ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2026-05-27",
+     "sizeBytes": 1500431510,
+     "sha256": null,
+     "kb": null,
+     "url": "https://download2.veeam.com/VBR/v13/VeeamPluginPVE_13.3.2.9.zip",
+     "filename": "VeeamPluginPVE_13.3.2.9.zip",
+     "current": true
+    },
+    {
+     "build": "13.3.1.7",
+     "type": "Windows ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2026-03-12",
+     "sizeBytes": 1188010534,
+     "sha256": null,
+     "kb": null,
+     "url": "https://download2.veeam.com/VBR/v13/VeeamPluginPVE_13.3.1.7.zip",
+     "filename": "VeeamPluginPVE_13.3.1.7.zip",
+     "current": true
+    },
+    {
+     "build": "13.3.0.237",
+     "type": "Windows ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2025-11-19",
+     "sizeBytes": 1170891962,
+     "sha256": null,
+     "kb": "KB4706",
+     "url": "https://download2.veeam.com/VBR/v13/VeeamPluginPVE_13.3.0.237.zip",
+     "filename": "VeeamPluginPVE_13.3.0.237.zip",
      "current": true
     }
    ]
@@ -905,6 +1550,71 @@
      "kb": null,
      "url": "https://download5.veeam.com/VBR/v13/VeeamPluginKVM_13.8.1.2.zip",
      "filename": "VeeamPluginKVM_13.8.1.2.zip",
+     "current": true
+    },
+    {
+     "build": "13.8.0.359",
+     "type": "Linux BNDL",
+     "ext": "bndl",
+     "kind": "installer",
+     "released": "2026-07-29",
+     "sizeBytes": 119923744,
+     "sha256": null,
+     "kb": "KB4362",
+     "url": "https://download2.veeam.com/VBR/v13/veeam-platform-service-kvm-13.8.0.359-0.el9.x86_64.bndl",
+     "filename": "veeam-platform-service-kvm-13.8.0.359-0.el9.x86_64.bndl",
+     "current": true
+    },
+    {
+     "build": "13.8.0.359",
+     "type": "Windows ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2026-07-29",
+     "sizeBytes": 136278254,
+     "sha256": null,
+     "kb": "KB4362",
+     "url": "https://download5.veeam.com/VBR/v13/VeeamPluginKVM_13.8.0.359.zip",
+     "filename": "VeeamPluginKVM_13.8.0.359.zip",
+     "current": true
+    },
+    {
+     "build": "13.7.2.9",
+     "type": "Windows ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2026-05-27",
+     "sizeBytes": 1418376970,
+     "sha256": null,
+     "kb": null,
+     "url": "https://download5.veeam.com/VBR/v13/VeeamPluginKVM_13.7.2.9.zip",
+     "filename": "VeeamPluginKVM_13.7.2.9.zip",
+     "current": true
+    },
+    {
+     "build": "13.7.1.10",
+     "type": "Windows ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2026-03-12",
+     "sizeBytes": 1108104373,
+     "sha256": null,
+     "kb": "KB4362",
+     "url": "https://download5.veeam.com/VBR/v13/VeeamPluginKVM_13.7.1.10.zip",
+     "filename": "VeeamPluginKVM_13.7.1.10.zip",
+     "current": true
+    },
+    {
+     "build": "13.7.0.473",
+     "type": "Windows ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2025-11-19",
+     "sizeBytes": 1090713029,
+     "sha256": null,
+     "kb": "KB4362",
+     "url": "https://download5.veeam.com/VBR/v13/VeeamPluginKVM_13.7.0.473.zip",
+     "filename": "VeeamPluginKVM_13.7.0.473.zip",
      "current": true
     }
    ]
