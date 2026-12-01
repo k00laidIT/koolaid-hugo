@@ -1,8 +1,8 @@
 +++
 title = "Veeam Plug-In for Red Hat OpenShift Virtualization"
 description = "Direct download links for Veeam Plug-In for Red Hat OpenShift Virtualization"
-date = 2026-11-30
-lastmod = 2026-11-30
+date = 2026-12-01
+lastmod = 2026-12-01
 draft = false
 layout = "simple"
 noindex = true
@@ -37,6 +37,6 @@ sharingLinks = false
 .vdl-hash code::before, .vdl-hash code::after { content: none; }
 </style>
 
-Updated 2026-11-30. [All products](/vdl/)
+Updated 2026-12-01. [All products](/vdl/)
 
 <div class="vdl-wrap"><table class="vdl-table"><thead><tr><th>Build</th><th>Type</th><th>Released</th><th>Size</th><th>KB</th><th>Download</th></tr></thead><tbody><tr><td>13.1.0.431</td><td>Windows ZIP</td><td>2026-10-27</td><td>58.2 MB</td><td></td><td class="vdl-file"><a href="https://download2.veeam.com/VBR/v13/VeeamPluginKubeVirt_13.1.0.431.zip">VeeamPluginKubeVirt_13.1.0.431.zip</a><details class="vdl-hash"><summary>SHA-256</summary><code>cfc842a4e3a9387c8ceb49c403ddc939a0e74a04708aee0e2e8ac5962c7964b3</code></details></td></tr><tr><td>13.1.0.431</td><td>Linux BNDL</td><td>2026-10-27</td><td>42.4 MB</td><td></td><td class="vdl-file"><a href="https://download2.veeam.com/VBR/v13/veeam-platform-service-kbv-13.1.0.431-0.el9.x86_64.bndl">veeam-platform-service-kbv-13.1.0.431-0.el9.x86_64.bndl</a><details class="vdl-hash"><summary>SHA-256</summary><code>dd20fbb46d97f4c015f2ced8ef3225b614e524986d096a34d1a0999db0fb7edc</code></details></td></tr></tbody></table></div>

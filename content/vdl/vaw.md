@@ -1,8 +1,8 @@
 +++
 title = "Veeam Agent for Microsoft Windows (VAW)"
 description = "Direct download links for Veeam Agent for Microsoft Windows (VAW)"
-date = 2026-11-30
-lastmod = 2026-11-30
+date = 2026-12-01
+lastmod = 2026-12-01
 draft = false
 layout = "simple"
 noindex = true
@@ -37,6 +37,6 @@ sharingLinks = false
 .vdl-hash code::before, .vdl-hash code::after { content: none; }
 </style>
 
-Updated 2026-11-30. [All products](/vdl/)
+Updated 2026-12-01. [All products](/vdl/)
 
-<div class="vdl-wrap"><table class="vdl-table"><thead><tr><th>Build</th><th>Type</th><th>Released</th><th>Size</th><th>KB</th><th>Download</th></tr></thead><tbody><tr><td>13.1.2.812</td><td>ZIP</td><td>2026-10-27</td><td>175.0 MB</td><td><a href="https://www.veeam.com/kb4738">KB4738</a></td><td class="vdl-file"><a href="https://download5.veeam.com/VAW/v13/VeeamAgentWindows_13.1.2.812.zip">VeeamAgentWindows_13.1.2.812.zip</a><details class="vdl-hash"><summary>SHA-256</summary><code>2be5e2a45a8dd85dd4664d1dd82389a129ac30e4a107f55f9d1dff6b1e0f8d45</code></details></td></tr><tr><td>13.0.4.1341</td><td>ZIP</td><td>2026-08-25</td><td>178.6 MB</td><td></td><td class="vdl-file"><a href="https://download5.veeam.com/VAW/v13/VeeamAgentWindows_13.0.4.1341.zip">VeeamAgentWindows_13.0.4.1341.zip</a></td></tr></tbody></table></div>
+<div class="vdl-wrap"><table class="vdl-table"><thead><tr><th>Build</th><th>Type</th><th>Released</th><th>Size</th><th>KB</th><th>Download</th></tr></thead><tbody><tr><td>13.2.0.151</td><td>ZIP</td><td>2026-12-01</td><td>172.2 MB</td><td></td><td class="vdl-file"><a href="https://download5.veeam.com/VAW/v13/VeeamAgentWindows_13.2.0.151.zip">VeeamAgentWindows_13.2.0.151.zip</a><details class="vdl-hash"><summary>SHA-256</summary><code>7bdee493163d543d62305a5c86e259e5d09ead47c5958843fc1e7ff046d39b72</code></details></td></tr><tr><td>13.1.2.812</td><td>ZIP</td><td>2026-10-27</td><td>175.0 MB</td><td><a href="https://www.veeam.com/kb4738">KB4738</a></td><td class="vdl-file"><a href="https://download5.veeam.com/VAW/v13/VeeamAgentWindows_13.1.2.812.zip">VeeamAgentWindows_13.1.2.812.zip</a><details class="vdl-hash"><summary>SHA-256</summary><code>2be5e2a45a8dd85dd4664d1dd82389a129ac30e4a107f55f9d1dff6b1e0f8d45</code></details></td></tr><tr><td>13.0.4.1341</td><td>ZIP</td><td>2026-08-25</td><td>178.6 MB</td><td></td><td class="vdl-file"><a href="https://download5.veeam.com/VAW/v13/VeeamAgentWindows_13.0.4.1341.zip">VeeamAgentWindows_13.0.4.1341.zip</a></td></tr></tbody></table></div>

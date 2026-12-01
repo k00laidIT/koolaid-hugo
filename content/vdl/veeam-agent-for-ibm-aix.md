@@ -1,8 +1,8 @@
 +++
 title = "Veeam Agent for IBM AIX"
 description = "Direct download links for Veeam Agent for IBM AIX"
-date = 2026-11-30
-lastmod = 2026-11-30
+date = 2026-12-01
+lastmod = 2026-12-01
 draft = false
 layout = "simple"
 noindex = true
@@ -37,9 +37,9 @@ sharingLinks = false
 .vdl-hash code::before, .vdl-hash code::after { content: none; }
 </style>
 
-Updated 2026-11-30. [All products](/vdl/)
+Updated 2026-12-01. [All products](/vdl/)
 
-<div class="vdl-wrap"><table class="vdl-table"><thead><tr><th>Build</th><th>Type</th><th>Released</th><th>Size</th><th>KB</th><th>Download</th></tr></thead><tbody><tr><td>13.1.2.2270</td><td>TAR.GZ</td><td>2026-10-27</td><td>82.3 MB</td><td><a href="https://www.veeam.com/kb4355">KB4355</a></td><td class="vdl-file"><a href="https://download5.veeam.com/VAIX/v13/VeeamAgentAix-13.1.2.2270-ppc64.tar.gz">VeeamAgentAix-13.1.2.2270-ppc64.tar.gz</a><details class="vdl-hash"><summary>SHA-256</summary><code>8308c7641e0ad2c7f927bb0a74a9ba374a672192afc2e2cb708e1a18e50b080e</code></details></td></tr><tr><td>13.1.0.2260</td><td>TAR.GZ</td><td>2026-07-29</td><td>82.2 MB</td><td><a href="https://www.veeam.com/kb4355">KB4355</a></td><td class="vdl-file"><a href="https://download5.veeam.com/VAIX/v13/VeeamAgentAix-13.1.0.2260-ppc64.tar.gz">VeeamAgentAix-13.1.0.2260-ppc64.tar.gz</a></td></tr><tr><td>13.0.3.2122</td><td>TAR.GZ</td><td>2026-08-25</td><td>83.3 MB</td><td><a href="https://www.veeam.com/kb4355">KB4355</a></td><td class="vdl-file"><a href="https://download5.veeam.com/VAIX/v13/VeeamAgentAix-13.0.3.2122-ppc64.tar.gz">VeeamAgentAix-13.0.3.2122-ppc64.tar.gz</a></td></tr></tbody></table></div>
+<div class="vdl-wrap"><table class="vdl-table"><thead><tr><th>Build</th><th>Type</th><th>Released</th><th>Size</th><th>KB</th><th>Download</th></tr></thead><tbody><tr><td>13.2.0.2426</td><td>TAR.GZ</td><td>2026-12-01</td><td>60.2 MB</td><td><a href="https://www.veeam.com/kb4355">KB4355</a></td><td class="vdl-file"><a href="https://download5.veeam.com/VAIX/v13/VeeamAgentAix-13.2.0.2426-ppc64.tar.gz">VeeamAgentAix-13.2.0.2426-ppc64.tar.gz</a><details class="vdl-hash"><summary>SHA-256</summary><code>a92025d27f9a3627cb073db6d6becb6c798813e6dcc4a8097c60c2ceb44d529d</code></details></td></tr><tr><td>13.1.2.2270</td><td>TAR.GZ</td><td>2026-10-27</td><td>82.3 MB</td><td><a href="https://www.veeam.com/kb4355">KB4355</a></td><td class="vdl-file"><a href="https://download5.veeam.com/VAIX/v13/VeeamAgentAix-13.1.2.2270-ppc64.tar.gz">VeeamAgentAix-13.1.2.2270-ppc64.tar.gz</a><details class="vdl-hash"><summary>SHA-256</summary><code>8308c7641e0ad2c7f927bb0a74a9ba374a672192afc2e2cb708e1a18e50b080e</code></details></td></tr><tr><td>13.1.0.2260</td><td>TAR.GZ</td><td>2026-07-29</td><td>82.2 MB</td><td><a href="https://www.veeam.com/kb4355">KB4355</a></td><td class="vdl-file"><a href="https://download5.veeam.com/VAIX/v13/VeeamAgentAix-13.1.0.2260-ppc64.tar.gz">VeeamAgentAix-13.1.0.2260-ppc64.tar.gz</a></td></tr><tr><td>13.0.3.2122</td><td>TAR.GZ</td><td>2026-08-25</td><td>83.3 MB</td><td><a href="https://www.veeam.com/kb4355">KB4355</a></td><td class="vdl-file"><a href="https://download5.veeam.com/VAIX/v13/VeeamAgentAix-13.0.3.2122-ppc64.tar.gz">VeeamAgentAix-13.0.3.2122-ppc64.tar.gz</a></td></tr></tbody></table></div>
 
 ## Listed by Veeam, no direct link yet
 

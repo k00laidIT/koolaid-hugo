@@ -1,8 +1,8 @@
 +++
 title = "Veeam Plug-In for Sangfor aSV"
 description = "Direct download links for Veeam Plug-In for Sangfor aSV"
-date = 2026-11-30
-lastmod = 2026-11-30
+date = 2026-12-01
+lastmod = 2026-12-01
 draft = false
 layout = "simple"
 noindex = true
@@ -37,6 +37,6 @@ sharingLinks = false
 .vdl-hash code::before, .vdl-hash code::after { content: none; }
 </style>
 
-Updated 2026-11-30. [All products](/vdl/)
+Updated 2026-12-01. [All products](/vdl/)
 
-<div class="vdl-wrap"><table class="vdl-table"><thead><tr><th>Build</th><th>Type</th><th>Released</th><th>Size</th><th>KB</th><th>Download</th></tr></thead><tbody><tr><td>13.1.1.3</td><td>Windows ZIP</td><td>2026-10-27</td><td>162.8 MB</td><td></td><td class="vdl-file"><a href="https://download2.veeam.com/VBR/v13/VeeamPluginSFR_13.1.1.3.zip">VeeamPluginSFR_13.1.1.3.zip</a><details class="vdl-hash"><summary>SHA-256</summary><code>549a2f61dfcaa8343a3cce80b4662d254785805c9c8d5ea83f186ca2b6d0b99a</code></details></td></tr><tr><td>13.1.1.3</td><td>Linux BNDL</td><td>2026-10-27</td><td>142.2 MB</td><td></td><td class="vdl-file"><a href="https://download2.veeam.com/VBR/v13/veeam-platform-service-sfr-13.1.1.3-0.el9.x86_64.bndl">veeam-platform-service-sfr-13.1.1.3-0.el9.x86_64.bndl</a><details class="vdl-hash"><summary>SHA-256</summary><code>13fa7515a98a33585cde3849999730164b241cfed733db8e504d0340a3e24670</code></details></td></tr></tbody></table></div>
+<div class="vdl-wrap"><table class="vdl-table"><thead><tr><th>Build</th><th>Type</th><th>Released</th><th>Size</th><th>KB</th><th>Download</th></tr></thead><tbody><tr><td>13.2.0.173</td><td>Windows ZIP</td><td>2026-12-01</td><td>145.6 MB</td><td></td><td class="vdl-file"><a href="https://download2.veeam.com/VBR/v13/VeeamPluginSFR_13.2.0.173.zip">VeeamPluginSFR_13.2.0.173.zip</a><details class="vdl-hash"><summary>SHA-256</summary><code>523177fbf131207e5463d83d3ea5e7269304acf0331724c6eca99aeaceb94fb8</code></details></td></tr><tr><td>13.2.0.173</td><td>Linux BNDL</td><td>2026-12-01</td><td>126.8 MB</td><td></td><td class="vdl-file"><a href="https://download2.veeam.com/VBR/v13/veeam-platform-service-sfr-13.2.0.173-0.el9.x86_64.bndl">veeam-platform-service-sfr-13.2.0.173-0.el9.x86_64.bndl</a><details class="vdl-hash"><summary>SHA-256</summary><code>70e2023f5b5639842168c7249be6dc1dbbaaec5fe8212300ad165bf30394b653</code></details></td></tr><tr><td>13.1.1.3</td><td>Windows ZIP</td><td>2026-10-27</td><td>162.8 MB</td><td></td><td class="vdl-file"><a href="https://download2.veeam.com/VBR/v13/VeeamPluginSFR_13.1.1.3.zip">VeeamPluginSFR_13.1.1.3.zip</a><details class="vdl-hash"><summary>SHA-256</summary><code>549a2f61dfcaa8343a3cce80b4662d254785805c9c8d5ea83f186ca2b6d0b99a</code></details></td></tr><tr><td>13.1.1.3</td><td>Linux BNDL</td><td>2026-10-27</td><td>142.2 MB</td><td></td><td class="vdl-file"><a href="https://download2.veeam.com/VBR/v13/veeam-platform-service-sfr-13.1.1.3-0.el9.x86_64.bndl">veeam-platform-service-sfr-13.1.1.3-0.el9.x86_64.bndl</a><details class="vdl-hash"><summary>SHA-256</summary><code>13fa7515a98a33585cde3849999730164b241cfed733db8e504d0340a3e24670</code></details></td></tr></tbody></table></div>

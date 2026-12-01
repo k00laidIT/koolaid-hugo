@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "source": "https://www.veeam.com/products/downloads/latest-version.html",
  "products": [
   {
@@ -8,6 +8,19 @@
    "acronym": null,
    "slug": "veeam-agent-for-ibm-aix",
    "files": [
+    {
+     "build": "13.2.0.2426",
+     "type": "TAR.GZ",
+     "ext": "tar.gz",
+     "kind": "installer",
+     "released": "2026-12-01",
+     "sizeBytes": 63117694,
+     "sha256": "a92025d27f9a3627cb073db6d6becb6c798813e6dcc4a8097c60c2ceb44d529d",
+     "kb": "KB4355",
+     "url": "https://download5.veeam.com/VAIX/v13/VeeamAgentAix-13.2.0.2426-ppc64.tar.gz",
+     "filename": "VeeamAgentAix-13.2.0.2426-ppc64.tar.gz",
+     "current": true
+    },
     {
      "build": "13.1.2.2270",
      "type": "TAR.GZ",
@@ -54,6 +67,19 @@
    "acronym": "VAL",
    "slug": "val",
    "files": [
+    {
+     "build": "13.2.0.112",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2026-12-01",
+     "sizeBytes": 1651131011,
+     "sha256": null,
+     "kb": "KB2681",
+     "url": "https://download2.veeam.com/VAL/v13/VeeamAgentLinux_13.2.0.112.zip",
+     "filename": "VeeamAgentLinux_13.2.0.112.zip",
+     "current": true
+    },
     {
      "build": "13.1.2.11",
      "type": "ZIP",
@@ -217,6 +243,19 @@
    "acronym": "VAM",
    "slug": "vam",
    "files": [
+    {
+     "build": "13.2.0.113",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2026-12-01",
+     "sizeBytes": 205840520,
+     "sha256": "f18229962a7d82a5939f2c8ce718403c898289a85f6695cd58d73c98332f64b7",
+     "kb": "KB4354",
+     "url": "https://download5.veeam.com/VAM/v13/VeeamAgentMac_13.2.0.113.zip",
+     "filename": "VeeamAgentMac_13.2.0.113.zip",
+     "current": true
+    },
     {
      "build": "13.1.2.4",
      "type": "ZIP",
@@ -472,6 +511,19 @@
    "slug": "vaw",
    "files": [
     {
+     "build": "13.2.0.151",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2026-12-01",
+     "sizeBytes": 180602546,
+     "sha256": "7bdee493163d543d62305a5c86e259e5d09ead47c5958843fc1e7ff046d39b72",
+     "kb": null,
+     "url": "https://download5.veeam.com/VAW/v13/VeeamAgentWindows_13.2.0.151.zip",
+     "filename": "VeeamAgentWindows_13.2.0.151.zip",
+     "current": true
+    },
+    {
      "build": "13.1.2.812",
      "type": "ZIP",
      "ext": "zip",
@@ -504,6 +556,19 @@
    "acronym": null,
    "slug": "veeam-agent-for-oracle-solaris",
    "files": [
+    {
+     "build": "13.2.0.2426",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2026-12-01",
+     "sizeBytes": 107676770,
+     "sha256": "d3fb6412796fb8e4acca500a4aa9f3b676702db9bfcf1b7abd23efe8e1ff2152",
+     "kb": "KB4356",
+     "url": "https://download5.veeam.com/VAOS/v13/VeeamAgentSolaris-13.2.0.2426.zip",
+     "filename": "VeeamAgentSolaris-13.2.0.2426.zip",
+     "current": true
+    },
     {
      "build": "13.1.2.2270",
      "type": "ZIP",
@@ -589,6 +654,19 @@
    "acronym": "VBR",
    "slug": "vbr",
    "files": [
+    {
+     "build": "13.2.0.193",
+     "type": "ISO",
+     "ext": "iso",
+     "kind": "installer",
+     "released": "2026-12-01",
+     "sizeBytes": 19515916288,
+     "sha256": "a5d5cf16d02899c4c3294eb881368f8c7ec09e9899ab5994d1a56d2853234ee3",
+     "kb": "KB4738",
+     "url": "https://download5.veeam.com/VBR/v13/VeeamBackup&Replication_13.2.0.193_20261126.iso",
+     "filename": "VeeamBackup&Replication_13.2.0.193_20261126.iso",
+     "current": true
+    },
     {
      "build": "13.1.2.57",
      "type": "ISO",
@@ -688,6 +766,32 @@
    "slug": "vbr-console",
    "files": [
     {
+     "build": "13.2.0.193",
+     "type": "ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2026-12-01",
+     "sizeBytes": 1981884557,
+     "sha256": null,
+     "kb": "KB4738",
+     "url": "https://download2.veeam.com/VBR/v13/VeeamBackup&ReplicationConsole_13.2.0.193.zip",
+     "filename": "VeeamBackup&ReplicationConsole_13.2.0.193.zip",
+     "current": true
+    },
+    {
+     "build": "13.2.0.193",
+     "type": "EXE",
+     "ext": "exe",
+     "kind": "installer",
+     "released": "2026-12-01",
+     "sizeBytes": 1982329736,
+     "sha256": null,
+     "kb": "KB4738",
+     "url": "https://download2.veeam.com/VBR/v13/VeeamBackup&ReplicationConsole_13.2.0.193.exe",
+     "filename": "VeeamBackup&ReplicationConsole_13.2.0.193.exe",
+     "current": true
+    },
+    {
      "build": "13.1.2.57",
      "type": "ZIP",
      "ext": "zip",
@@ -733,6 +837,19 @@
    "acronym": "VB365",
    "slug": "vb365",
    "files": [
+    {
+     "build": "8.7.2.7",
+     "type": "ISO",
+     "ext": "iso",
+     "kind": "installer",
+     "released": "2026-12-01",
+     "sizeBytes": 1703424000,
+     "sha256": "a84e54a586e11f631fdce37321e0e9dbc10d55e3221cb9d2c7d3b6bdfa7a346d",
+     "kb": "KB4982",
+     "url": "https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.7.2.7.iso",
+     "filename": "VeeamBackupMicrosoft365_8.7.2.7.iso",
+     "current": true
+    },
     {
      "build": "8.6.0.5021",
      "type": "ISO",
@@ -1099,6 +1216,19 @@
    "slug": "via",
    "files": [
     {
+     "build": "13.2.0.193",
+     "type": "ISO",
+     "ext": "iso",
+     "kind": "installer",
+     "released": "2026-12-01",
+     "sizeBytes": 2698838016,
+     "sha256": null,
+     "kb": "KB4738",
+     "url": "https://download2.veeam.com/VBR/v13/VeeamInfrastructureAppliance_13.2.0.193_20261126.iso",
+     "filename": "VeeamInfrastructureAppliance_13.2.0.193_20261126.iso",
+     "current": true
+    },
+    {
      "build": "13.1.2.57",
      "type": "ISO",
      "ext": "iso",
@@ -1164,6 +1294,19 @@
    "acronym": "V1",
    "slug": "v1",
    "files": [
+    {
+     "build": "13.2.0.8221",
+     "type": "ISO",
+     "ext": "iso",
+     "kind": "installer",
+     "released": "2026-12-01",
+     "sizeBytes": 5160865792,
+     "sha256": "d933123177682b832ee3b494492b8cc4d89f24b3c31b05271c4da7c005a29bf6",
+     "kb": "KB4762",
+     "url": "https://download5.veeam.com/VONE/v13/VeeamONE_13.2.0.8221_20261126.iso",
+     "filename": "VeeamONE_13.2.0.8221_20261126.iso",
+     "current": true
+    },
     {
      "build": "13.1.0.7940",
      "type": "ISO",
@@ -1454,6 +1597,32 @@
    "slug": "veeam-plug-in-for-sangfor-asv",
    "files": [
     {
+     "build": "13.2.0.173",
+     "type": "Linux BNDL",
+     "ext": "bndl",
+     "kind": "installer",
+     "released": "2026-12-01",
+     "sizeBytes": 132969021,
+     "sha256": "70e2023f5b5639842168c7249be6dc1dbbaaec5fe8212300ad165bf30394b653",
+     "kb": null,
+     "url": "https://download2.veeam.com/VBR/v13/veeam-platform-service-sfr-13.2.0.173-0.el9.x86_64.bndl",
+     "filename": "veeam-platform-service-sfr-13.2.0.173-0.el9.x86_64.bndl",
+     "current": true
+    },
+    {
+     "build": "13.2.0.173",
+     "type": "Windows ZIP",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2026-12-01",
+     "sizeBytes": 152721022,
+     "sha256": "523177fbf131207e5463d83d3ea5e7269304acf0331724c6eca99aeaceb94fb8",
+     "kb": null,
+     "url": "https://download2.veeam.com/VBR/v13/VeeamPluginSFR_13.2.0.173.zip",
+     "filename": "VeeamPluginSFR_13.2.0.173.zip",
+     "current": true
+    },
+    {
      "build": "13.1.1.3",
      "type": "Linux BNDL",
      "ext": "bndl",
@@ -1651,6 +1820,19 @@
    "slug": "vro",
    "files": [
     {
+     "build": "13.2.0.224",
+     "type": "ISO",
+     "ext": "iso",
+     "kind": "installer",
+     "released": "2026-12-01",
+     "sizeBytes": 5593853952,
+     "sha256": "f162ec4779f627135ebbe4fbd1363e66f80ca85a377b3713a7d4713c15b90e4e",
+     "kb": "KB4358",
+     "url": "https://download5.veeam.com/VRO/v13/VeeamOrchestrator_13.2.0.224_20261127.iso",
+     "filename": "VeeamOrchestrator_13.2.0.224_20261127.iso",
+     "current": true
+    },
+    {
      "build": "13.1.2.25",
      "type": "ISO",
      "ext": "iso",
@@ -1703,6 +1885,45 @@
    "acronym": "VSA",
    "slug": "vsa",
    "files": [
+    {
+     "build": "13.2.0.193",
+     "type": "Hyper\u2011V VHDX (ZIP)",
+     "ext": "zip",
+     "kind": "installer",
+     "released": "2026-12-01",
+     "sizeBytes": 17479853335,
+     "sha256": null,
+     "kb": "KB4738",
+     "url": "https://download2.veeam.com/VBR/v13/VeeamSoftwareAppliance_13.2.0.193_20261127.zip",
+     "filename": "VeeamSoftwareAppliance_13.2.0.193_20261127.zip",
+     "current": true
+    },
+    {
+     "build": "13.2.0.193",
+     "type": "VMware OVA (OVA)",
+     "ext": "ova",
+     "kind": "installer",
+     "released": "2026-12-01",
+     "sizeBytes": 18308384768,
+     "sha256": null,
+     "kb": "KB4738",
+     "url": "https://download2.veeam.com/VBR/v13/VeeamSoftwareAppliance_13.2.0.193_20261127.ova",
+     "filename": "VeeamSoftwareAppliance_13.2.0.193_20261127.ova",
+     "current": true
+    },
+    {
+     "build": "13.2.0.193",
+     "type": "Bootable ISO (ISO)",
+     "ext": "iso",
+     "kind": "installer",
+     "released": "2026-12-01",
+     "sizeBytes": 17609719808,
+     "sha256": null,
+     "kb": "KB4738",
+     "url": "https://download2.veeam.com/VBR/v13/VeeamSoftwareAppliance_13.2.0.193_20261127.iso",
+     "filename": "VeeamSoftwareAppliance_13.2.0.193_20261127.iso",
+     "current": true
+    },
     {
      "build": "13.1.2.57",
      "type": "Hyper\u2011V VHDX (ZIP)",

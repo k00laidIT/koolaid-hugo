@@ -1,8 +1,8 @@
 +++
 title = "Veeam Infrastructure Appliance (VIA)"
 description = "Direct download links for Veeam Infrastructure Appliance (VIA)"
-date = 2026-11-30
-lastmod = 2026-11-30
+date = 2026-12-01
+lastmod = 2026-12-01
 draft = false
 layout = "simple"
 noindex = true
@@ -37,6 +37,6 @@ sharingLinks = false
 .vdl-hash code::before, .vdl-hash code::after { content: none; }
 </style>
 
-Updated 2026-11-30. [All products](/vdl/)
+Updated 2026-12-01. [All products](/vdl/)
 
-<div class="vdl-wrap"><table class="vdl-table"><thead><tr><th>Build</th><th>Type</th><th>Released</th><th>Size</th><th>KB</th><th>Download</th></tr></thead><tbody><tr><td>13.1.2.57</td><td>ISO</td><td>2026-10-27</td><td>2.5 GB</td><td><a href="https://www.veeam.com/kb4738">KB4738</a></td><td class="vdl-file"><a href="https://download2.veeam.com/VBR/v13/VeeamInfrastructureAppliance_13.1.2.57_20261023.iso">VeeamInfrastructureAppliance_13.1.2.57_20261023.iso</a></td></tr><tr><td>13.0.3.63</td><td>ISO</td><td>2026-09-02</td><td>1.8 GB</td><td><a href="https://www.veeam.com/kb4738">KB4738</a></td><td class="vdl-file"><a href="https://download2.veeam.com/VBR/v13/VeeamInfrastructureAppliance_13.0.3.63_20260828.iso">VeeamInfrastructureAppliance_13.0.3.63_20260828.iso</a></td></tr><tr><td>13.0.3.63</td><td>ISO</td><td>2026-08-25</td><td>1.7 GB</td><td><a href="https://www.veeam.com/kb4738">KB4738</a></td><td class="vdl-file"><a href="https://download2.veeam.com/VBR/v13/VeeamInfrastructureAppliance_13.0.3.63_20260814.iso">VeeamInfrastructureAppliance_13.0.3.63_20260814.iso</a></td></tr></tbody></table></div>
+<div class="vdl-wrap"><table class="vdl-table"><thead><tr><th>Build</th><th>Type</th><th>Released</th><th>Size</th><th>KB</th><th>Download</th></tr></thead><tbody><tr><td>13.2.0.193</td><td>ISO</td><td>2026-12-01</td><td>2.5 GB</td><td><a href="https://www.veeam.com/kb4738">KB4738</a></td><td class="vdl-file"><a href="https://download2.veeam.com/VBR/v13/VeeamInfrastructureAppliance_13.2.0.193_20261126.iso">VeeamInfrastructureAppliance_13.2.0.193_20261126.iso</a></td></tr><tr><td>13.1.2.57</td><td>ISO</td><td>2026-10-27</td><td>2.5 GB</td><td><a href="https://www.veeam.com/kb4738">KB4738</a></td><td class="vdl-file"><a href="https://download2.veeam.com/VBR/v13/VeeamInfrastructureAppliance_13.1.2.57_20261023.iso">VeeamInfrastructureAppliance_13.1.2.57_20261023.iso</a></td></tr><tr><td>13.0.3.63</td><td>ISO</td><td>2026-09-02</td><td>1.8 GB</td><td><a href="https://www.veeam.com/kb4738">KB4738</a></td><td class="vdl-file"><a href="https://download2.veeam.com/VBR/v13/VeeamInfrastructureAppliance_13.0.3.63_20260828.iso">VeeamInfrastructureAppliance_13.0.3.63_20260828.iso</a></td></tr><tr><td>13.0.3.63</td><td>ISO</td><td>2026-08-25</td><td>1.7 GB</td><td><a href="https://www.veeam.com/kb4738">KB4738</a></td><td class="vdl-file"><a href="https://download2.veeam.com/VBR/v13/VeeamInfrastructureAppliance_13.0.3.63_20260814.iso">VeeamInfrastructureAppliance_13.0.3.63_20260814.iso</a></td></tr></tbody></table></div>

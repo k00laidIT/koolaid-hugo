@@ -1,8 +1,8 @@
 +++
 title = "Veeam Plug-In for Scale Computing HyperCore"
 description = "Direct download links for Veeam Plug-In for Scale Computing HyperCore"
-date = 2026-11-30
-lastmod = 2026-11-30
+date = 2026-12-01
+lastmod = 2026-12-01
 draft = false
 layout = "simple"
 noindex = true
@@ -37,6 +37,6 @@ sharingLinks = false
 .vdl-hash code::before, .vdl-hash code::after { content: none; }
 </style>
 
-Updated 2026-11-30. [All products](/vdl/)
+Updated 2026-12-01. [All products](/vdl/)
 
 <div class="vdl-wrap"><table class="vdl-table"><thead><tr><th>Build</th><th>Type</th><th>Released</th><th>Size</th><th>KB</th><th>Download</th></tr></thead><tbody><tr><td>13.4.2.9</td><td>Windows ZIP</td><td>2026-10-27</td><td>132.7 MB</td><td></td><td class="vdl-file"><a href="https://download2.veeam.com/VBR/v13/VeeamPluginSCHyperCore_13.4.2.9.zip">VeeamPluginSCHyperCore_13.4.2.9.zip</a></td></tr><tr><td>13.4.2.9</td><td>Linux BNDL</td><td>2026-10-27</td><td>115.0 MB</td><td></td><td class="vdl-file"><a href="https://download2.veeam.com/VBR/v13/veeam-platform-service-scp-13.4.2.9-0.el9.x86_64.bndl">veeam-platform-service-scp-13.4.2.9-0.el9.x86_64.bndl</a><details class="vdl-hash"><summary>SHA-256</summary><code>c4d48e013a637e5d3d9217d98116faa968c2f4be5966a60ba802ce03d802eb1c</code></details></td></tr></tbody></table></div>

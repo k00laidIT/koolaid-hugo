@@ -1,8 +1,8 @@
 +++
 title = "Veeam Management Pack for Microsoft System Center (VMP)"
 description = "Direct download links for Veeam Management Pack for Microsoft System Center (VMP)"
-date = 2026-11-30
-lastmod = 2026-11-30
+date = 2026-12-01
+lastmod = 2026-12-01
 draft = false
 layout = "simple"
 noindex = true
@@ -37,7 +37,7 @@ sharingLinks = false
 .vdl-hash code::before, .vdl-hash code::after { content: none; }
 </style>
 
-Updated 2026-11-30. [All products](/vdl/)
+Updated 2026-12-01. [All products](/vdl/)
 
 <div class="vdl-wrap"><table class="vdl-table"><thead><tr><th>Build</th><th>Type</th><th>Released</th><th>Size</th><th>KB</th><th>Download</th></tr></thead><tbody><tr><td>13.1.0.334</td><td>ISO</td><td>2026-10-29</td><td>1.2 GB</td><td></td><td class="vdl-file"><a href="https://download5.veeam.com/VeeamMP/v13/VeeamManagementPack_13.1.0.334_20261021.iso">VeeamManagementPack_13.1.0.334_20261021.iso</a><details class="vdl-hash"><summary>SHA-256</summary><code>844c5127655f15b6c7bcbcec76d789f7dc137c335d77dc2c4ef968219959dab6</code></details></td></tr></tbody></table></div>
 

@@ -1,8 +1,8 @@
 +++
 title = "Veeam Plug-In for Xen"
 description = "Direct download links for Veeam Plug-In for Xen"
-date = 2026-11-30
-lastmod = 2026-11-30
+date = 2026-12-01
+lastmod = 2026-12-01
 draft = false
 layout = "simple"
 noindex = true
@@ -37,6 +37,6 @@ sharingLinks = false
 .vdl-hash code::before, .vdl-hash code::after { content: none; }
 </style>
 
-Updated 2026-11-30. [All products](/vdl/)
+Updated 2026-12-01. [All products](/vdl/)
 
 <div class="vdl-wrap"><table class="vdl-table"><thead><tr><th>Build</th><th>Type</th><th>Released</th><th>Size</th><th>KB</th><th>Download</th></tr></thead><tbody><tr><td>13.1.1.7</td><td>Windows ZIP</td><td>2026-10-27</td><td>132.6 MB</td><td></td><td class="vdl-file"><a href="https://download2.veeam.com/VBR/v13/VeeamPluginXen_13.1.1.7.zip">VeeamPluginXen_13.1.1.7.zip</a><details class="vdl-hash"><summary>SHA-256</summary><code>5893beeba46824391672d52602488b64d59ca6751b107c1200abcf37e82d81f7</code></details></td></tr><tr><td>13.1.1.7</td><td>Linux BNDL</td><td>2026-10-27</td><td>115.0 MB</td><td></td><td class="vdl-file"><a href="https://download2.veeam.com/VBR/v13/veeam-platform-service-xen-13.1.1.7-0.el9.x86_64.bndl">veeam-platform-service-xen-13.1.1.7-0.el9.x86_64.bndl</a><details class="vdl-hash"><summary>SHA-256</summary><code>c9345ca86c724dd7d9bc8dae0566044bfb4817390a5a9b752547fb7f29e8d01a</code></details></td></tr></tbody></table></div>

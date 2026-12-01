@@ -1,8 +1,8 @@
 +++
 title = "Veeam Plug-In for Platform9"
 description = "Direct download links for Veeam Plug-In for Platform9"
-date = 2026-11-30
-lastmod = 2026-11-30
+date = 2026-12-01
+lastmod = 2026-12-01
 draft = false
 layout = "simple"
 noindex = true
@@ -37,6 +37,6 @@ sharingLinks = false
 .vdl-hash code::before, .vdl-hash code::after { content: none; }
 </style>
 
-Updated 2026-11-30. [All products](/vdl/)
+Updated 2026-12-01. [All products](/vdl/)
 
 <div class="vdl-wrap"><table class="vdl-table"><thead><tr><th>Build</th><th>Type</th><th>Released</th><th>Size</th><th>KB</th><th>Download</th></tr></thead><tbody><tr><td>13.1.1.3</td><td>Windows ZIP</td><td>2026-10-27</td><td>134.8 MB</td><td></td><td class="vdl-file"><a href="https://download2.veeam.com/VBR/v13/VeeamPluginUHAPI_13.1.1.3.zip">VeeamPluginUHAPI_13.1.1.3.zip</a><details class="vdl-hash"><summary>SHA-256</summary><code>42d14383f0b73829ee1fd5f0fc5805ac98927f93eff693132c65bab2233de561</code></details></td></tr><tr><td>13.1.1.3</td><td>Linux BNDL</td><td>2026-10-27</td><td>115.8 MB</td><td></td><td class="vdl-file"><a href="https://download2.veeam.com/VBR/v13/veeam-platform-service-uhapi-13.1.1.3-0.el9.x86_64.bndl">veeam-platform-service-uhapi-13.1.1.3-0.el9.x86_64.bndl</a><details class="vdl-hash"><summary>SHA-256</summary><code>6229c620be91f65f658e8c966aec336ce323a4c2c081f7b13372dd7da2b40048</code></details></td></tr></tbody></table></div>

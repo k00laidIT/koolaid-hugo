@@ -1,8 +1,8 @@
 +++
 title = "Veeam Plug-In for Proxmox VE"
 description = "Direct download links for Veeam Plug-In for Proxmox VE"
-date = 2026-11-30
-lastmod = 2026-11-30
+date = 2026-12-01
+lastmod = 2026-12-01
 draft = false
 layout = "simple"
 noindex = true
@@ -37,6 +37,6 @@ sharingLinks = false
 .vdl-hash code::before, .vdl-hash code::after { content: none; }
 </style>
 
-Updated 2026-11-30. [All products](/vdl/)
+Updated 2026-12-01. [All products](/vdl/)
 
 <div class="vdl-wrap"><table class="vdl-table"><thead><tr><th>Build</th><th>Type</th><th>Released</th><th>Size</th><th>KB</th><th>Download</th></tr></thead><tbody><tr><td>13.4.1.3</td><td>Windows ZIP</td><td>2026-10-27</td><td>133.2 MB</td><td></td><td class="vdl-file"><a href="https://download2.veeam.com/VBR/v13/VeeamPluginPVE_13.4.1.3.zip">VeeamPluginPVE_13.4.1.3.zip</a><details class="vdl-hash"><summary>SHA-256</summary><code>81154b9509c4c8483bb551359aa75bcebb58061808321bc12831a56d6d87bad8</code></details></td></tr><tr><td>13.4.1.3</td><td>Linux BNDL</td><td>2026-10-27</td><td>115.5 MB</td><td></td><td class="vdl-file"><a href="https://download2.veeam.com/VBR/v13/veeam-platform-service-pve-13.4.1.3-0.el9.x86_64.bndl">veeam-platform-service-pve-13.4.1.3-0.el9.x86_64.bndl</a><details class="vdl-hash"><summary>SHA-256</summary><code>343c74858997d2e87d740123e72ec79d2e2b6e62d73e9eb283d9cfb8eb8209b7</code></details></td></tr><tr><td>13.4.0.300</td><td>Windows ZIP</td><td>2026-07-29</td><td>130.5 MB</td><td><a href="https://www.veeam.com/kb4706">KB4706</a></td><td class="vdl-file"><a href="https://download2.veeam.com/VBR/v13/VeeamPluginPVE_13.4.0.300.zip">VeeamPluginPVE_13.4.0.300.zip</a></td></tr><tr><td>13.3.2.9</td><td>Windows ZIP</td><td>2026-05-27</td><td>1.4 GB</td><td></td><td class="vdl-file"><a href="https://download2.veeam.com/VBR/v13/VeeamPluginPVE_13.3.2.9.zip">VeeamPluginPVE_13.3.2.9.zip</a></td></tr><tr><td>13.3.1.7</td><td>Windows ZIP</td><td>2026-03-12</td><td>1.1 GB</td><td></td><td class="vdl-file"><a href="https://download2.veeam.com/VBR/v13/VeeamPluginPVE_13.3.1.7.zip">VeeamPluginPVE_13.3.1.7.zip</a></td></tr><tr><td>13.3.0.237</td><td>Windows ZIP</td><td>2025-11-19</td><td>1.1 GB</td><td><a href="https://www.veeam.com/kb4706">KB4706</a></td><td class="vdl-file"><a href="https://download2.veeam.com/VBR/v13/VeeamPluginPVE_13.3.0.237.zip">VeeamPluginPVE_13.3.0.237.zip</a></td></tr></tbody></table></div>

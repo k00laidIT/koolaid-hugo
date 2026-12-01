@@ -1,8 +1,8 @@
 +++
 title = "Veeam Backup for Salesforce (VBSF)"
 description = "Direct download links for Veeam Backup for Salesforce (VBSF)"
-date = 2026-11-30
-lastmod = 2026-11-30
+date = 2026-12-01
+lastmod = 2026-12-01
 draft = false
 layout = "simple"
 noindex = true
@@ -37,7 +37,7 @@ sharingLinks = false
 .vdl-hash code::before, .vdl-hash code::after { content: none; }
 </style>
 
-Updated 2026-11-30. [All products](/vdl/)
+Updated 2026-12-01. [All products](/vdl/)
 
 ## Install from Veeam's package repository
 
