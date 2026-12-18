@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-16",
+ "updated": "2026-12-18",
  "source": "https://www.veeam.com/products/downloads/latest-version.html",
  "products": [
   {
@@ -850,6 +850,19 @@
    "acronym": "VB365",
    "slug": "vb365",
    "files": [
+    {
+     "build": "8.7.5.7",
+     "type": "ISO",
+     "ext": "iso",
+     "kind": "installer",
+     "released": "2026-12-17",
+     "sizeBytes": 1717037056,
+     "sha256": null,
+     "kb": "KB4982",
+     "url": "https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.7.5.7.iso",
+     "filename": "VeeamBackupMicrosoft365_8.7.5.7.iso",
+     "current": true
+    },
     {
      "build": "8.7.2.7",
      "type": "ISO",
