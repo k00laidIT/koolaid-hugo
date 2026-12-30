@@ -74,7 +74,7 @@ And with that you are done with the backup portion. You will be prompted to run 
 
 ## 2. Setting Up Immutable Snapshots
 
-While I have already covered off this topic some in another post, [Two Simple Ways To Immutability With Synology](https://www.koolaid.info/two-simple-ways-to-immutability-with-synology/), I think it is important enough to show how to enable immutable snapshots in a Synology Array, especially if you are using it for backup. If you'll remember way back in step 1 we created an ActiveBackupforBusiness folder structure.
+While I have already covered off this topic some in another post, [Two Simple Ways To Immutability With Synology](/posts/two-simple-ways-to-immutability-with-synology/), I think it is important enough to show how to enable immutable snapshots in a Synology Array, especially if you are using it for backup. If you'll remember way back in step 1 we created an ActiveBackupforBusiness folder structure.
 
 We'll now quickly launch the Snapshot Replication app and click on our shared folder and choose settings. We can then enable a snapshot schedule in hours|days|weeks|etc. to fit our needs. As I'm only doing a daily backup a daily snapshot should be sufficient as well. I'll also enable the immutable snapshots here. While you can select up to 30 days 7 is good for my needs.
 

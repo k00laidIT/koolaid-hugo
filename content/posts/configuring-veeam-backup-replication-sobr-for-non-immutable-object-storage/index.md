@@ -1,5 +1,5 @@
 +++
-title = "Configuring Veeam Backup &#038; Replication SOBR for Non-immutable Object Storage"
+title = "Configuring Veeam Backup & Replication SOBR for Non-immutable Object Storage"
 date = "2022-02-10T09:32:12Z"
 draft = false
 tags = [ "how to", "object storage", "veeam",]
@@ -15,7 +15,7 @@ There are [two general modes](https://helpcenter.veeam.com/docs/backup/vsphere/c
 - Copy Mode- any and all data that is written by Veeam to the performance tier extents will be copied to the object storage bucket
 - Move Mode- Only restore points that are aged out of a defined window will be evacuated to object storage or as a failure safeguard only when the performance tier extents reach a used capacity threshold. With Archive mode within the Veeam UI the restore points all still appear as being local but the local files only contain metadata that points to where the data chunks reside in the bucket. The process of this occurring in Veeam is referred to as dehydration.
 
-In this post let's demonstrate how to create the necessary buckets, how to create a SOBRs for both Copy and Move modes without object-lock (Immutability) enabled. If you haven't read my previous post about how to [configure aws cli to be used for object storage](https://www.koolaid.info/getting-started-with-s3-compatible-object-storage/) you may want to check that out first.
+In this post let's demonstrate how to create the necessary buckets, how to create a SOBRs for both Copy and Move modes without object-lock (Immutability) enabled. If you haven't read my previous post about how to [configure aws cli to be used for object storage](/posts/getting-started-with-s3-compatible-object-storage/) you may want to check that out first.
 
 1\. Create buckets that will back our Copy and Move mode SOBRs. In this example I am using AWS CLI with the s3 endpoint to make the buckets.
 

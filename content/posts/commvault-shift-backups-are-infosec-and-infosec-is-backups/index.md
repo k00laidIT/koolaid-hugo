@@ -10,7 +10,7 @@ featureimage = "featured.png"
 
 In twenty plus years in the Information Technology field Information Security has always been a function of the job, albeit one with differing levels. Since the beginning of the pandemic the need for security capabilities to be overlaid on all facets of cloud infrastructure has become an absolute one, mostly driven by the big business that modern ransomware has evolved into.
 
-The Backup and Disaster Recovery segments of that industry are no exception. That task once delegated to the junior sysadmin has now become a major tool in providing a layered defense of our organizations' data and resources. As mentioned in [my last post](https://www.koolaid.info/veeam-100-summit-2023/), Veeam's upcoming release is very security focused, providing new ways to look at data to help identify and recover from attacks while beefing up their capability to protect backups from attacks against them.
+The Backup and Disaster Recovery segments of that industry are no exception. That task once delegated to the junior sysadmin has now become a major tool in providing a layered defense of our organizations' data and resources. As mentioned in [my last post](/posts/veeam-100-summit-2023/), Veeam's upcoming release is very security focused, providing new ways to look at data to help identify and recover from attacks while beefing up their capability to protect backups from attacks against them.
 
 ## Commvault Shift
 

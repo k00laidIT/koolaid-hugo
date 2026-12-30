@@ -7,7 +7,6 @@ categories = [ "AWS", "Object", "Veeam",]
 featureimage = "featured.png"
 +++
 
-
 As you may have noticed I've been talking quite a bit here recently about object storage migration, especially as it relates to Veeam based workloads. While you would think that using 3rd party tools such as rclone, AWS DataSync, and Azure's AZCopy would be the best for doing these kinds of migrations they often leave a lot to be desired when working with backup data. This is largely because they don't have a good mechanism to write object versioning information but in the end as a general rule backup vendors want to be the only thing that touches the data they write.
 
 To this end as I've been writing about Veeam capabilities such as VeeaMover and evacuating Scale-Out Backup Repositories one thing I've found in the grand laid plans of Veeam administrators is the data path for these types of migrations. Often customers see the simplicity of these migration plans and don't think about the fact that by default they will be moving from VERY FAST CLOUD to VERY FAST CLOUD with a trip through their local Veeam Backup and Replication server which most likely is not connected to the Internet at the same levels of speeds. No only does this method slow the migration but it also may have the unintended consequence of clogging up both the upload and download capabilities for your location.
@@ -26,7 +25,7 @@ To overcome this the customer can deploy Object Storage Gateways in AWS to suppo
 
 To facilitate this architecture a few things should be considered:
 
-- In a perfect world the object storage gateways should be deployed in the cloud 'closest' to the source bucket in terms of latency and access. This is often not possible due to compute availability, cost optimization, etc. Just know that any version of putting the data movers in the cloud is better than not doing it at all.
+- In a perfect world the object storage gateways should be deployed in the cloud "closest" to the source bucket in terms of latency and access. This is often not possible due to compute availability, cost optimization, etc. Just know that any version of putting the data movers in the cloud is better than not doing it at all.
 - The VBR server will need to have management connectivity to both source and destination buckets as well as the object storage gateway servers. This may require connectivity solutions between on-premises network and the AWS VPC or other cloud datacenter solutions.
 - The VPC will also need connectivity to both the source and destination buckets. In AWS speak for the “other cloud” the VPC will need a public subnet with Internet Gateway configured. For AWS S3 access S3 Endpoint Gateway may need to be added.
 

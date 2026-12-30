@@ -7,18 +7,15 @@ categories = [ "Community", "Tech Field Day",]
 featureimage = "featured.png"
 +++
 
-
 I was recently invited to attend [Gestalt IT](https://gestaltit.com)’s [Storage Field Day 26](https://techfieldday.com/event/sfd26/) event in conjunction with SNIA’s [Storage Developer Conference](https://storagedeveloper.org) in Fremont, CA. Through the SFD26 event we heard from
 
 - [ctera](https://www.ctera.com), talking about their distributed object to block filer gateway and caching system and their new security focused capabilities that overlay it
 - [Solidigm](https://techfieldday.com/companies/solidigm/) (the artist formerly known as Intel SSD by way of SK Hynix), who was talking about their high density, low(er) cost QLC SSDs
 - And [SNIA](https://snia.org) (now a word, not an acronym), who highlighted their view of the state of the industry and put forth some of their new research projects.
 
-<figure class="wp-block-image alignright size-large">
+{{< figure src="img_1046-1.jpg" alt="" caption="Storage Field Day 26 Delegates at SDC2023" class="right" >}}
 
-{{< figure src="img_1046-1.jpg" alt="" >}}
-
-<figcaption class="wp-element-caption">Storage Field Day 26 Delegates at SDC2023</figcaption></figure>I’ll be honest, I’m not exactly a storage systems subject matter expert but I am a long time consumer of storage systems. Of late would definitely consider myself “storage adjacent” as my work has largely revolved around backups and data protection. I say that to say that going to an event like this was very much so a kick into the deep end of the pool. There were things that blew my mind (CXL and [DNA based storage media](https://gestaltit.com/tech-field-day/sulagna/preserving-data-through-centuries-without-hard-drives-meet-dna-data-storage/)) but also things which were completely in my lane such as the session advocating for S3 to become a standards based protocol.
+I’ll be honest, I’m not exactly a storage systems subject matter expert but I am a long time consumer of storage systems. Of late would definitely consider myself “storage adjacent” as my work has largely revolved around backups and data protection. I say that to say that going to an event like this was very much so a kick into the deep end of the pool. There were things that blew my mind (CXL and [DNA based storage media](https://gestaltit.com/tech-field-day/sulagna/preserving-data-through-centuries-without-hard-drives-meet-dna-data-storage/)) but also things which were completely in my lane such as the session advocating for S3 to become a standards based protocol.
 
 In this series of posts I’ll be covering the event and the presenting organizations starting with some take aways that I had from SNIA’s Storage Developer Conference.
 

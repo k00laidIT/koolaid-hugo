@@ -7,12 +7,11 @@ categories = [ "Object", "Veeam",]
 featureimage = "featured.png"
 +++
 
-
-Migrating backup data between Veeam Backup &amp; Replication (VBR) object storage repositories is a critical step for organizations looking for portability in our hybrid cloud world. These transitions can seem overwhelming, especially when data integrity and uptime are on the line. That’s where VeeaMover comes into play. It’s a built-in VBR tool that takes the complexity out of direct repository migrations, while helping you maintain business continuity.
+Migrating backup data between Veeam Backup & Replication (VBR) object storage repositories is a critical step for organizations looking for portability in our hybrid cloud world. These transitions can seem overwhelming, especially when data integrity and uptime are on the line. That’s where VeeaMover comes into play. It’s a built-in VBR tool that takes the complexity out of direct repository migrations, while helping you maintain business continuity.
 
 In this post, I’ll focus on how to use VeeaMover to migrate a job from one VBR direct object storage repository to another, highlighting best practices and outlining a clear step-by-step process for a smooth migration.
 
-### Relevant Veeam Documentation[](https://helpcenter.veeam.com/docs/backup/vsphere/backup_moving.html?zoom_highlight=move+backup&ver=120)
+### Relevant Veeam Documentation
 
 - [Backup Move - User Guide for VMware vSphere](https://helpcenter.veeam.com/docs/backup/vsphere/backup_moving.html?zoom_highlight=move+backup&ver=120)
 - [Move-VBRBackup Powershell cmdlet](https://helpcenter.veeam.com/docs/backup/powershell/move-vbrbackup.html?ver=120)
@@ -29,7 +28,7 @@ Backup jobs cannot be moved while being actively run so one way or another you w
 #### Migrating a job from one repository to another
 
 - Add your new destination repository if it does not exist already.
-- Locate the backup job under Home &gt; Backups and right click, choosing “Move backup…”
+- Locate the backup job under Home > Backups and right click, choosing “Move backup…”
 
 {{< figure src="image-30.png" alt="Veeam VBR console Backups list with right-click context menu open on a backup job, highlighting the Move backup option" >}}
 
@@ -37,13 +36,13 @@ Backup jobs cannot be moved while being actively run so one way or another you w
 
 {{< figure src="featured.png" alt="Veeam Move Backup to Another Location dialog showing destination repository selection and backup job size of 318 GB" >}}
 
-Once the migration begins if the job is active it will be disabled automatically. The move can then be monitored from History&gt; System&gt; Move and Copy and choose statistics like any other Veeam job. Once it completes the job will automatically update to the new repository and be re-enabled automatically.
+Once the migration begins if the job is active it will be disabled automatically. The move can then be monitored from History> System> Move and Copy and choose statistics like any other Veeam job. Once it completes the job will automatically update to the new repository and be re-enabled automatically.
 
 {{< figure src="image-32.png" alt="Veeam VBR Move Backup job progress showing four VMs with Moving status and log messages confirming the migration is in progress" >}}
 
 **Migrating a VM between backup jobs**
 
-- Open up your Backups list under Home in the VBR Console. Open a supported backup set and identify the VM you wish to move between backups. Click 'Move Backup'
+- Open up your Backups list under Home in the VBR Console. Open a supported backup set and identify the VM you wish to move between backups. Click "Move Backup"
 
 {{< figure src="image-33.png" alt="Veeam VBR Home Backups list with right-click context menu on an individual VM within a backup job, showing the Move backup option highlighted" >}}
 
@@ -60,7 +59,7 @@ NOTE: A inter-backup job migration is a 1 way process. Once you migrated a VM to
 - For older legacy data that is per-VM but that the metadata file is not per-VM (if each VM does not have it’s own .vbm file) you will need to right click on the job and choose “Upgrade Backup Format”
 - Backup chains that aren't per-VM at all will not be able to migrated via VeeaMover.
 - Only agents that are in Managed Mode, either by VBR or VSPC, can be moved with this tool.
-- There are other exceptions to consider, please review [](https://helpcenter.veeam.com/docs/backup/vsphere/backup_moving.html?zoom_highlight=move+backup&ver=120)[Backup Move - User Guide for VMware vSphere](https://helpcenter.veeam.com/docs/backup/vsphere/backup_moving.html?zoom_highlight=move+backup&ver=120)
+- There are other exceptions to consider, please review [Backup Move - User Guide for VMware vSphere](https://helpcenter.veeam.com/docs/backup/vsphere/backup_moving.html?zoom_highlight=move+backup&ver=120)
 
 ### Best Practices
 

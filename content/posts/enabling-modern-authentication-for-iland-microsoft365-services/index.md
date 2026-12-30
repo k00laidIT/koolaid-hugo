@@ -7,8 +7,7 @@ categories = [ "Veeam",]
 featureimage = "featured.png"
 +++
 
-
-Unless you’ve had your head stuck in the sand you probably have heard at this point that Microsoft has been trying numerous times to kill the Basic Authentication method for application integration into M365. While they tried and then delayed quite a few times the latest date of [October 1, 2022 ](https://docs.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/deprecation-of-basic-authentication-exchange-online)seems to be sticking so you do need to prepare for this.
+Unless you’ve had your head stuck in the sand you probably have heard at this point that Microsoft has been trying numerous times to kill the Basic Authentication method for application integration into M365. While they tried and then delayed quite a few times the latest date of [October 1, 2022](https://docs.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/deprecation-of-basic-authentication-exchange-online) seems to be sticking so you do need to prepare for this.
 
 As someone who fortunately/unfortunately has to think far too much about data protection of things like M365 this is something that has been a big part of my day to day conversations as I tend to work a good deal with this in regards to Veeam’s Backup for Microsoft365 product.
 
@@ -24,33 +23,17 @@ In my day job at [iland cloud](https://www.iland.com) we’ve been able to exten
 4. Confirm that you are authenticating with Azure CLI.
 5. Close the device authentication portal window when prompted and hit submit in the iland console.
 
-<div class="wp-block-jetpack-slideshow aligncenter" data-effect="slide"><div class="wp-block-jetpack-slideshow_container swiper-container">- <figure>
+{{< figure src="image.png" alt="" caption="Select Update MS Credentials from the Action menu of your M365 Organization in the iland console" >}}
 
-{{< figure src="image.png" alt="" >}}
+{{< figure src="image-1.png" alt="" caption="Select that you want to use Modern Application Only, the data types you wish to protect, then finally supply a name you would like to use for the application you create in Azure Active Directory" >}}
 
-<figcaption class='wp-block-jetpack-slideshow_caption gallery-caption'>Select Update MS Credentials from the Action menu of your M365 Organization in the iland console</figcaption></figure>
-- <figure>
+{{< figure src="image-2.png" alt="" caption="Supply the code that is generated in the iland console screen to microsoft.com/devicelogin." >}}
 
-{{< figure src="image-1.png" alt="" >}}
+{{< figure src="image-3.png" alt="" caption="Confirm that you are attempting to authenticate via Azure CLI" >}}
 
-<figcaption class='wp-block-jetpack-slideshow_caption gallery-caption'>Select that you want to use Modern Application Only, the data types you wish to protect, then finally supply a name you would like to use for the application you create in Azure Active Directory</figcaption></figure>
-- <figure>
+{{< figure src="image-4.png" alt="" caption="Confirm authentication, close this window and then hit submit in the iland console." >}}
 
-{{< figure src="image-2.png" alt="" >}}
-
-<figcaption class='wp-block-jetpack-slideshow_caption gallery-caption'>Supply the code that is generated in the iland console screen to microsoft.com/devicelogin.</figcaption></figure>
-- <figure>
-
-{{< figure src="image-3.png" alt="" >}}
-
-<figcaption class='wp-block-jetpack-slideshow_caption gallery-caption'>Confirm that you are attempting to authenticate via Azure CLI</figcaption></figure>
-- <figure>
-
-{{< figure src="image-4.png" alt="" >}}
-
-<figcaption class='wp-block-jetpack-slideshow_caption gallery-caption'>Confirm authentication, close this window and then hit submit in the iland console.</figcaption></figure>
-
-<a class='wp-block-jetpack-slideshow_button-prev swiper-button-prev swiper-button-white' role='button'></a><a class='wp-block-jetpack-slideshow_button-next swiper-button-next swiper-button-white' role='button'></a><a aria-label='Pause Slideshow' class='wp-block-jetpack-slideshow_button-pause' role='button'></a><div class='wp-block-jetpack-slideshow_pagination swiper-pagination swiper-pagination-white'></div></div></div>This isn't some magical black box, messing with your organization's security without any ability to see what is happening. If you navigate to [Azure Active Directory](https://portal.azure.com/#view/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/~/Overview) and Enterprise Applications you will find your created application there and you can review and document as needed any permissions and roles added. Understand that future builds/versions of Veeam Backup for M365 may require new permissions (the new [Graph Teams Export API](https://www.koolaid.info/upcoming-changes-to-microsoft-graph-api-for-teams-chat-backup/) coming in 6a immediately comes to mind) so this will not be a completely static list but you will need to authenticate to the application any time changes will need to be made, we have no ability or rights to do this on our own.
+This isn't some magical black box, messing with your organization's security without any ability to see what is happening. If you navigate to [Azure Active Directory](https://portal.azure.com/#view/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/~/Overview) and Enterprise Applications you will find your created application there and you can review and document as needed any permissions and roles added. Understand that future builds/versions of Veeam Backup for M365 may require new permissions (the new [Graph Teams Export API](/posts/upcoming-changes-to-microsoft-graph-api-for-teams-chat-backup/) coming in 6a immediately comes to mind) so this will not be a completely static list but you will need to authenticate to the application any time changes will need to be made, we have no ability or rights to do this on our own.
 
 {{< figure src="image-5.png" alt="" >}}
 

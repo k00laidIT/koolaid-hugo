@@ -4,7 +4,7 @@ date = "2025-10-01T08:07:33Z"
 draft = false
 tags = [ "community", "october", "offline", "social media",]
 categories = [ "Community", "Life",]
-featureimage = "featured.png"
+featureimage = "featured.jpg"
 +++
 
 

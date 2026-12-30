@@ -1,5 +1,5 @@
 +++
-title = "Automating Let&#8217;s Encrypt Lifecycle with Posh-Acme and Cloudflare"
+title = "Automating Let’s Encrypt Lifecycle with Posh-Acme and Cloudflare"
 date = "2024-11-15T13:04:00Z"
 draft = false
 tags = [ "certificates", "cloudflare", "let's encrypt", "poshacme", "powershell",]
@@ -7,14 +7,13 @@ categories = [ "Automation", "Security", "Service Provider",]
 featureimage = "featured.png"
 +++
 
-
 I find I often want to create real certificates for either internal or testing use cases. While I could either use self-signed certificates (eww) or spin up my own certificate management system (ain't nobody got time for that) the fine folks at Let's Encrypt and the [Posh-ACME](https://poshac.me/docs/latest/) Powershell module/ [ACME](https://datatracker.ietf.org/doc/html/rfc8555) client have created a mechanism where through [integrated DNS plugin providers](https://poshac.me/docs/v4/Plugins/) Let's Encrypt certificates can be generated when they don't track back to a publicly facing DNS record. In this post we'll walk through how to create the certificates and semi-automatically manage the lifecycle of the certificate.
 
 ### Creating a DNS Record
 
 We need to start by creating a DNS record in cloudflare that aligns to the host name we want to create a certificate for because that's how [Let's Encrypts DNS validation](https://letsencrypt.org/docs/challenge-types/) works. [Cloudflare](https://cloudflare.com) by it's very nature is different from other providers in that it provides the option to proxy queries through their global service, allowing for security and other services to be applied in the process. It's worth noting that some use cases may not work well with this capability so to keep it simple you can turn it off or on based on your need.
 
-1. To create the record in Cloudflare click on your desired managed domain name under your Account Home page and navigate to DNS &gt; Records.
+1. To create the record in Cloudflare click on your desired managed domain name under your Account Home page and navigate to DNS > Records.
 2. Under the DNS management section click Add record and add your record type as needed. If you need more information than this I'll refer you to this [excellent primer](https://wizardzines.com/comics/dns-records/) by [Julia Evans](https://bsky.app/profile/b0rk.jvns.ca).
 3. Save your newly added record
 
@@ -25,14 +24,14 @@ We need to start by creating a DNS record in cloudflare that aligns to the host 
 Next we need to create an API token in Cloudflare for your uses. While you can use the Global API token for your account this is far from a best practice, you should instead create an API token for each use case.
 
 1. Login to Cloudflare as an account administrator
-2. Navigate to Manage Account &gt; Account API Tokens
+2. Navigate to Manage Account > Account API Tokens
 3. Click Create Token
-4. Click 'Use template' by Edit zone DNS
+4. Click "Use template" by Edit zone DNS
 5. Leave defaults for all except in Zone resources set to desired state. Easiest is Include + All zones from an account + Account name
 6. Click Continue to summary and then create token
 7. Capture your created token and save securely. You'll use this later.
 
-{{< figure src="image.png" alt="Cloudflare Account API Tokens page showing an Edit zone DNS API token summary scoped to all zones with DNS:Edit permissions" >}}
+{{< figure src="image.png" alt="Cloudflare Account API Tokens page showing an Edit zone DNS API token summary scoped to all zones with DNS:Edit permissions" class="right" >}}
 
 ### Install the Posh-ACME module
 

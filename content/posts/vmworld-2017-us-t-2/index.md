@@ -7,7 +7,6 @@ categories = [ "Education", "Virtualization",]
 featureimage = "featured.jpg"
 +++
 
-
 I write this while traveling to sunny and amazingly hot Las Vegas for the 2017 edition of VMworld US. I hope to provide feedback and news throughout the conference, highlighting not only the excellent content and programs but also the best the virtualization community has to offer.
 
 Today will be a travel day as well as a day to meet up with friends, new and old. Tomorrow, the Sunday before the conference, is when the real fun begins with things like [Opening Acts](https://blog.vmunderground.com/opening-acts/) for me, TAM and partner content for others as well as a number of social events.

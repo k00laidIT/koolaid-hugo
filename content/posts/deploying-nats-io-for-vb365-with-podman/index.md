@@ -44,7 +44,7 @@ Label=io.containers.autoupdate=registry
 Volume=/opt/containers/nats/config/:/etc/nats/
 PublishPort=8222:8222
 PublishPort=4222:4222
-<strong>#note: edit the below to the hostname of your nats server</strong>
+#note: edit the below to the hostname of your nats server
 Environment=CLIENT_ADVERTISE=nats1.mydomain.com:4222
 Exec=-c /etc/nats/vbo-nats.conf
 

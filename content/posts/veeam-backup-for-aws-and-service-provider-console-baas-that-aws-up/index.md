@@ -1,5 +1,5 @@
 +++
-title = "Veeam Backup for AWS and Service Provider Console: BaaS that AWS Up!\\u00a0"
+title = "Veeam Backup for AWS and Service Provider Console: BaaS that AWS Up!"
 date = "2023-04-28T13:01:38Z"
 draft = false
 tags = [ "AWS", "how to", "VBA", "veeam",]

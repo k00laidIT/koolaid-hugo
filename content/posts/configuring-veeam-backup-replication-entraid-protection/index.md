@@ -1,5 +1,5 @@
 +++
-title = "Configuring Veeam Backup &amp; Replication EntraID Protection"
+title = "Configuring Veeam Backup & Replication EntraID Protection"
 date = "2025-08-13T08:14:38Z"
 draft = false
 tags = [ "backup", "entra-id", "vbr", "veeam",]

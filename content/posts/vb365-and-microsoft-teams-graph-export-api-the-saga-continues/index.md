@@ -7,7 +7,6 @@ categories = [ "M365", "Veeam",]
 featureimage = "featured.png"
 +++
 
-
 I feel like I could write, produce, direct and star in a saga based in a galaxy far, far away with the amount of time I have spent talking about the combination of Microsoft365, backup applications that support it such as [Veeam Backup for Microsoft365](https://www.veeam.com/backup-microsoft-office-365.html), and the recent [Microsoft Teams Graph Export API](https://learn.microsoft.com/en-us/microsoftteams/export-teams-content). Yet here I am again because Microsoft has decided to change course with how this capability will be handled without telling anyone.
 
 Recently I started to hear of support cases where users were doing the needful by filling out Microsoft’s form and then after the prescribed 5-7 business days attempting to enable support for Teams Chat backup available in VB365 versions 6a and 7 only to be presented with the error “*To call this API the app must be associated with an Azure subscription, see* [*https://aka.ms/teams-api-payment-requirements*](https://aka.ms/teams-api-payment-requirements) *for details.*”
@@ -20,20 +19,46 @@ Upon trying to enable this protection for myself and as a matter of testing I’
 
 ## How-To Time!
 
-0\. If you haven’t already install Azure CLI from [the download](https://learn.microsoft.com/en-us/cli/azure/install-azure-cli-windows?tabs=azure-cli) or via Chocolatey “<samp>`choco install -y azure-cli`</samp>”
+0\. If you haven’t already install Azure CLI from [the download](https://learn.microsoft.com/en-us/cli/azure/install-azure-cli-windows?tabs=azure-cli) or via Chocolatey “`choco install -y azure-cli`”
 
-1\. Login or have the account owner login to their Azure account with “`<samp>az login –use-device-code</samp>”`. That will have the effect of creating a code for you to login to Microsoft with much like when you register an organization with Veeam Backup for Microsoft365. Once processed it will output a list of your active subscriptions. The `id` field there should be your subscription ID you will need later.
+1\. Login or have the account owner login to their Azure account with “`az login –use-device-code”`. That will have the effect of creating a code for you to login to Microsoft with much like when you register an organization with Veeam Backup for Microsoft365. Once processed it will output a list of your active subscriptions. The `id` field there should be your subscription ID you will need later.
 
-2\. Next you will need to register the Microsoft.GraphServices namespace as shown in the Microsoft document. This is general using “<samp>`az provider register --namespace Microsoft.GraphServices`</samp>”
+2\. Next you will need to register the Microsoft.GraphServices namespace as shown in the Microsoft document. This is general using “`az provider register --namespace Microsoft.GraphServices`”
 
-3\. Next you need to [create a resource group](https://learn.microsoft.com/en-us/cli/azure/group?view=azure-cli-latest) to be the relationship will live within. This is done, assuming you want to create your resources in the Eastern US region of Azure, by using “<samp>`az group create -l eastus -n myResourceGroup`</samp>” If you need another region you can pull a list of those available with '`az account list-locations`'
+3\. Next you need to [create a resource group](https://learn.microsoft.com/en-us/cli/azure/group?view=azure-cli-latest) to be the relationship will live within. This is done, assuming you want to create your resources in the Eastern US region of Azure, by using “`az group create -l eastus -n myResourceGroup`” If you need another region you can pull a list of those available with "`az account list-locations`"
 
-4\. Finally, we now must link the application ID (which you should have from the confirmation email from Microsoft) and the subscription ID from your login above and create a resource. This is where the formatting matters so simply select the all-caps text below to replace  
-<samp>`az resource create --resource-group koolaidInfoBilling --name myResourceGroup --resource-type Microsoft.GraphServices/accounts --properties '{\`'appId\`': \`'INSERTAPPIDHERE\`'}' --location Global --subscription “INSERTSUBSCRIPTIONIDHERE”`</samp>
+4\. Finally, we now must link the application ID (which you should have from the confirmation email from Microsoft) and the subscription ID from your login above and create a resource. This is where the formatting matters so simply select the all-caps text below to replace\
+``az resource create --resource-group koolaidInfoBilling --name myResourceGroup --resource-type Microsoft.GraphServices/accounts --properties "{\`"appId\`": \`"INSERTAPPIDHERE\`"}" --location Global --subscription “INSERTSUBSCRIPTIONIDHERE”``
 
 That should return a block of JSON that looks like this:
 
-`{<br></br>'extendedLocation': null,<br></br>'id': '/subscriptions/3047753f-7bb6-47ff-802b-55358facde54/resourceGroups/myResourceGroup/providers/Microsoft.GraphServices/accounts/myGraphAppBilling',<br></br>'identity': null,<br></br>'kind': null,<br></br>'location': 'Global',<br></br>'managedBy': null,<br></br>'name': 'myGraphAppBilling',<br></br>'plan': null,<br></br>'properties': {<br></br>'appId': 'MYAPPLICATIONID',<br></br>'billingPlanId': 'MYNEWBILLINGPLANID',<br></br>'provisioningState': 'Succeeded'<br></br>},<br></br>'resourceGroup': 'myResourceGroup',<br></br>'sku': null,<br></br>'systemData': {<br></br>'createdAt': '2023-03-27T17:16:29.8280947Z',<br></br>'createdByType': 'User',<br></br>'lastModifiedAt': '2023-03-27T17:16:29.8280947Z',<br></br>'lastModifiedByType': 'User'<br></br>},<br></br>'tags': null,<br></br>'type': 'microsoft.graphservices/accounts'<br></br>}`
+```json
+{
+"extendedLocation": null,
+"id": "/subscriptions/3047753f-7bb6-47ff-802b-55358facde54/resourceGroups/myResourceGroup/providers/Microsoft.GraphServices/accounts/myGraphAppBilling",
+"identity": null,
+"kind": null,
+"location": "Global",
+"managedBy": null,
+"name": "myGraphAppBilling",
+"plan": null,
+"properties": {
+"appId": "MYAPPLICATIONID",
+"billingPlanId": "MYNEWBILLINGPLANID",
+"provisioningState": "Succeeded"
+},
+"resourceGroup": "myResourceGroup",
+"sku": null,
+"systemData": {
+"createdAt": "2023-03-27T17:16:29.8280947Z",
+"createdByType": "User",
+"lastModifiedAt": "2023-03-27T17:16:29.8280947Z",
+"lastModifiedByType": "User"
+},
+"tags": null,
+"type": "microsoft.graphservices/accounts"
+}
+```
 
 {{< figure src="image-3.png" alt="" >}}
 

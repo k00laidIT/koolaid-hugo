@@ -7,7 +7,6 @@ categories = [ "Community", "Veeam",]
 featureimage = "featured.jpg"
 +++
 
-
 Today’s the day, the beginning of [Veeam Software](https://veeam.com)’s annual conference, [VeeamON](https://veeamon.com) for 2023! Just like the Blues Brothers sang before me I’m Goin’ Down to Miami to learn, connect, and this year speak at the [Fountainebleau in Miami, Florida](https://www.fontainebleau.com) and I can’t be more excited. This year Veeam has made a marked return to the community focus of the event with a significant number of the nearly 50 in-person sessions having at least one community speaker.
 
 ## What is VeeamON?
@@ -32,10 +31,8 @@ Did I mention sessions and community speakers earlier? Many of these sessions ar
 
 I am also going to be a part of a couple of sessions, both on Tuesday afternoon. Starting things off will be “***Architecting Veeam Backup for Microsoft365 at Scale***” with my friend and fellow Vanguard Falko Banaszak. This session will be a very technical brain dump from both Falko and myself on many lessons learned on how to make this protection work and work well when your are talking about tens of thousands of users.
 
-Immediately following that will be “***Lessons From the Field: Modernizing and Enhancing Your BaaS &amp; DRaaS Infrastructure***,” a joint session with Tim Hudson of the Veeam VCSP team and Ivan Kochemasov of Veeam’s Product Management group. Through my position at 11:11 Systems I work with these gentlemen constantly and we will be talking about how to make a good Partner to Veeam relationship great.
-
-<figure class="wp-block-image size-large">
+Immediately following that will be “***Lessons From the Field: Modernizing and Enhancing Your BaaS & DRaaS Infrastructure***,” a joint session with Tim Hudson of the Veeam VCSP team and Ivan Kochemasov of Veeam’s Product Management group. Through my position at 11:11 Systems I work with these gentlemen constantly and we will be talking about how to make a good Partner to Veeam relationship great.
 
 {{< figure src="img_0767.png" alt="" >}}
 
-</figure>Wrapping up I expect it to be a great event as always. Veeam this year in particular seems to have picked up the mantle created by VMworld events where it very much so feels community focused and allows for learning through collaboration. If you will be at the event I would love for you to reach out so we can meet up. I can be found in most places social media [@k00laidIT](https://twitter.com/k00laidIT).
+Wrapping up I expect it to be a great event as always. Veeam this year in particular seems to have picked up the mantle created by VMworld events where it very much so feels community focused and allows for learning through collaboration. If you will be at the event I would love for you to reach out so we can meet up. I can be found in most places social media [@k00laidIT](https://twitter.com/k00laidIT).

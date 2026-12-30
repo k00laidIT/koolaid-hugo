@@ -122,3 +122,18 @@ main article:not(.prose) {
 #taxonomy-terms a {
   text-transform: lowercase;
 }
+
+/* Small or very wide banner images: show whole, never enlarged (layouts/partials/hero/basic.html) */
+.hero-small {
+  display: flex;
+  justify-content: center;
+}
+
+.hero-small img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 18rem;
+  margin: 0;
+  border-radius: 8px;
+}

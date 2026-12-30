@@ -1,5 +1,5 @@
 +++
-title = "Thinking About&#8230; Hybrid Cloud"
+title = "Thinking About… Hybrid Cloud"
 date = "2023-07-06T13:08:43Z"
 draft = false
 tags = [ "AWS", "gcp", "hybrid cloud", "on prem", "thinking about",]

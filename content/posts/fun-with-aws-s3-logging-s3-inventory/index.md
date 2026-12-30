@@ -7,8 +7,7 @@ categories = [ "AWS", "Object",]
 featureimage = "featured.png"
 +++
 
-
-In [my last post](/fun-with-aws-s3-logging-access-logging/) I started going down the rabbit hole of creating analytic data about, well, my data, specifically that data that's located in AWS S3. In that post I discussed the hows and whys of enabling Access Logging for S3 buckets which is exceptionally important from a security perspective. In many cases when it comes to object storage generally and AWS S3 in particular it is also important to know what the demographics of your data looks like as well and this is where AWS [Storage Lens](https://docs.aws.amazon.com/AmazonS3/latest/userguide/storage_lens.html) and [S3 Inventory](https://docs.aws.amazon.com/AmazonS3/latest/userguide/storage-inventory.html) comes in.
+In [my last post](/posts/fun-with-aws-s3-logging-access-logging/) I started going down the rabbit hole of creating analytic data about, well, my data, specifically that data that's located in AWS S3. In that post I discussed the hows and whys of enabling Access Logging for S3 buckets which is exceptionally important from a security perspective. In many cases when it comes to object storage generally and AWS S3 in particular it is also important to know what the demographics of your data looks like as well and this is where AWS [Storage Lens](https://docs.aws.amazon.com/AmazonS3/latest/userguide/storage_lens.html) and [S3 Inventory](https://docs.aws.amazon.com/AmazonS3/latest/userguide/storage-inventory.html) comes in.
 
 In my day job there are many use cases where knowing what S3 data looks like in terms of it's make up or metadata is impactful. A few use cases may include
 
@@ -51,11 +50,11 @@ An example of when I use S3 Inventory is when I start evaluating how a new backu
 - Does it leverage object lock to protect the data as advertised
 - Does it correctly use it for everything
 
-S3 Inventory definitely isn't for everyone but it's a good tool to know its there when the bill skyrockets and you don't know why. If you'd like to set up S3 Inventory know that much like for AWS Server Access Logging you need to first provide the logging service access to the destination log bucket, then configure each bucket to enable the service. This can be done via the Console UI under Management and Inventory Configurations. Be sure to take note of all the 'optional' data under the metadata fields
+S3 Inventory definitely isn't for everyone but it's a good tool to know its there when the bill skyrockets and you don't know why. If you'd like to set up S3 Inventory know that much like for AWS Server Access Logging you need to first provide the logging service access to the destination log bucket, then configure each bucket to enable the service. This can be done via the Console UI under Management and Inventory Configurations. Be sure to take note of all the "optional" data under the metadata fields
 
 {{< figure src="image-55.png" alt="" >}}
 
-Much like the S3 Server Access Logging that I recently covered I am fundamentally lazy and don't want to have to do this over and over again for each bucket so in the [same script ](https://github.com/k00laidIT/AWS/blob/main/S3Logging/s3-invandlogging.ps1)shared for access logs I've also have the option for S3 Inventory Service. It's worth noting in the script access logging is enabled by default but S3 Inventory is not since it creates so much information.
+Much like the S3 Server Access Logging that I recently covered I am fundamentally lazy and don't want to have to do this over and over again for each bucket so in the [same script](https://github.com/k00laidIT/AWS/blob/main/S3Logging/s3-invandlogging.ps1) shared for access logs I've also have the option for S3 Inventory Service. It's worth noting in the script access logging is enabled by default but S3 Inventory is not since it creates so much information.
 
 ## Conclusion
 

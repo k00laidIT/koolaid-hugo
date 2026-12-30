@@ -1,5 +1,5 @@
 +++
-title = "VMworld 2017 vBrownBag: Living Rural &#038; Tech Community (It Really Is Possible)"
+title = "VMworld 2017 vBrownBag: Living Rural & Tech Community (It Really Is Possible)"
 date = "2020-05-17T06:32:41Z"
 draft = false
 tags = [ "presenting", "vbrownbag", "VMworld","Presentations"]

@@ -7,8 +7,7 @@ categories = [ "Veeam",]
 featureimage = "featured.png"
 +++
 
-
-As we head into September 2025 I look back and find that August has been quite the "Veeamy" month for me; I've put out a number of Veeam related posts ([here](/setting-up-object-storage-gateways-for-data-migration-to-aws-s3/), [here](/setting-up-pgbouncer-for-veeam-backup-for-microsoft365-v8/), [here](https://1111systems.com/blog/simplify-vbr-direct-repository-migration-with-veeamover/), and [here](https://1111systems.com/blog/sobr-migration-move-veeam-capacity-tier-to-1111-object-storage-for-amazon-s3/)), had a number of [Veeam 100](https://community.veeam.com/p/veeam100directory) briefings and last week was able to register for this year's [Veeam 100 Summit](https://community.veeam.com/blogs-and-podcasts-57/highlights-from-the-veeam-100-summit-2024-9117). While August seemed for the community side of Veeam to be big the rest of year appears ready to be heavy on the software side of things with the <s>upcoming</s> [v13 release](https://www.veeam.com/products/veeam-data-platform/software-appliance.html)(s) of their flagship product, Veeam Backup and Replication.
+As we head into September 2025 I look back and find that August has been quite the "Veeamy" month for me; I've put out a number of Veeam related posts ([here](/posts/setting-up-object-storage-gateways-for-data-migration-to-aws-s3/), [here](/posts/setting-up-pgbouncer-for-veeam-backup-for-microsoft365-v8/), [here](https://1111systems.com/blog/simplify-vbr-direct-repository-migration-with-veeamover/), and [here](https://1111systems.com/blog/sobr-migration-move-veeam-capacity-tier-to-1111-object-storage-for-amazon-s3/)), had a number of [Veeam 100](https://community.veeam.com/p/veeam100directory) briefings and last week was able to register for this year's [Veeam 100 Summit](https://community.veeam.com/blogs-and-podcasts-57/highlights-from-the-veeam-100-summit-2024-9117). While August seemed for the community side of Veeam to be big the rest of year appears ready to be heavy on the software side of things with the ~~upcoming~~ [v13 release](https://www.veeam.com/products/veeam-data-platform/software-appliance.html)(s) of their flagship product, Veeam Backup and Replication.
 
 While much of the commentary going back as far as last year but especially since [VeeamON](https://jorgedelacruz.uk/2025/05/12/veeamon-2025-v13-veeam-software-appliance-new-webui-ha-universal-cdp-instant-recovery-from-vault-and-more/) this year has been about the long awaited Linux flavor of VBR there is a great deal of other features that will be rolled into this version as well as a higher than normal amount a nuance to understand before you think you'll be able to install and roll with it on day 1.
 
@@ -18,9 +17,9 @@ The first thing to know is that there will be a concept of staged releases over 
 
 {{< figure src="image.png" alt="VSA v13 console screen" >}}
 
- All supported components will be available in Linux variants, more specifically Veeam's security-hardened version of Rocky Linux they are calling Just Enough OS or JeOS. The OVA and ISO for the VBR controller will be based on this and installation of the controller will be as simple as booting to the ISO/OVA and configuring the network via a TUI. Further an ISO for JeOS will be made available for download as well so. you can utilize it for your proxies and Veeam Hardened Repositories. Just as importantly with Veeam's vision of the appliance/hardened OS model of deployment all updates, both application and operating system, will be managed by Veeam to create a more holistically managed system.
+All supported components will be available in Linux variants, more specifically Veeam's security-hardened version of Rocky Linux they are calling Just Enough OS or JeOS. The OVA and ISO for the VBR controller will be based on this and installation of the controller will be as simple as booting to the ISO/OVA and configuring the network via a TUI. Further an ISO for JeOS will be made available for download as well so. you can utilize it for your proxies and Veeam Hardened Repositories. Just as importantly with Veeam's vision of the appliance/hardened OS model of deployment all updates, both application and operating system, will be managed by Veeam to create a more holistically managed system.
 
-In terms of security capabilities for the 13.0 release this is where we will see the bulk of new features, many of which stem from the hardened OS that they are now based on. Probably the most considered by long time users of the software is support for granular Role Based Access Control (RBAC) to the VBR itself. Gone will be the days where anyone needing to logon to the VBR console will need to be a local Administrator on the server and either you have all the rights or you have none. Veeam will also now be supporting SAML/SSO for the VBR server itself as well, with easy integrations into IDP systems such as Azure Entra ID and Okta for a better authentication posture out of the box. Finally in this initial release Veeam will delve into the 'four-eyes' world with the concept of a named Veeam Security Officer account/role. For actions that effect the security of the appliance itself as well as the backups actions can be requested by standard users but must be approved by the veeamso account. Think of actions like
+In terms of security capabilities for the 13.0 release this is where we will see the bulk of new features, many of which stem from the hardened OS that they are now based on. Probably the most considered by long time users of the software is support for granular Role Based Access Control (RBAC) to the VBR itself. Gone will be the days where anyone needing to logon to the VBR console will need to be a local Administrator on the server and either you have all the rights or you have none. Veeam will also now be supporting SAML/SSO for the VBR server itself as well, with easy integrations into IDP systems such as Azure Entra ID and Okta for a better authentication posture out of the box. Finally in this initial release Veeam will delve into the "four-eyes" world with the concept of a named Veeam Security Officer account/role. For actions that effect the security of the appliance itself as well as the backups actions can be requested by standard users but must be approved by the veeamso account. Think of actions like
 
 - SSH access to the appliance
 - Privilege elevation
@@ -29,13 +28,13 @@ In terms of security capabilities for the 13.0 release this is where we will see
 
 {{< figure src="image-2.png" alt="" >}}
 
- That already seems like a lot, right? But in the spirit of typing this on my Apple Macbook Pro, One more thing...
+That already seems like a lot, right? But in the spirit of typing this on my Apple Macbook Pro, One more thing...
 
 v13 will also begin the move of the primary User Interface for VBR to a Web UI! This UI in v13 will not be feature complete, trivial things like support for adding Object Storage repositories will not be there for example. For these things a new installable console will also be available for those things that are not already built in. If you are an old head like me and remember the VMware transition from thick console to Web Client this will feel very familiar. Oh, and also.... Dark Mode!
 
 {{< figure src="featured.png" alt="" >}}
 
- Finally I've been told that both VeeamONE and Veeam Service Provider Console will also be getting new releases when VBR 13.0 drops but as neither of these products have had betas alongside VBR I won't state any knowledge as to what will or won't be there. I continue to be very disappointed by the lack of holistic beta programs for the full picture of what a major version upgrade looks like but it is what it is.
+Finally I've been told that both VeeamONE and Veeam Service Provider Console will also be getting new releases when VBR 13.0 drops but as neither of these products have had betas alongside VBR I won't state any knowledge as to what will or won't be there. I continue to be very disappointed by the lack of holistic beta programs for the full picture of what a major version upgrade looks like but it is what it is.
 
 To be clear all of these things will happen with the next release, 13.0 but there are a number of things that will not including a true GA release.
 
@@ -68,8 +67,8 @@ In the end this should be a very transformational version for Veeam's biggest pr
 
 P.S. -- If you'd like to learn more about these releases please do continue reading from the various What's New documents:
 
-- VBR 13: [https://www.veeam.com/veeam\_backup\_13\_whats\_new\_\_wn.pdf](https://www.veeam.com/veeam_backup_13_whats_new__wn.pdf)
-- VONE 13: [https://www.veeam.com/veeam\_one\_13\_whats\_new\_wn.pdf](https://www.veeam.com/veeam_one_13_whats_new_wn.pdf)
-- VSPC 9: [https://www.veeam.com/veeam\_console\_9\_0\_whats\_new\_wn.pdf](https://www.veeam.com/veeam_console_9_0_whats_new_wn.pdf)
+- VBR 13: [https://www.veeam.com/veeam_backup_13_whats_new\_\_wn.pdf](https://www.veeam.com/veeam_backup_13_whats_new__wn.pdf)
+- VONE 13: [https://www.veeam.com/veeam_one_13_whats_new_wn.pdf](https://www.veeam.com/veeam_one_13_whats_new_wn.pdf)
+- VSPC 9: [https://www.veeam.com/veeam_console_9_0_whats_new_wn.pdf](https://www.veeam.com/veeam_console_9_0_whats_new_wn.pdf)
 
 To get started you can now [download](https://www.veeam.com/products/veeam-data-platform/software-appliance.html) the Veeam Software Appliance today!

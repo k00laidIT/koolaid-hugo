@@ -7,8 +7,7 @@ categories = [ "M365", "Service Provider", "Veeam",]
 featureimage = "featured.png"
 +++
 
-
-Veeam has begun [advising VB365 administrators in large scale environments](https://bp.veeam.com/vb365/guide/buildconfig/postgresql.html#veeam-backup-for-microsoft-365-postgresql-database-server) to use a project called [PGBouncer ](https://www.pgbouncer.org/)with the required [PosgreSQL](https://www.postgresql.org/) server. PGBouncer is essentially a proxy that sits in front of your PSQL server and will allow connection attempts to be managed to keep load on the database server at a manageable level by pooling incoming connections and operating a buffer.
+Veeam has begun [advising VB365 administrators in large scale environments](https://bp.veeam.com/vb365/guide/buildconfig/postgresql.html#veeam-backup-for-microsoft-365-postgresql-database-server) to use a project called [PGBouncer](https://www.pgbouncer.org/) with the required [PosgreSQL](https://www.postgresql.org/) server. PGBouncer is essentially a proxy that sits in front of your PSQL server and will allow connection attempts to be managed to keep load on the database server at a manageable level by pooling incoming connections and operating a buffer.
 
 ### So why is this needed?
 
@@ -26,8 +25,8 @@ Assume PostgresSQL 15 is already setup on Ubuntu 24.04 LTS and PSQL is running o
 
 1. Connect to Postgres and gather information
 
-```shell
-  # connect locally
+```bash
+# connect locally
   sudo -u postgres psql
   # get the max connections setting value
   SHOW max_connections;
@@ -36,14 +35,16 @@ Assume PostgresSQL 15 is already setup on Ubuntu 24.04 LTS and PSQL is running o
   # quit PSQL
   \q
 ```
+
 2. Install pgbouncer
 
-```shell
-sudo apt install pgbouncer</textarea>
+```bash
+sudo apt install pgbouncer
 ```
+
 3. Edit /etc/pgbouncer/pgbouncer.ini to match below
 
-```shell
+```ini
 [databases]
 * = host=127.0.0.1 port=5433
 ;; config DB should be the same as in Config.xml file located in %Programdata%\Veeam\ Backup365 directory
@@ -77,31 +78,35 @@ server_connect_timeout = 120
 ;; for less logging
 log_connections = 0
 log_disconnections = 0
-stats_period = 180</textarea>
+stats_period = 180
 ```
-4. Update /etc/pgbouncer/userlist with the output of the SELECT usename,passwd FROM pg\_shadow; lookup in "USERNAME" "PASSWORD" format  
-    Example:  
-    `"sampleuserwithbadpassword" "SCRAM-SHA-256$4096:CZJPSHyfOj5u0T1sy0CCUw==$VH8DOHJUWTQvPpxSB6Z8gtGTfxaU1UVQF1Wxn/o8rek=:wPiEsVBi5+ihS7fdrn5MEXyiLoKiYCMbti3KtluFWr4="`
+
+4. Update /etc/pgbouncer/userlist with the output of the SELECT usename,passwd FROM pg_shadow; lookup in "USERNAME" "PASSWORD" format\
+   Example:\
+   `"sampleuserwithbadpassword" "SCRAM-SHA-256$4096:CZJPSHyfOj5u0T1sy0CCUw==$VH8DOHJUWTQvPpxSB6Z8gtGTfxaU1UVQF1Wxn/o8rek=:wPiEsVBi5+ihS7fdrn5MEXyiLoKiYCMbti3KtluFWr4="`
 5. Add a firewall rule allowing connectivity to the new port
 
-```shell
+```bash
 sudo ufw allow 6432/tcp
 ```
-6. Validation  
-    Check that the service is listening
 
-```shell
+6. Validation\
+   Check that the service is listening
+
+```bash
 sudo netstat -tulnp | grep pgbouncer
 ```
+
 Test the connection with the local PSQL client
-```
+
+```bash
 psql -h 127.0.0.1 -p 6432 -U postgres
 ```
-7. Stop VB365 Services on the controller, update config.xml and proxy.xml, restart services
 
-```
-shell# Start Services after 
+7\. Stop VB365 Services on the controller, update config.xml and proxy.xml, restart services
 
+```powershell
+# Start Services after 
 get-service | where {$_.name -like "Veeam.Archiver*"} | Stop-Service
 
 # Update files through search and replace
@@ -113,10 +118,11 @@ $proxyPath = "C:\ProgramData\Veeam\Backup365\Proxy.xml"
 # Start Services after 
 get-service | where {$_.name -like "Veeam.Archiver*"} | Start-Service
 ```
-8. Update Proxy.ini/Proxy.xml on any Linux/Windows proxies in the environment  
-&gt; proxy.xml on Windows servers
 
-```shell
+8\. Update Proxy.ini/Proxy.xml on any Linux/Windows proxies in the environment\
+\> proxy.xml on Windows servers
+
+```powershell
 # Start Services after 
 get-service | where {$_.name -like "Veeam.Archiver*"} | Stop-Service
 # Update files through search and replace    
@@ -125,18 +131,21 @@ $proxyPath = "C:\ProgramData\Veeam\Backup365\Proxy.xml"
 # Start Services after 
 get-service | where {$_.name -like "Veeam.Archiver*"} | Start-Service
 ```
-proxy.ini on Linux servers
-```shell
+
+\> proxy.ini on Linux servers
+
+```bash
 sudo systemctl stop Veeam.Archiver.Proxy
 sudo sed -i.bak 's/port=5433/port=6432/g' /etc/veeam/backup365/proxy.ini
-sudo systemctl start Veeam.Archiver.Proxy</textarea>
+sudo systemctl start Veeam.Archiver.Proxy
 ```
+
 ## External Resources
 
-- PGBouncer Config <https://www.pgbouncer.org/config.html>
-- VB365 Best Practices Guide<https://bp.veeam.com/vb365/guide/buildconfig/postgresql.html#veeam-backup-for-microsoft-365-postgresql-database-server>
-- VCSP SaaS Best Practices Guide <https://bp.veeam.com/sp/SaaS/>
-- Veeam KB 4728: <https://www.veeam.com/kb4728>
+- PGBouncer Config [https://www.pgbouncer.org/config.html](https://www.pgbouncer.org/config.html)
+- VB365 Best Practices Guide[https://bp.veeam.com/vb365/guide/buildconfig/postgresql.html#veeam-backup-for-microsoft-365-postgresql-database-server](https://bp.veeam.com/vb365/guide/buildconfig/postgresql.html#veeam-backup-for-microsoft-365-postgresql-database-server)
+- VCSP SaaS Best Practices Guide [https://bp.veeam.com/sp/SaaS/](https://bp.veeam.com/sp/SaaS/)
+- Veeam KB 4728: [https://www.veeam.com/kb4728](https://www.veeam.com/kb4728)
 
 ## Conclusion
 

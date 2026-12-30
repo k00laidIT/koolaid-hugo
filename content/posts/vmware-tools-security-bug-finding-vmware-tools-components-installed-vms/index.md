@@ -6,10 +6,9 @@ tags = [ "how to", "scripting", "vSphere", "vsphere 6",]
 categories = [ "Security", "Systems", "Virtualization",]
 +++
 
-
 Just a quick post related to today's VMware security advisories. VMware released a pair of advisories today, [CVE-2016-5330 and CVE-2016-5331](http://www.vmware.com/security/advisories/VMSA-2016-0010.html) and while both are nasty their scopes are somewhat limited. The 5331 issue is only applicable if you are running vCenter or ESXi 6.0 or 6.0U1, Update 2 patches the bug. The 5330 is limited to Windows VMs, running VMware Tools, and have the option HGFS component installed. To find out if you are vulnerable here's a Power-CLI script to get all your VMs and list the installed components. Props to [Jason Shiplett](https://twitter.com/jshiplett) for giving me some assistance on the code.
 
-```
+```powershell
 $vms = Get-VM | where {$_.PowerState -eq "PoweredOn" -and $_.GuestId -match "Windows"}
  
 ForEach ($vm in $vms){
@@ -22,4 +21,5 @@ ForEach ($vm in $vms){
 	)
 }
 ```
- While the output is still a little rough it will get you there. Alternatively if you are just using this script for the advisory listed you can change <span class="lang:ps decode:true crayon-inline">where-object { $\_.Name -match $componentPattern }</span> to <span class="lang:ps decode:true crayon-inline ">where-object { $\_.Name -match "vmhgfs" }</span> . This script is also available on [GitHub.](https://github.com/k00laidIT/Learning-PS/blob/master/Get-VMwareToolsParts.ps1)
+
+While the output is still a little rough it will get you there. Alternatively if you are just using this script for the advisory listed you can change `where-object { $_.Name -match $componentPattern }` to `where-object { $_.Name -match "vmhgfs" }` . This script is also available on [GitHub.](https://github.com/k00laidIT/Learning-PS/blob/master/Get-VMwareToolsParts.ps1)

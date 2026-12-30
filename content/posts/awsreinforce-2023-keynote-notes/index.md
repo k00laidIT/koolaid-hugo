@@ -1,5 +1,5 @@
 +++
-title = "AWS:ReInforce 2023: Keynote&#8230; notes"
+title = "AWS:ReInforce 2023: Keynote… notes"
 date = "2023-06-21T13:25:00Z"
 draft = false
 tags = [ "AWS", "conferences", "reinforce",]

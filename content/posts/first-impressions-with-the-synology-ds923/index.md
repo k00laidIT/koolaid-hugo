@@ -7,7 +7,6 @@ categories = [ "Storage",]
 featureimage = "featured.png"
 +++
 
-
 *Disclaimer: The posts in this series have been in part made possible by hardware and other services provided by Synology. In exploring the topics involving the Synology DS923+ array I was provided 1 DS923+ unit, 1 400 GB Synology nVME drive and 2 4 TB Synology hard disk drives.*
 
 For those of us who come from a SMB background and/or have ever done homelabbing [Synology](https://synology.com) is a brand that we are well acquainted with. My first at home storage array was a [414 Slim](https://www.storagereview.com/review/synology-diskstation-ds414slim-review) that performed admirably for many years. As time has progressed these nice little storage systems have become quite powerful in regards to storage yes, but also data protection and actual virtualization.
@@ -32,7 +31,7 @@ On top of this the DSM also supports docker based container workloads with in my
 
 ## The Bad
 
-**The HCL.** I'm going honest with you all, the [Synology HCL](https://www.synology.com/en-us/compatibility) truly dissapoints me. For a series of hardware devices that are largely targeting the low-end of the storage market only displaying hardware that is rebranded units under your own name and marking them up 2-3x isn't a great look. You can also find many 3rd party hard disk drives but really only on the higher end for those and no 3rd Party SSDs or nVME are supported. While it can be overcome those that may not necessarily know better are going to want to stay within the HCL and it definitely has 'I void warranty' vibes. I'll be covering this more in my next post.
+**The HCL.** I'm going honest with you all, the [Synology HCL](https://www.synology.com/en-us/compatibility) truly dissapoints me. For a series of hardware devices that are largely targeting the low-end of the storage market only displaying hardware that is rebranded units under your own name and marking them up 2-3x isn't a great look. You can also find many 3rd party hard disk drives but really only on the higher end for those and no 3rd Party SSDs or nVME are supported. While it can be overcome those that may not necessarily know better are going to want to stay within the HCL and it definitely has "I void warranty" vibes. I'll be covering this more in my next post.
 
 {{< figure src="image-3.png" alt="" >}}
 

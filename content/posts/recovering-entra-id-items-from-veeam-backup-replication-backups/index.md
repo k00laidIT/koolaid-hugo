@@ -1,5 +1,5 @@
 +++
-title = "Recovering Entra ID Items from Veeam Backup &amp; Replication Backups"
+title = "Recovering Entra ID Items from Veeam Backup & Replication Backups"
 date = "2025-08-13T08:31:51Z"
 draft = false
 tags = [ "entra-id", "restores-matter", "veeam",]
@@ -8,7 +8,7 @@ featureimage = "featured.png"
 +++
 
 
-In [my last post ](/configuring-veeam-backup-replication-entraid-protection/)here we covered the whys and the hows of protecting Microsoft Entra ID data with Veeam Backup &amp; Replication. While it’s great to have good, encrypted backups of our data those backups mean less if you can’t recover them when needed. In this post we’ll walk through doing just that.
+In [my last post ](/posts/configuring-veeam-backup-replication-entraid-protection/)here we covered the whys and the hows of protecting Microsoft Entra ID data with Veeam Backup &amp; Replication. While it’s great to have good, encrypted backups of our data those backups mean less if you can’t recover them when needed. In this post we’ll walk through doing just that.
 
 If you’ll remember there are a number of object types within Entra ID that can be protected at this time.
 

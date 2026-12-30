@@ -7,7 +7,6 @@ categories = [ "Storage",]
 featureimage = "featured.png"
 +++
 
-
 In today's data protection world the ability to write data with periodic immutability is the golden ring that everybody reaches for. This is because we are long past the days where the biggest threat to our data as it lives in production is physical disaster, today's disaster is ransomware, malware, deletion or any other form of data security. If you are unfamiliar with the term immutability in the sense of data storage means that once data is written that through some means it is virtually impossible to change or remove it until a defined period of time elapses.
 
 There are many paths to get to this immutability standard. Most often you hear about it in the concept of object lock for object storage platforms but there are ways to achieve immutability with more traditional storage methodologies as well. In this post I'll explore 3 ways you can easily make your data on Synology storage arrays immutable both locally and when you move it to the cloud.
@@ -46,7 +45,7 @@ So what does this mean? Where in the above the files you write to the shared fol
 
 While the settings are the same for enabling this on a LUN (what you would use with NFS or iSCSI) let's what through what that looks like for a shared folder.
 
-If not present you may need to start with installing the 'Snapshot Replication' application from the Synology Package Center. I won't walk through that but know it exists.
+If not present you may need to start with installing the "Snapshot Replication" application from the Synology Package Center. I won't walk through that but know it exists.
 
 Once you launch the Snapshot Replication app navigate to the Snapshots menu item. From here you can see a set of lists of shared folders and LUNs and their protection status. To enable immutable local snapshots click on a storage container and then choose settings.
 
